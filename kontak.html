@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontak | ANGGIT. — Anggit Setia Aji Pratama</title>
+  <meta name="description" content="Hubungi Anggit Setia Aji Pratama melalui formulir pesan, email, WhatsApp, atau sosial media." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar">
+    <nav class="container nav-inner">
+      <a href="index.html" class="brand">ANGGIT<span>.</span></a>
+
+      <button class="nav-toggle" aria-label="Buka menu navigasi" aria-expanded="false" onclick="this.setAttribute('aria-expanded', document.getElementById('navMenu').classList.toggle('open') ? 'true' : 'false')">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navMenu">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="portofolio.html">Portofolio</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="kontak.html" class="active">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ========== HEADER HALAMAN ========== -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Hubungi Saya</h1>
+      <p>
+        Punya pertanyaan, tawaran kerja sama, atau sekadar ingin menyapa?
+        Kirim pesan melalui formulir di bawah atau hubungi saya lewat kontak lainnya.
+      </p>
+    </div>
+  </section>
+
+  <!-- ========== KONTAK ========== -->
+  <section>
+    <div class="container contact-grid">
+
+      <!-- Formulir pesan -->
+      <div class="card form-card">
+        <h2 class="section-title" style="font-size: 1.4rem;">Kirim <span class="accent">Pesan</span></h2>
+
+        <!-- Catatan penting: formulir statis belum terhubung ke server -->
+        <p class="form-note">
+          <strong>Catatan:</strong> Website ini dibuat dengan HTML &amp; CSS murni tanpa backend,
+          sehingga tombol kirim di bawah <strong>belum mengirim pesan secara langsung</strong>.
+          Pengiriman pesan memerlukan backend atau integrasi tambahan
+          (misalnya Formspree, EmailJS, atau Google Forms). Sementara itu,
+          silakan hubungi saya melalui email atau WhatsApp di samping.
+        </p>
+
+        <!-- Formulir dikirim ke email melalui klien email pengguna sebagai solusi sederhana -->
+        <form action="mailto:anggit.pratama@student.stbajia.ac.id" method="post" enctype="text/plain">
+          <div class="form-group">
+            <label for="nama">Nama Lengkap</label>
+            <input type="text" id="nama" name="nama" placeholder="Tulis nama lengkap Anda" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Alamat Email</label>
+            <input type="email" id="email" name="email" placeholder="contoh@email.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="pesan">Pesan</label>
+            <textarea id="pesan" name="pesan" placeholder="Tulis pesan Anda di sini..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">
+            <i class="fa-regular fa-paper-plane"></i> Kirim Pesan
+          </button>
+        </form>
+      </div>
+
+      <!-- Informasi kontak -->
+      <div class="card contact-info-card">
+        <h3 class="section-title" style="font-size: 1.4rem;">Informasi <span class="accent">Kontak</span></h3>
+
+        <div class="contact-item">
+          <div class="card-icon"><i class="fa-regular fa-envelope"></i></div>
+          <div>
+            <span>Email</span>
+            <a href="mailto:anggit.pratama@student.stbajia.ac.id">anggit.pratama@student.stbajia.ac.id</a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="card-icon"><i class="fa-brands fa-whatsapp"></i></div>
+          <div>
+            <span>WhatsApp</span>
+            <a href="https://wa.me/6281234567890" target="_blank" rel="noopener">+62 812-3456-7890</a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="card-icon"><i class="fa-solid fa-location-dot"></i></div>
+          <div>
+            <span>Domisili</span>
+            <strong>Jakarta, Indonesia</strong>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="card-icon"><i class="fa-solid fa-building-columns"></i></div>
+          <div>
+            <span>Kampus</span>
+            <strong>STBA-JIA, Jakarta</strong>
+          </div>
+        </div>
+
+        <h4 style="color: var(--navy); font-weight: 600; margin-top: 1.4rem;">Sosial Media</h4>
+        <div class="contact-socials">
+          <a href="https://www.instagram.com/anggit.sap" target="_blank" rel="noopener" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/anggit-setia-aji-pratama" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="https://www.tiktok.com/@anggit.sap" target="_blank" rel="noopener" aria-label="TikTok">
+            <i class="fa-brands fa-tiktok"></i>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand">ANGGIT<span>.</span></a>
+          <p>
+            Website pribadi Anggit Setia Aji Pratama &mdash; mahasiswa STBA-JIA.
+            Dibuat untuk tugas mata kuliah MK Komputer STBA-JIA.
+          </p>
+        </div>
+
+        <div>
+          <h4>Menu</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="profil.html">Profil</a></li>
+            <li><a href="portofolio.html">Portofolio</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Hubungi Saya</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:anggit.pratama@student.stbajia.ac.id">anggit.pratama@student.stbajia.ac.id</a></li>
+            <li><a href="https://wa.me/6281234567890" target="_blank" rel="noopener">WhatsApp: +62 812-3456-7890</a></li>
+            <li><a href="https://www.instagram.com/anggit.sap" target="_blank" rel="noopener">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        &copy; 2026 Anggit Setia Aji Pratama. Seluruh hak cipta dilindungi.
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

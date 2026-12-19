@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <!-- Meta dasar -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beranda | ANGGIT. — Anggit Setia Aji Pratama</title>
+  <meta name="description" content="Website pribadi Anggit Setia Aji Pratama, mahasiswa STBA-JIA. Tugas MK Komputer STBA-JIA." />
+
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Ikon (Font Awesome, dimuat via CDN) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <!-- Stylesheet utama -->
+  <link rel="stylesheet" href="style.css" />
+  <meta property="og:image" content="https://bolt.new/static/og_default.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar">
+    <nav class="container nav-inner">
+      <a href="index.html" class="brand">ANGGIT<span>.</span></a>
+
+      <!-- Tombol menu khusus tampilan ponsel -->
+      <button class="nav-toggle" aria-label="Buka menu navigasi" aria-expanded="false" onclick="this.setAttribute('aria-expanded', document.getElementById('navMenu').classList.toggle('open') ? 'true' : 'false')">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navMenu">
+        <li><a href="index.html" class="active">Beranda</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="portofolio.html">Portofolio</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="hero-badge">Selamat Datang di Website Saya</span>
+        <h1>Anggit Setia Aji Pratama</h1>
+        <p class="hero-role">Mahasiswa Sastra Inggris &mdash; STBA-JIA</p>
+        <p class="hero-desc">
+          Saya adalah mahasiswa Sekolah Tinggi Bahasa Asing (STBA) JIA yang tertarik
+          pada bahasa, komunikasi, dan teknologi. Saya senang belajar hal baru,
+          menulis, serta mengasah kemampuan berbahasa Inggris melalui berbagai
+          kegiatan akademik maupun organisasi.
+        </p>
+        <div class="hero-actions">
+          <a href="profil.html" class="btn btn-primary">
+            Lihat Profil <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="kontak.html" class="btn btn-outline">Hubungi Saya</a>
+        </div>
+      </div>
+
+      <div class="hero-photo">
+        <!-- Foto profil: placeholder, ganti dengan foto asli (mis. foto.jpg) -->
+        <img src="https://images.pexels.com/photos/8199555/pexels-photo-8199555.jpeg?auto=compress&cs=tinysrgb&w=640&h=640&fit=crop"
+             alt="Foto profil Anggit Setia Aji Pratama"
+             width="320" height="320" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== STATISTIK SINGKAT ========== -->
+  <div class="container">
+    <div class="stats">
+      <div class="stat-item">
+        <strong>3+</strong>
+        <span>Tahun Studi Bahasa</span>
+      </div>
+      <div class="stat-item">
+        <strong>5+</strong>
+        <span>Project &amp; Tugas Kuliah</span>
+      </div>
+      <div class="stat-item">
+        <strong>2</strong>
+        <span>Organisasi Kampus</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== PENGENCHAR SINGKAT ========== -->
+  <section>
+    <div class="container">
+      <h2 class="section-title">Kenali Saya <span class="accent">Lebih Dekat</span></h2>
+      <p class="section-subtitle">Tiga hal utama yang menggambarkan fokus dan minat saya selama berkuliah.</p>
+
+      <div class="intro-grid">
+        <article class="card">
+          <div class="card-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+          <h3>Akademik</h3>
+          <p>
+            Berfokus pada kajian bahasa Inggris: linguistik, terjemahan, dan sastra,
+            dengan tekun menyelesaikan tugas dan riset kecil di tiap semester.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon"><i class="fa-solid fa-comments"></i></div>
+          <h3>Bahasa &amp; Komunikasi</h3>
+          <p>
+            Aktif berlatih public speaking, conversation class, dan menulis dalam
+            bahasa Inggris untuk membangun rasa percaya diri berkomunikasi.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="card-icon"><i class="fa-solid fa-lightbulb"></i></div>
+          <h3>Minat Lainnya</h3>
+          <p>
+            Tertarik pada dunia digital dan konten kreatif: desain sederhana,
+            media sosial, serta dokumentasi kegiatan dalam bentuk tulisan.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand">ANGGIT<span>.</span></a>
+          <p>
+            Website pribadi Anggit Setia Aji Pratama &mdash; mahasiswa STBA-JIA.
+            Dibuat untuk tugas mata kuliah MK Komputer STBA-JIA.
+          </p>
+        </div>
+
+        <div>
+          <h4>Menu</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="profil.html">Profil</a></li>
+            <li><a href="portofolio.html">Portofolio</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Hubungi Saya</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:anggit.pratama@student.stbajia.ac.id">anggit.pratama@student.stbajia.ac.id</a></li>
+            <li><a href="https://wa.me/6281234567890" target="_blank" rel="noopener">WhatsApp: +62 812-3456-7890</a></li>
+            <li><a href="https://www.instagram.com/anggit.sap" target="_blank" rel="noopener">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        &copy; 2026 Anggit Setia Aji Pratama. Seluruh hak cipta dilindungi.
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

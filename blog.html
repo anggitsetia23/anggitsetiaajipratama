@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog | ANGGIT. — Anggit Setia Aji Pratama</title>
+  <meta name="description" content="Blog pribadi Anggit Setia Aji Pratama: catatan, opini, dan cerita seputar bahasa dan kuliah." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar">
+    <nav class="container nav-inner">
+      <a href="index.html" class="brand">ANGGIT<span>.</span></a>
+
+      <button class="nav-toggle" aria-label="Buka menu navigasi" aria-expanded="false" onclick="this.setAttribute('aria-expanded', document.getElementById('navMenu').classList.toggle('open') ? 'true' : 'false')">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navMenu">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="portofolio.html">Portofolio</a></li>
+        <li><a href="blog.html" class="active">Blog</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ========== HEADER HALAMAN ========== -->
+  <section class="page-hero">
+    <div class="container">
+      <h1>Blog &amp; Catatan</h1>
+      <p>
+        Kumpulan artikel dan catatan pribadi seputar bahasa, kuliah,
+        dan pengalaman belajar saya di STBA-JIA.
+      </p>
+    </div>
+  </section>
+
+  <!-- ========== DAFTAR ARTIKEL ========== -->
+  <section>
+    <div class="container">
+      <div class="blog-grid">
+
+        <!-- Artikel 1 -->
+        <article class="card blog-card">
+          <img src="https://images.pexels.com/photos/32662455/pexels-photo-32662455.jpeg?auto=compress&cs=tinysrgb&w=940"
+               alt="Mahasiswa belajar di perpustakaan" loading="lazy" />
+          <div class="blog-body">
+            <span class="blog-date"><i class="fa-regular fa-calendar"></i> 12 Desember 2026</span>
+            <h3>5 Kebiasaan Sederhana untuk Lancar Berbahasa Inggris</h3>
+            <p>
+              Tidak perlu kursus mahal untuk lancar berbahasa Inggris. Di artikel ini
+              saya membagikan lima kebiasaan kecil yang saya lakukan setiap hari:
+              dari menonton film tanpa subtitle, ganti bahasa ponsel, sampai
+              berbicara sendiri di depan cermin.
+            </p>
+            <a href="#artikel-1" class="read-more">Baca Selengkapnya <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- Artikel 2 -->
+        <article class="card blog-card">
+          <img src="https://images.pexels.com/photos/6549849/pexels-photo-6549849.jpeg?auto=compress&cs=tinysrgb&w=940"
+               alt="Seseorang menulis dan belajar dengan buku" loading="lazy" />
+          <div class="blog-body">
+            <span class="blog-date"><i class="fa-regular fa-calendar"></i> 28 November 2026</span>
+            <h3>Pengalaman Kuliah di STBA-JIA: Semester Pertama hingga Sekarang</h3>
+            <p>
+              Cerita jujur tentang kuliah di Sekolah Tinggi Bahasa Asing: dosen
+              yang inspiratif, tugas terjemahan yang menantang, hingga keseruan
+              conversation class. Bagaimana kampus kecil bisa memberi pengalaman besar.
+            </p>
+            <a href="#artikel-2" class="read-more">Baca Selengkapnya <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+        <!-- Artikel 3 -->
+        <article class="card blog-card">
+          <img src="https://images.pexels.com/photos/8199557/pexels-photo-8199557.jpeg?auto=compress&cs=tinysrgb&w=940"
+               alt="Mahasiswi belajar dengan laptop dan buku" loading="lazy" />
+          <div class="blog-body">
+            <span class="blog-date"><i class="fa-regular fa-calendar"></i> 10 November 2026</span>
+            <h3>Kenapa Mahasiswa Bahasa Juga Perlu Belajar Komputer</h3>
+            <p>
+              MK Komputer mengajarkan saya bahwa kemampuan bahasa saja belum cukup.
+              Dari membuat website sederhana ini pun saya belajar bahwa literasi
+              digital adalah keterampilan wajib mahasiswa era sekarang.
+            </p>
+            <a href="#artikel-3" class="read-more">Baca Selengkapnya <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand">ANGGIT<span>.</span></a>
+          <p>
+            Website pribadi Anggit Setia Aji Pratama &mdash; mahasiswa STBA-JIA.
+            Dibuat untuk tugas mata kuliah MK Komputer STBA-JIA.
+          </p>
+        </div>
+
+        <div>
+          <h4>Menu</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="profil.html">Profil</a></li>
+            <li><a href="portofolio.html">Portofolio</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Hubungi Saya</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:anggit.pratama@student.stbajia.ac.id">anggit.pratama@student.stbajia.ac.id</a></li>
+            <li><a href="https://wa.me/6281234567890" target="_blank" rel="noopener">WhatsApp: +62 812-3456-7890</a></li>
+            <li><a href="https://www.instagram.com/anggit.sap" target="_blank" rel="noopener">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        &copy; 2026 Anggit Setia Aji Pratama. Seluruh hak cipta dilindungi.
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
