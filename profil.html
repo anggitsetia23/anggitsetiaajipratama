@@ -1,250 +1,442 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Profil | ANGGIT. — Anggit Setia Aji Pratama</title>
-  <meta name="description" content="Profil Anggit Setia Aji Pratama: sosial media, riwayat pendidikan, pengalaman, dan hobi." />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil | Anggit Setia Aji Pratama</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
-  <link rel="stylesheet" href="style.css" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f5f2eb;
+            color: #243247;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #14243a;
+            color: white;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 22px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: #d8bd86;
+        }
+
+        .hero {
+            background: #203650;
+            color: white;
+            text-align: center;
+            padding: 75px 20px;
+        }
+
+        .hero p {
+            color: #d8bd86;
+            letter-spacing: 3px;
+            font-size: 13px;
+            margin-bottom: 12px;
+        }
+
+        .hero h1 {
+            font-size: 36px;
+            margin-bottom: 12px;
+        }
+
+        .hero .subtitle {
+            color: #e0e5ec;
+            letter-spacing: 0;
+            font-size: 15px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 55px auto;
+            padding: 0 22px;
+        }
+
+        .section {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+        }
+
+        .section h2 {
+            color: #14243a;
+            font-size: 23px;
+            margin-bottom: 22px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid #d8bd86;
+        }
+
+        .section-intro {
+            color: #687486;
+            margin-bottom: 20px;
+        }
+
+        .timeline {
+            border-left: 2px solid #d8bd86;
+            padding-left: 24px;
+            margin-left: 8px;
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 25px;
+        }
+
+        .timeline-item:last-child {
+            margin-bottom: 5px;
+        }
+
+        .timeline-item::before {
+            content: "";
+            position: absolute;
+            left: -32px;
+            top: 8px;
+            width: 13px;
+            height: 13px;
+            background: #d8bd86;
+            border-radius: 50%;
+        }
+
+        .timeline-item h3 {
+            color: #203650;
+            font-size: 17px;
+            margin-bottom: 3px;
+        }
+
+        .timeline-item .date {
+            color: #9a7b43;
+            font-size: 13px;
+            font-weight: bold;
+            margin-bottom: 6px;
+        }
+
+        .timeline-item p {
+            color: #667085;
+            font-size: 14px;
+        }
+
+        .hobby-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 18px;
+        }
+
+        .hobby-card {
+            background: #f5f2eb;
+            padding: 22px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .hobby-card .symbol {
+            font-size: 30px;
+            margin-bottom: 8px;
+        }
+
+        .hobby-card h3 {
+            color: #203650;
+            font-size: 17px;
+        }
+
+        .social-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .social-links a {
+            display: inline-block;
+            padding: 11px 23px;
+            background: #203650;
+            color: white;
+            text-decoration: none;
+            border-radius: 7px;
+            transition: 0.3s;
+            font-size: 14px;
+        }
+
+        .social-links a:hover {
+            background: #9a7b43;
+        }
+
+        footer {
+            background: #14243a;
+            color: #dce2ea;
+            text-align: center;
+            padding: 24px 15px;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                justify-content: center;
+                text-align: center;
+            }
+
+            nav {
+                justify-content: center;
+                gap: 13px;
+            }
+
+            .hero h1 {
+                font-size: 27px;
+            }
+
+            .section {
+                padding: 23px 18px;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
-  <!-- ========== NAVBAR ========== -->
-  <header class="navbar">
-    <nav class="container nav-inner">
-      <a href="index.html" class="brand">ANGGIT<span>.</span></a>
+    <header>
+        <div class="logo">ANGGIT.</div>
 
-      <button class="nav-toggle" aria-label="Buka menu navigasi" aria-expanded="false" onclick="this.setAttribute('aria-expanded', document.getElementById('navMenu').classList.toggle('open') ? 'true' : 'false')">
-        <span></span><span></span><span></span>
-      </button>
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="profil.html" class="active">Profil</a>
+            <a href="portofolio.html">Portofolio</a>
+            <a href="blog.html">Blog</a>
+            <a href="kontak.html">Kontak</a>
+        </nav>
+    </header>
 
-      <ul class="nav-links" id="navMenu">
-        <li><a href="index.html">Beranda</a></li>
-        <li><a href="profil.html" class="active">Profil</a></li>
-        <li><a href="portofolio.html">Portofolio</a></li>
-        <li><a href="blog.html">Blog</a></li>
-        <li><a href="kontak.html">Kontak</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <!-- ========== HEADER HALAMAN ========== -->
-  <section class="page-hero">
-    <div class="container">
-      <h1>Tentang Saya</h1>
-      <p>
-        Sekilas perjalanan, keterampilan, dan minat saya &mdash; dari sosial media,
-        pendidikan, pengalaman berorganisasi, hingga hobi pribadi.
-      </p>
-    </div>
-  </section>
-
-  <!-- ========== 1. SOSIAL MEDIA ========== -->
-  <section>
-    <div class="container">
-      <h2 class="section-title">Sosial <span class="accent">Media</span></h2>
-      <p class="section-subtitle">Temukan dan ikuti saya di platform sosial media berikut.</p>
-
-      <div class="social-grid">
-        <a href="https://www.instagram.com/anggit.sap" target="_blank" rel="noopener" class="card social-card">
-          <div class="card-icon"><i class="fa-brands fa-instagram"></i></div>
-          <div>
-            <h3>Instagram</h3>
-            <span class="handle">@anggit.sap</span><br />
-            <span class="visit">Kunjungi profil <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-          </div>
-        </a>
-
-        <a href="https://www.linkedin.com/in/anggit-setia-aji-pratama" target="_blank" rel="noopener" class="card social-card">
-          <div class="card-icon"><i class="fa-brands fa-linkedin-in"></i></div>
-          <div>
-            <h3>LinkedIn</h3>
-            <span class="handle">Anggit Setia Aji Pratama</span><br />
-            <span class="visit">Kunjungi profil <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-          </div>
-        </a>
-
-        <a href="https://www.tiktok.com/@anggit.sap" target="_blank" rel="noopener" class="card social-card">
-          <div class="card-icon"><i class="fa-brands fa-tiktok"></i></div>
-          <div>
-            <h3>TikTok</h3>
-            <span class="handle">@anggit.sap</span><br />
-            <span class="visit">Kunjungi profil <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
-          </div>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== 2. PENDIDIKAN ========== -->
-  <section style="background-color: #fff; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
-    <div class="container">
-      <h2 class="section-title">Riwayat <span class="accent">Pendidikan</span></h2>
-      <p class="section-subtitle">Perjalanan akademik saya dari bangku SMA hingga perguruan tinggi saat ini.</p>
-
-      <div class="timeline">
-        <div class="timeline-item">
-          <span class="timeline-period">2023 &mdash; Sekarang</span>
-          <h3>S-1 Sastra Inggris</h3>
-          <p class="place">Sekolah Tinggi Bahasa Asing (STBA) JIA, Jakarta</p>
-          <p>
-            Menekuni kajian linguistik, terjemahan, dan sastra Inggris.
-            Aktif dalam conversation class, seminar bahasa, dan tugas proyek
-            berbasis riset kecil di setiap semester.
-          </p>
+    <section class="hero">
+        <p>TENTANG SAYA</p>
+        <h1>Profil Pribadi</h1>
+        <div class="subtitle">
+            Mengenal perjalanan pendidikan, pengalaman, dan kehidupan saya.
         </div>
+    </section>
 
-        <div class="timeline-item">
-          <span class="timeline-period">2020 &mdash; 2023</span>
-          <h3>SMA &mdash; Jurusan Bahasa</h3>
-          <p class="place">SMA Negeri 1 (Contoh &mdash; sesuaikan dengan sekolah asal)</p>
-          <p>
-            Lulus dengan nilai memuaskan. Aktif dalam English Club,
-            lomba debat bahasa Inggris tingkat pelajar, dan kegiatan
-            piket kelas serta panitia acara sekolah.
-          </p>
-        </div>
+    <main class="container">
 
-        <div class="timeline-item">
-          <span class="timeline-period">2017 &mdash; 2020</span>
-          <h3>SMP</h3>
-          <p class="place">SMP Negeri (Contoh &mdash; sesuaikan dengan sekolah asal)</p>
-          <p>
-            Mulai mengenal bahasa Inggris secara mendalam dan tertarik
-            pada pelajaran bahasa, literasi, serta kegiatan ekstrakurikuler.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
+        <!-- PENDIDIKAN -->
+        <section class="section">
+            <h2>Riwayat Pendidikan</h2>
 
-  <!-- ========== 3. PEKERJAAN / PENGALAMAN ========== -->
-  <section>
-    <div class="container">
-      <h2 class="section-title">Pengalaman &amp; <span class="accent">Kegiatan</span></h2>
-      <p class="section-subtitle">Pengalaman kerja, magang, organisasi, dan aktivitas lain yang membentuk kemampuan saya.</p>
+            <div class="timeline">
 
-      <div class="timeline">
-        <div class="timeline-item">
-          <span class="timeline-period">2025 &mdash; Sekarang</span>
-          <h3>Anggota Divisi Publikasi &amp; Dokumentasi</h3>
-          <p class="place">Himpunan Mahasiswa Sastra Inggris STBA-JIA</p>
-          <p>
-            Mengelola konten media sosial himpunan: menulis caption dwibahasa,
-            mendokumentasikan kegiatan, dan merancang poster acara sederhana.
-          </p>
-        </div>
+                <div class="timeline-item">
+                    <h3>SD Negeri 1 Randegan</h3>
+                    <div class="date">2005 – 2011</div>
+                    <p>Pendidikan Sekolah Dasar.</p>
+                </div>
 
-        <div class="timeline-item">
-          <span class="timeline-period">2024 &mdash; 2025</span>
-          <h3>Magang &mdash; Penerjemah Dokumen (Part-time)</h3>
-          <p class="place">Studio Penerjemahan Lokal, Jakarta</p>
-          <p>
-            Membantu menerjemahkan dokumen umum dari bahasa Inggris ke Indonesia,
-            memeriksa tata bahasa (proofreading), dan mengelola berkas teks.
-          </p>
-        </div>
+                <div class="timeline-item">
+                    <h3>MTs Ma'arif NU 1 Wangon</h3>
+                    <div class="date">2011 – 2014</div>
+                    <p>Pendidikan Madrasah Tsanawiyah.</p>
+                </div>
 
-        <div class="timeline-item">
-          <span class="timeline-period">2024</span>
-          <h3>Panitia Seminar Nasional Bahasa</h3>
-          <p class="place">STBA-JIA</p>
-          <p>
-            Menjadi bagian dari panitia penyelenggara seminar bahasa tingkat
-            kampus: melayani pendaftaran peserta dan menjadi moderator acara.
-          </p>
-        </div>
+                <div class="timeline-item">
+                    <h3>SMK Bunda Satria Wangon</h3>
+                    <div class="date">2014 – 2016</div>
+                    <p>Jurusan Teknik Kendaraan Ringan.</p>
+                </div>
 
-        <div class="timeline-item">
-          <span class="timeline-period">2023 &mdash; Sekarang</span>
-          <h3>Guru Les Privat Bahasa Inggris</h3>
-          <p class="place">Les privat mandiri</p>
-          <p>
-            Membimbing siswa SMP &amp; SMA dalam grammar, vocabulary, dan
-            persiapan ujian bahasa Inggris secara tatap muka maupun daring.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
+                <div class="timeline-item">
+                    <h3>Sekolah Tinggi Bahasa Asing JIA</h3>
+                    <div class="date">2025 – Sekarang</div>
+                    <p>Program Studi Sastra Jepang.</p>
+                </div>
 
-  <!-- ========== 4. HOBI ========== -->
-  <section style="background-color: #fff; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
-    <div class="container">
-      <h2 class="section-title">Hobi &amp; <span class="accent">Minat</span></h2>
-      <p class="section-subtitle">Aktivitas yang saya gemari di waktu luang dan cara saya menjaga produktivitas.</p>
+            </div>
+        </section>
 
-      <div class="hobby-grid">
-        <article class="card hobby-card">
-          <div class="card-icon"><i class="fa-solid fa-book-open"></i></div>
-          <h3>Membaca</h3>
-          <p>Novel, artikel bahasa Inggris, dan buku pengembangan diri.</p>
-        </article>
+        <!-- ORGANISASI -->
+        <section class="section">
+            <h2>Pengalaman Organisasi</h2>
 
-        <article class="card hobby-card">
-          <div class="card-icon"><i class="fa-solid fa-pen-nib"></i></div>
-          <h3>Menulis</h3>
-          <p>Menulis catatan, opini, dan cerita pendek di blog pribadi.</p>
-        </article>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h3>Anggota Karang Taruna Desa Randegan</h3>
+                    <div class="date">2013 – 2015</div>
+                    <p>
+                        Berpartisipasi dalam kegiatan kepemudaan dan
+                        kegiatan sosial di lingkungan desa.
+                    </p>
+                </div>
+            </div>
+        </section>
 
-        <article class="card hobby-card">
-          <div class="card-icon"><i class="fa-solid fa-camera-retro"></i></div>
-          <h3>Fotografi</h3>
-          <p>Mendokumentasikan perjalanan dan kegiatan dengan kamera ponsel.</p>
-        </article>
+        <!-- PEKERJAAN -->
+        <section class="section">
+            <h2>Pengalaman Pekerjaan</h2>
 
-        <article class="card hobby-card">
-          <div class="card-icon"><i class="fa-solid fa-language"></i></div>
-          <h3>Belajar Bahasa Baru</h3>
-          <p>Mengulik kosakata baru melalui film, podcast, dan musik.</p>
-        </article>
-      </div>
-    </div>
-  </section>
+            <div class="timeline">
 
-  <!-- ========== FOOTER ========== -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <a href="index.html" class="brand">ANGGIT<span>.</span></a>
-          <p>
-            Website pribadi Anggit Setia Aji Pratama &mdash; mahasiswa STBA-JIA.
-            Dibuat untuk tugas mata kuliah MK Komputer STBA-JIA.
-          </p>
-        </div>
+                <div class="timeline-item">
+                    <h3>Part Time di Car Wash</h3>
+                    <div class="date">2012 – 2013</div>
+                    <p>
+                        Bekerja paruh waktu dalam bidang jasa pencucian kendaraan.
+                    </p>
+                </div>
 
-        <div>
-          <h4>Menu</h4>
-          <ul class="footer-links">
-            <li><a href="index.html">Beranda</a></li>
-            <li><a href="profil.html">Profil</a></li>
-            <li><a href="portofolio.html">Portofolio</a></li>
-            <li><a href="blog.html">Blog</a></li>
-            <li><a href="kontak.html">Kontak</a></li>
-          </ul>
-        </div>
+                <div class="timeline-item">
+                    <h3>Part Time sebagai Operator Warnet</h3>
+                    <div class="date">2014 – 2016</div>
+                    <p>
+                        Bekerja paruh waktu sebagai operator warung internet.
+                    </p>
+                </div>
 
-        <div>
-          <h4>Hubungi Saya</h4>
-          <ul class="footer-links">
-            <li><a href="mailto:anggit.pratama@student.stbajia.ac.id">anggit.pratama@student.stbajia.ac.id</a></li>
-            <li><a href="https://wa.me/6281234567890" target="_blank" rel="noopener">WhatsApp: +62 812-3456-7890</a></li>
-            <li><a href="https://www.instagram.com/anggit.sap" target="_blank" rel="noopener">Instagram</a></li>
-          </ul>
-        </div>
-      </div>
+                <div class="timeline-item">
+                    <h3>Peserta Magang – Pertamina Lubricants</h3>
+                    <div class="date">2016 | 2 Bulan</div>
+                    <p>
+                        Mengikuti kegiatan praktik kerja lapangan
+                        untuk memperoleh pengalaman di dunia industri.
+                    </p>
+                </div>
 
-      <div class="footer-bottom">
-        &copy; 2026 Anggit Setia Aji Pratama. Seluruh hak cipta dilindungi.
-      </div>
-    </div>
-  </footer>
+                <div class="timeline-item">
+                    <h3>Peserta Magang – PT MLA (Pabrik Triplet)</h3>
+                    <div class="date">2016 | 1 Bulan</div>
+                    <p>
+                        Memperoleh pengalaman kerja dan mengenal
+                        lingkungan operasional pabrik.
+                    </p>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>Quality Control – PT Yamaha Indonesia Motor Manufacturing</h3>
+                    <div class="date">2016 – 2017</div>
+                    <p>
+                        Bekerja di bagian Quality Control dengan tugas
+                        melakukan pemeriksaan dan menjaga kualitas produk.
+                    </p>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>Operator Painting Spray – PT Yamaha Music Manufacturing Asia</h3>
+                    <div class="date">2018 – 2020</div>
+                    <p>
+                        Bertugas di bagian pengecatan menggunakan metode
+                        painting spray serta menangani limbah B3 dan non-B3.
+                    </p>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>Pendidikan Bahasa Jepang di LPK</h3>
+                    <div class="date">2021 – 2022 | 1 Tahun 6 Bulan</div>
+                    <p>
+                        Mengikuti pembelajaran bahasa Jepang sebagai
+                        persiapan untuk bekerja di Jepang.
+                    </p>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>Admin Agen J&T dan Mitra ShopeeFood</h3>
+                    <div class="date">2022</div>
+                    <p>
+                        Bekerja sebagai admin agen pengiriman J&T selama
+                        dua bulan dan menjalani pekerjaan paruh waktu
+                        sebagai mitra ShopeeFood.
+                    </p>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>Welder Profesional di Jepang</h3>
+                    <div class="date">2022 – Sekarang</div>
+                    <p>
+                        Bekerja di bidang welding dengan mengutamakan
+                        ketelitian, keterampilan, keselamatan, dan kualitas
+                        dalam setiap proses pengelasan.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- HOBI -->
+        <section class="section">
+            <h2>Hobi dan Minat</h2>
+            <p class="section-intro">
+                Saya menyukai aktivitas olahraga yang dapat menjaga
+                kebugaran tubuh dan memberikan semangat dalam menjalani
+                aktivitas sehari-hari.
+            </p>
+
+            <div class="hobby-grid">
+
+                <div class="hobby-card">
+                    <div class="symbol">🏸</div>
+                    <h3>Badminton</h3>
+                </div>
+
+                <div class="hobby-card">
+                    <div class="symbol">🏃</div>
+                    <h3>Jogging</h3>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- MEDIA SOSIAL -->
+        <section class="section">
+            <h2>Media Sosial</h2>
+            <p class="section-intro">
+                Temukan dan ikuti saya melalui media sosial berikut.
+            </p>
+
+            <div class="social-links">
+                <a href="https://www.instagram.com/gito_anggito/"
+                   target="_blank" rel="noopener noreferrer">
+                    Instagram
+                </a>
+
+                <a href="https://www.facebook.com/share/1Qtpe9iCLC/"
+                   target="_blank" rel="noopener noreferrer">
+                    Facebook
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Anggit Setia Aji Pratama. All Rights Reserved.</p>
+    </footer>
 
 </body>
 </html>
