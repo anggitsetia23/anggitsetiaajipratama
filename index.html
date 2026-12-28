@@ -1,27 +1,28 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Personal website Anggit Setia Aji Pratama.">
-  <title>Anggit Setia Aji Pratama | Personal Website</title>
+
+  <meta name="description" content="Website pribadi Anggit Setia Aji Pratama. Mengenal perjalanan, pendidikan, pengalaman kerja, dan kehidupan di Jepang.">
+
+  <title>Beranda | Anggit Setia Aji Pratama</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
   <style>
+
     :root {
-      --cream: #fff8ed;
+      --navy: #24344b;
+      --orange: #df9451;
+      --cream: #faf7f2;
       --white: #ffffff;
-      --dark: #243044;
-      --muted: #667085;
-      --mint: #b9e5df;
-      --coral: #ff927e;
-      --yellow: #f9d978;
-      --lavender: #afa8e8;
-      --blue: #9dc6ed;
+      --text: #526071;
+      --border: #e9edf1;
+      --background: #f8f9fb;
     }
 
     * {
@@ -35,551 +36,612 @@
     }
 
     body {
-      background: var(--cream);
-      color: var(--dark);
       font-family: 'DM Sans', sans-serif;
-      line-height: 1.7;
-    }
-
-    img {
-      max-width: 100%;
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.8;
     }
 
     a {
+      color: inherit;
       text-decoration: none;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .container {
+      width: min(1120px, 90%);
+      margin: auto;
     }
 
     /* NAVBAR */
 
-    header {
-      background: rgba(255,248,237,0.95);
-      padding: 20px 8%;
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255,255,255,.97);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(12px);
+    }
+
+    .nav-inner {
+      min-height: 74px;
       display: flex;
       justify-content: space-between;
       align-items: center;
       gap: 20px;
-      flex-wrap: wrap;
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      border-bottom: 1px solid rgba(36,48,68,0.08);
-      backdrop-filter: blur(12px);
     }
 
-    .logo {
-      font-size: 25px;
-      font-weight: 800;
-      letter-spacing: 2px;
-      color: var(--dark);
-    }
-
-    .logo span {
-      color: var(--coral);
-    }
-
-    nav {
-      display: flex;
-      gap: 25px;
-      flex-wrap: wrap;
-    }
-
-    nav a {
-      color: var(--dark);
-      font-size: 13px;
+    .brand {
+      color: var(--navy);
+      font-size: 15px;
       font-weight: 700;
-      transition: 0.3s;
+      letter-spacing: 1px;
     }
 
-    nav a:hover {
-      color: #ed7966;
+    .brand span {
+      color: var(--orange);
     }
 
-    /* HERO */
-
-    .hero {
-      padding: 85px 10%;
-      display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
+    .nav-links {
+      display: flex;
       align-items: center;
+      gap: 8px;
+    }
+
+    .nav-links a {
+      padding: 8px 13px;
+      font-size: 13px;
+      font-weight: 600;
+      border-radius: 8px;
+      transition: .25s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      background: #fff1e3;
+      color: #ad652d;
+    }
+
+    /* HERO BANNER */
+
+    .home-hero {
+      background-image:
+        linear-gradient(
+          90deg,
+          rgba(20,34,55,.95),
+          rgba(20,34,55,.78),
+          rgba(20,34,55,.45)
+        ),
+        url("images/portfolio-hero.webp");
+
+      background-size: cover;
+      background-position: center;
+      padding: 65px 0;
+      color: white;
+    }
+
+    .hero-inner {
+      display: grid;
+      grid-template-columns: 1.4fr .8fr;
       gap: 60px;
-      background: var(--cream);
-      overflow: hidden;
+      align-items: center;
     }
 
     .hero-label {
-      display: inline-block;
-      padding: 8px 17px;
-      background: var(--mint);
-      border-radius: 30px;
+      color: #ffd0a4;
       font-size: 11px;
-      font-weight: 800;
-      letter-spacing: 1.5px;
-      margin-bottom: 25px;
+      letter-spacing: 2.5px;
+      font-weight: 700;
+      margin-bottom: 17px;
     }
 
-    .hero h1 {
+    .hero-title {
       font-family: 'Playfair Display', serif;
-      font-size: clamp(38px, 5vw, 65px);
-      line-height: 1.15;
-      margin-bottom: 22px;
+      font-size: clamp(32px, 4vw, 54px);
+      line-height: 1.2;
+      margin-bottom: 20px;
+      font-weight: 600;
     }
 
-    .hero h1 span {
-      color: #ed7966;
+    .hero-title span {
+      color: #efb27d;
     }
 
-    .hero-text p {
-      color: var(--muted);
-      max-width: 590px;
-      font-size: 15px;
-      line-height: 1.9;
+    .hero-description {
+      max-width: 560px;
+      color: #e5eaf0;
+      font-size: 14px;
+      margin-bottom: 25px;
     }
 
     .hero-buttons {
       display: flex;
-      gap: 13px;
       flex-wrap: wrap;
-      margin-top: 30px;
+      gap: 12px;
     }
 
     .btn {
       display: inline-block;
-      padding: 13px 24px;
-      border-radius: 30px;
+      border-radius: 8px;
+      padding: 12px 22px;
       font-size: 13px;
       font-weight: 700;
-      transition: 0.3s;
+      transition: .25s;
     }
 
     .btn-primary {
-      background: var(--dark);
-      color: white;
+      color: #263348;
+      background: #efb27d;
     }
 
     .btn-primary:hover {
-      background: #ed7966;
-      transform: translateY(-3px);
+      background: #ffd2aa;
     }
 
-    .btn-secondary {
-      background: var(--yellow);
-      color: var(--dark);
+    .btn-outline {
+      color: white;
+      border: 1px solid rgba(255,255,255,.6);
     }
 
-    .btn-secondary:hover {
-      background: #f2c956;
-      transform: translateY(-3px);
+    .btn-outline:hover {
+      background: rgba(255,255,255,.15);
     }
 
-    .hero-visual {
-      position: relative;
+    /* FOTO PROFIL */
+
+    .hero-photo-wrap {
       display: flex;
       justify-content: center;
       align-items: center;
     }
 
-    .hero-photo-bg {
-      position: absolute;
-      width: 340px;
-      height: 400px;
-      background: var(--lavender);
-      border-radius: 48% 52% 45% 55%;
-      transform: rotate(7deg);
-    }
-
     .hero-photo {
-      position: relative;
-      width: 300px;
-      height: 380px;
+      width: 265px;
+      max-width: 100%;
+      aspect-ratio: 4 / 5;
       object-fit: cover;
       object-position: center;
-      border-radius: 180px 180px 25px 25px;
-      border: 8px solid white;
-      box-shadow: 0 15px 40px rgba(36,48,68,0.12);
-    }
-
-    .floating-note {
-      position: absolute;
-      bottom: 25px;
-      left: -10px;
-      background: var(--yellow);
-      padding: 12px 18px;
-      border-radius: 15px;
-      font-size: 12px;
-      font-weight: 800;
-      transform: rotate(-5deg);
-      box-shadow: 0 8px 20px rgba(36,48,68,0.1);
+      border-radius: 14px;
+      border: 5px solid rgba(255,255,255,.85);
+      box-shadow: 0 20px 40px rgba(0,0,0,.25);
     }
 
     /* GENERAL SECTION */
 
-    section {
-      padding: 85px 10%;
+    .section {
+      padding: 65px 0;
+    }
+
+    .section-label {
+      color: #b8753b;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
     }
 
     .section-heading {
-      margin-bottom: 35px;
-    }
-
-    .section-tag {
-      display: inline-block;
-      padding: 7px 15px;
-      border-radius: 25px;
-      background: var(--yellow);
-      font-size: 11px;
-      font-weight: 800;
-      letter-spacing: 1.5px;
-      margin-bottom: 14px;
+      margin-bottom: 28px;
     }
 
     h2 {
+      color: var(--navy);
       font-family: 'Playfair Display', serif;
-      font-size: clamp(30px, 4vw, 42px);
-      line-height: 1.25;
+      font-size: clamp(27px, 3vw, 36px);
+      line-height: 1.3;
       margin-bottom: 12px;
     }
 
-    .section-description {
-      max-width: 700px;
-      color: var(--muted);
-      font-size: 15px;
-    }
-
-    /* ABOUT */
-
-    .about {
-      background: var(--white);
-    }
-
-    .about-card {
-      background: var(--mint);
-      padding: 38px;
-      border-radius: 25px;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .about-card p {
-      max-width: 850px;
-      font-size: 15px;
-      color: #344d4b;
-    }
-
-    .about-card .btn {
-      margin-top: 22px;
-    }
-
-    /* MY WORK */
-
-    .work-section {
-      background: #fff1e9;
-    }
-
-    .work-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 28px;
-      margin-top: 35px;
-    }
-
-    .work-card {
-      background: white;
-      border-radius: 22px;
-      overflow: hidden;
-      box-shadow: 0 8px 25px rgba(36,48,68,0.07);
-      transition: 0.3s;
-    }
-
-    .work-card:hover {
-      transform: translateY(-7px);
-    }
-
-    .work-card img {
-      width: 100%;
-      height: 300px;
-      object-fit: cover;
-      display: block;
-    }
-
-    .work-info {
-      padding: 25px;
-    }
-
-    .work-number {
-      display: inline-block;
-      font-size: 11px;
-      font-weight: 800;
-      color: #ed7966;
-      letter-spacing: 2px;
-      margin-bottom: 7px;
-    }
-
-    .work-info h3 {
-      font-size: 21px;
+    h3 {
+      color: var(--navy);
+      font-size: 18px;
       margin-bottom: 8px;
     }
 
-    .work-info p {
+    .section-description {
+      max-width: 690px;
       font-size: 14px;
-      color: var(--muted);
     }
 
-    /* JAPAN MOMENTS */
+    /* INTRODUCTION */
 
-    .japan-section {
-      background: var(--white);
+    .intro-section {
+      background: white;
     }
 
-    .japan-grid {
+    .intro-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      align-items: start;
+      gap: 55px;
+    }
+
+    .intro-text p {
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    .text-link {
+      color: #ad652d;
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .text-link:hover {
+      text-decoration: underline;
+    }
+
+    /* HIGHLIGHT CARDS */
+
+    .highlight-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .highlight-card {
+      padding: 24px;
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      transition: .25s ease;
+    }
+
+    .highlight-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 25px rgba(36,52,75,.08);
+    }
+
+    .highlight-icon {
+      font-size: 28px;
+      margin-bottom: 15px;
+    }
+
+    .highlight-card h3 {
+      font-size: 16px;
+    }
+
+    .highlight-card p {
+      font-size: 13px;
+    }
+
+    /* FOTO DAN DOKUMENTASI */
+
+    .work-section {
+      background: white;
+    }
+
+    .gallery-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 30px;
-      margin-top: 35px;
-      align-items: start;
+      gap: 24px;
+      max-width: 960px;
+      margin: auto;
     }
 
-    .japan-card {
-      background: var(--cream);
-      border-radius: 22px;
+    .gallery-card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 14px;
       overflow: hidden;
-      border: 1px solid rgba(36,48,68,0.06);
-      transition: 0.3s;
+      box-shadow: 0 5px 20px rgba(36,52,75,.04);
     }
 
-    .japan-card:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 12px 28px rgba(36,48,68,0.08);
-    }
-
-    .japan-card img {
-      display: block;
+    .gallery-card img {
       width: 100%;
-      height: auto;
-      object-fit: contain;
-      background: #f5f2ed;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      transition: .4s ease;
     }
 
-    .japan-info {
-      padding: 25px;
+    .gallery-card img:hover {
+      transform: scale(1.025);
     }
 
-    .japan-info .season {
-      font-size: 11px;
-      font-weight: 800;
-      letter-spacing: 2px;
-      color: #ed7966;
+    .gallery-content {
+      padding: 20px 22px;
     }
 
-    .japan-info h3 {
-      font-family: 'Playfair Display', serif;
-      font-size: 25px;
-      margin: 7px 0;
+    .gallery-content span {
+      display: block;
+      color: #b8753b;
+      font-size: 10px;
+      letter-spacing: 1.5px;
+      font-weight: 700;
+      margin-bottom: 8px;
     }
 
-    .japan-info p {
-      color: var(--muted);
-      font-size: 14px;
+    .gallery-content p {
+      font-size: 13px;
     }
 
-    /* CLOSING QUOTE */
+    /* JAPANESE QUOTE */
 
     .quote-section {
-      background: var(--lavender);
-      padding: 65px 10%;
+      padding: 55px 0;
+      background: var(--cream);
       text-align: center;
     }
 
     .quote-section h2 {
-      font-size: clamp(25px, 4vw, 36px);
+      font-family: 'DM Sans', sans-serif;
+      font-size: clamp(19px, 3vw, 27px);
+      font-weight: 600;
+      color: var(--navy);
     }
 
     .quote-section p {
       font-size: 14px;
-      color: #45415f;
-      margin-top: 10px;
     }
 
     /* FOOTER */
 
-    footer {
-      background: var(--dark);
+    .footer {
+      background: #1d2a3d;
+      color: #c6cfda;
+      padding: 40px 0 20px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr;
+      gap: 30px;
+    }
+
+    .footer h3 {
+      font-size: 15px;
       color: white;
+      margin-bottom: 12px;
+    }
+
+    .footer p,
+    .footer a {
+      font-size: 13px;
+    }
+
+    .footer a {
+      display: block;
+      overflow-wrap: anywhere;
+      margin-bottom: 5px;
+    }
+
+    .footer a:hover {
+      color: #efb27d;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,.12);
       text-align: center;
-      padding: 28px 15px;
+      margin-top: 30px;
+      padding-top: 18px;
       font-size: 12px;
     }
 
-    footer span {
-      color: var(--yellow);
+    /* RESPONSIVE TABLET */
+
+    @media (max-width: 900px) {
+
+      .nav-inner {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 16px 0;
+        gap: 12px;
+      }
+
+      .hero-inner {
+        gap: 30px;
+      }
+
+      .highlight-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
     }
 
-    /* MOBILE */
+    /* RESPONSIVE HP */
 
-    @media (max-width: 750px) {
+    @media (max-width: 600px) {
 
-      header {
+      .brand {
+        font-size: 13px;
+      }
+
+      .nav-links {
         justify-content: center;
-        padding: 18px 6%;
+        flex-wrap: wrap;
+        gap: 4px;
       }
 
-      nav {
-        justify-content: center;
-        gap: 13px;
+      .nav-links a {
+        padding: 6px 9px;
+        font-size: 11px;
       }
 
-      nav a {
-        font-size: 12px;
+      .home-hero {
+        padding: 42px 0;
+        background-position: center;
       }
 
-      .hero {
+      .hero-inner {
         grid-template-columns: 1fr;
         text-align: center;
-        padding: 65px 7%;
-        gap: 55px;
+        gap: 30px;
       }
 
-      .hero-text p {
-        margin: auto;
+      .hero-photo-wrap {
+        grid-row: 1;
+      }
+
+      .hero-photo {
+        width: 185px;
       }
 
       .hero-buttons {
         justify-content: center;
       }
 
-      .hero-photo-bg {
-        width: 280px;
-        height: 340px;
+      .hero-title {
+        font-size: 34px;
       }
 
-      .hero-photo {
-        width: 250px;
-        height: 320px;
+      .section {
+        padding: 42px 0;
       }
 
-      .floating-note {
-        left: 0;
-      }
-
-      section {
-        padding: 60px 7%;
-      }
-
-      .about-card {
-        padding: 25px;
-      }
-
-      .work-grid,
-      .japan-grid {
+      .intro-grid,
+      .gallery-grid,
+      .footer-grid {
         grid-template-columns: 1fr;
+        gap: 20px;
       }
 
-      .work-card img {
-        height: 250px;
+      .highlight-grid {
+        gap: 12px;
       }
 
-      .japan-card img {
-        width: 100%;
-        height: auto;
+      .highlight-card {
+        padding: 16px;
       }
 
-      .quote-section {
-        padding: 55px 7%;
+      .highlight-card h3 {
+        font-size: 14px;
       }
+
+      .footer {
+        text-align: center;
+      }
+
     }
 
-    @media (max-width: 380px) {
-      nav {
-        gap: 9px;
-      }
-
-      nav a {
-        font-size: 11px;
-      }
-
-      .hero-photo {
-        width: 225px;
-        height: 290px;
-      }
-
-      .hero-photo-bg {
-        width: 250px;
-        height: 310px;
-      }
-    }
   </style>
 </head>
-
 
 <body>
 
   <!-- NAVBAR -->
-  <header>
-    <div class="logo">ANGGIT SETIA AJI PRATAMA</div>
 
-    <nav aria-label="Navigasi utama">
-      <a href="index.html" aria-current="page">Beranda</a>
-      <a href="profil.html">Profil</a>
-      <a href="portofolio.html">Portofolio</a>
-      <a href="blog.html">Blog</a>
-      <a href="kontak.html">Kontak</a>
-    </nav>
+  <header class="navbar">
+    <div class="container nav-inner">
+
+      <a href="index.html" class="brand">
+        ANGGIT SETIA AJI PRATAMA<span>.</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi utama">
+
+        <a href="index.html" class="active" aria-current="page">Beranda</a>
+        <a href="profil.html">Profil</a>
+        <a href="portofolio.html">Portofolio</a>
+        <a href="blog.html">Blog</a>
+        <a href="kontak.html">Kontak</a>
+
+      </nav>
+
+    </div>
   </header>
 
   <main>
 
-    <!-- HERO / BANNER UTAMA -->
-    <section class="hero" id="beranda">
+    <!-- HERO BANNER -->
 
-      <div class="hero-text">
+    <section class="home-hero">
 
-        <div class="hero-label">
-          PERSONAL WEBSITE · SASTRA JEPANG · JAPAN
+      <div class="container hero-inner">
+
+        <div class="hero-text">
+
+          <div class="hero-label">
+            PERSONAL WEBSITE · INDONESIA & JAPAN
+          </div>
+
+          <h1 class="hero-title">
+            Halo, saya<br>
+            <span>Anggit Setia Aji Pratama.</span>
+          </h1>
+
+          <p class="hero-description">
+            Selamat datang di website pribadi saya.
+            Saya merupakan mahasiswa Sastra Jepang sekaligus
+            seorang welder yang saat ini tinggal dan bekerja
+            di Jepang. Website ini menjadi ruang untuk
+            memperkenalkan perjalanan hidup, pengalaman,
+            pendidikan, karya, dan berbagai hal yang
+            menjadi bagian dari kehidupan saya.
+          </p>
+
+          <div class="hero-buttons">
+
+            <a href="profil.html" class="btn btn-primary">
+              Kenali Saya →
+            </a>
+
+            <a href="portofolio.html" class="btn btn-outline">
+              Lihat Portofolio
+            </a>
+
+          </div>
+
         </div>
 
-        <h1>
-          Halo, saya <span>Anggit Setia Aji Pratama.</span>
-        </h1>
+        <div class="hero-photo-wrap">
 
-        <p>
-          Selamat datang di website pribadi saya.
+          <img
+            src="images/profil-anggit.jpg"
+            class="hero-photo"
+            alt="Foto Anggit Setia Aji Pratama"
+          >
 
-          Saya merupakan mahasiswa Sastra Jepang yang juga
-          memiliki pengalaman profesional di bidang welding.
-          Saat ini saya menjalani kehidupan dan bekerja di Jepang.
+        </div>
 
-          Saya memiliki ketertarikan pada bahasa, budaya,
-          teknologi, fotografi, dan pengembangan diri.
-          Melalui website ini, saya ingin memperkenalkan
-          perjalanan, pengalaman, serta karya yang telah saya bangun.
-        </p>
+      </div>
 
-        <div class="hero-buttons">
+    </section>
 
-          <a class="btn btn-primary" href="profil.html">
-            Kenali Saya →
+
+    <!-- PENDAHULUAN -->
+
+    <section class="section intro-section">
+
+      <div class="container intro-grid">
+
+        <div>
+
+          <div class="section-label">
+            A LITTLE ABOUT ME
+          </div>
+
+          <h2>
+            Belajar, Berkembang,<br>
+            dan Terus Melangkah.
+          </h2>
+
+        </div>
+
+        <div class="intro-text">
+
+          <p>
+            Berasal dari Banyumas, Jawa Tengah, Indonesia,
+            saya memiliki ketertarikan terhadap bahasa,
+            budaya, teknologi, dan pengalaman baru.
+          </p>
+
+          <p>
+            Perjalanan pendidikan, pekerjaan, serta kehidupan
+            di Jepang memberikan banyak pengalaman berharga
+            dalam membentuk diri saya. Saya percaya bahwa
+            setiap pengalaman merupakan kesempatan untuk
+            belajar dan berkembang.
+          </p>
+
+          <a href="profil.html" class="text-link">
+            Mengenal saya lebih dekat →
           </a>
 
-          <a class="btn btn-secondary" href="portofolio.html">
-            Lihat Portofolio
-          </a>
-
-        </div>
-
-      </div>
-
-      <div class="hero-visual">
-
-        <div class="hero-photo-bg"></div>
-
-        <img
-          class="hero-photo"
-          src="images/profil-anggit.jpg"
-          alt="Anggit Setia Aji Pratama"
-          fetchpriority="high"
-        >
-
-        <div class="floating-note">
-          From Banyumas · Living in Japan
         </div>
 
       </div>
@@ -587,307 +649,253 @@
     </section>
 
 
-    <!-- TENTANG SAYA -->
-    <section class="about">
+    <!-- HIGHLIGHT -->
 
-      <div class="section-heading">
+    <section class="section">
 
-        <div class="section-tag">
-          A LITTLE ABOUT ME
+      <div class="container">
+
+        <div class="section-heading">
+
+          <div class="section-label">MY JOURNEY</div>
+
+          <h2>Hal yang Menjadi Bagian dari Saya</h2>
+
         </div>
 
-        <h2>
-          Belajar, Berkembang,<br>
-          dan Terus Berkarya.
-        </h2>
+        <div class="highlight-grid">
 
-        <p class="section-description">
-          Mengenal perjalanan dan hal-hal yang menjadi bagian
-          dari kehidupan saya.
-        </p>
+          <article class="highlight-card">
 
-      </div>
+            <div class="highlight-icon">🎓</div>
 
-      <div class="about-card">
+            <h3>Pendidikan</h3>
 
-        <p>
-          Berasal dari Banyumas, Jawa Tengah, saya memiliki
-          perjalanan yang mempertemukan dunia pendidikan,
-          pekerjaan, dan pengalaman lintas budaya.
+            <p>
+              Mahasiswa Sastra Jepang di Sekolah Tinggi
+              Bahasa Asing JIA.
+            </p>
 
-          Ketertarikan terhadap bahasa Jepang membawa saya
-          untuk terus mempelajari bahasa dan kebudayaan Jepang.
-          Sementara pengalaman bekerja di bidang welding
-          memberikan kesempatan untuk mengembangkan
-          keterampilan dan profesionalisme.
+          </article>
 
-          Bagi saya, belajar tidak berhenti di ruang kelas.
-          Setiap pekerjaan, lingkungan baru, dan pengalaman
-          merupakan kesempatan untuk berkembang.
-        </p>
+          <article class="highlight-card">
 
-        <a class="btn btn-primary" href="profil.html">
-          Kenali Perjalanan Saya →
-        </a>
+            <div class="highlight-icon">⚙️</div>
+
+            <h3>Karier</h3>
+
+            <p>
+              Bekerja sebagai welder dan mengembangkan
+              keterampilan profesional di Jepang.
+            </p>
+
+          </article>
+
+          <article class="highlight-card">
+
+            <div class="highlight-icon">🇯🇵</div>
+
+            <h3>Bahasa & Budaya</h3>
+
+            <p>
+              Mempelajari bahasa Jepang serta mengenal
+              budaya dan kehidupan masyarakatnya.
+            </p>
+
+          </article>
+
+          <article class="highlight-card">
+
+            <div class="highlight-icon">📷</div>
+
+            <h3>Minat & Hobi</h3>
+
+            <p>
+              Fotografi, membaca, olahraga, teknologi,
+              dan pengembangan diri.
+            </p>
+
+          </article>
+
+        </div>
 
       </div>
 
     </section>
 
 
-    <!-- HIGHLIGHT / FOKUS -->
-    <section class="work-section">
+    <!-- PENGALAMAN KERJA -->
 
-      <div class="section-heading">
+    <section class="section work-section">
 
-        <div class="section-tag">
-          MY INTEREST & JOURNEY
+      <div class="container">
+
+        <div class="section-heading">
+
+          <div class="section-label">
+            PROFESSIONAL JOURNEY
+          </div>
+
+          <h2>My Work</h2>
+
+          <p class="section-description">
+            Dokumentasi kegiatan dan pengalaman saya
+            dalam menjalani kehidupan profesional.
+          </p>
+
         </div>
 
-        <h2>
-          Hal yang Menjadi Bagian dari Saya
-        </h2>
+        <div class="gallery-grid">
 
-        <p class="section-description">
-          Beberapa bidang yang membentuk perjalanan
-          pendidikan, pekerjaan, dan pengembangan diri saya.
-        </p>
+          <article class="gallery-card">
 
-      </div>
+            <img
+              src="images/my-work-1.jpg"
+              alt="Dokumentasi pengalaman pekerjaan Anggit"
+              loading="lazy"
+            >
 
-      <div class="work-grid">
+            <div class="gallery-content">
 
-        <article class="work-card">
-          <div class="work-info">
-            <div class="work-number">01 · EDUCATION</div>
-            <h3>Sastra Jepang</h3>
-            <p>
-              Mempelajari bahasa, budaya, dan kehidupan
-              masyarakat Jepang sebagai bagian dari
-              perjalanan akademik.
-            </p>
-          </div>
-        </article>
+              <span>PROFESSIONAL EXPERIENCE</span>
 
-        <article class="work-card">
-          <div class="work-info">
-            <div class="work-number">02 · PROFESSIONAL</div>
-            <h3>Welding</h3>
-            <p>
-              Mengembangkan keterampilan pengelasan,
-              ketelitian, kedisiplinan, dan pengalaman
-              dalam lingkungan kerja.
-            </p>
-          </div>
-        </article>
+              <h3>Work Experience</h3>
 
-        <article class="work-card">
-          <div class="work-info">
-            <div class="work-number">03 · LANGUAGE & CULTURE</div>
-            <h3>Bahasa dan Budaya</h3>
-            <p>
-              Memperluas wawasan melalui pembelajaran
-              bahasa dan pemahaman budaya dari berbagai
-              lingkungan.
-            </p>
-          </div>
-        </article>
+              <p>
+                Pengalaman bekerja dan mengembangkan
+                keterampilan dalam lingkungan industri.
+              </p>
 
-        <article class="work-card">
-          <div class="work-info">
-            <div class="work-number">04 · PERSONAL GROWTH</div>
-            <h3>Kreativitas dan Teknologi</h3>
-            <p>
-              Mengeksplorasi fotografi, teknologi,
-              keterampilan digital, serta berbagai
-              hal baru untuk pengembangan diri.
-            </p>
-          </div>
-        </article>
-
-      </div>
-
-      <div class="hero-buttons">
-        <a class="btn btn-primary" href="profil.html">
-          Lihat Profil Lengkap →
-        </a>
-      </div>
-
-    </section>
-
-
-    <!-- PERJALANAN PROFESIONAL -->
-    <section class="japan-section">
-
-      <div class="section-heading">
-
-        <div class="section-tag">
-          PROFESSIONAL JOURNEY
-        </div>
-
-        <h2>Pengalaman dan Aktivitas Kerja</h2>
-
-        <p class="section-description">
-          Dokumentasi sebagian perjalanan dan pengalaman
-          profesional saya.
-        </p>
-
-      </div>
-
-      <div class="japan-grid">
-
-        <article class="japan-card">
-
-          <img
-            src="images/my-work-1.jpg"
-            alt="Dokumentasi pengalaman pekerjaan"
-            loading="lazy"
-          >
-
-          <div class="japan-info">
-
-            <div class="season">
-              WORK EXPERIENCE · 01
             </div>
 
-            <h3>Work Experience</h3>
-
-            <p>
-              Bagian dari perjalanan dan pengalaman
-              profesional yang memberikan banyak
-              pembelajaran.
-            </p>
-
-          </div>
-
-        </article>
+          </article>
 
 
-        <article class="japan-card">
+          <article class="gallery-card">
 
-          <img
-            src="images/my-work-2.jpg"
-            alt="Dokumentasi aktivitas pekerjaan di Jepang"
-            loading="lazy"
-          >
+            <img
+              src="images/my-work-2.jpg"
+              alt="Dokumentasi pekerjaan Anggit di Jepang"
+              loading="lazy"
+            >
 
-          <div class="japan-info">
+            <div class="gallery-content">
 
-            <div class="season">
-              WORK EXPERIENCE · 02
+              <span>WORKING IN JAPAN</span>
+
+              <h3>Working in Japan</h3>
+
+              <p>
+                Perjalanan mengembangkan kemampuan
+                pengelasan, kedisiplinan, dan
+                profesionalisme di Jepang.
+              </p>
+
             </div>
 
-            <h3>Working in Japan</h3>
+          </article>
 
-            <p>
-              Pengalaman bekerja di Jepang sekaligus
-              mengembangkan keterampilan di bidang
-              welding.
-            </p>
-
-          </div>
-
-        </article>
-
-      </div>
-
-      <div class="hero-buttons">
-        <a class="btn btn-primary" href="portofolio.html">
-          Jelajahi Portofolio →
-        </a>
-      </div>
-
-    </section>
-
-
-    <!-- KEHIDUPAN DI JEPANG -->
-    <section class="work-section">
-
-      <div class="section-heading">
-
-        <div class="section-tag">
-          LIFE IN JAPAN
         </div>
 
-        <h2>Japan Moments</h2>
-
-        <p class="section-description">
-          Beberapa suasana dan pengalaman yang menjadi
-          bagian dari kehidupan saya selama berada di Jepang.
-        </p>
-
       </div>
 
-      <div class="japan-grid">
+    </section>
 
-        <article class="japan-card">
 
-          <img
-            src="images/sakura-japan.jpg"
-            alt="Keindahan bunga sakura di Jepang"
-            loading="lazy"
-          >
+    <!-- JAPAN MOMENTS -->
 
-          <div class="japan-info">
+    <section class="section">
 
-            <div class="season">
-              SPRING SEASON · 春
-            </div>
+      <div class="container">
 
-            <h3>Spring in Japan</h3>
+        <div class="section-heading">
 
-            <p>
-              Menikmati keindahan bunga Sakura saat musim
-              semi, dengan suasana yang menjadi salah satu
-              daya tarik kehidupan di Jepang.
-            </p>
-
+          <div class="section-label">
+            LIFE IN JAPAN
           </div>
 
-        </article>
+          <h2>Japan Moments</h2>
 
+          <p class="section-description">
+            Mengabadikan keindahan dan pengalaman
+            dari berbagai musim selama tinggal di Jepang.
+          </p>
 
-        <article class="japan-card">
+        </div>
 
-          <img
-            src="images/winter-japan.jpg"
-            alt="Suasana musim dingin di Jepang"
-            loading="lazy"
-          >
+        <div class="gallery-grid">
 
-          <div class="japan-info">
+          <article class="gallery-card">
 
-            <div class="season">
-              WINTER SEASON · 冬
+            <img
+              src="images/sakura-japan.jpg"
+              alt="Bunga sakura saat musim semi di Jepang"
+              loading="lazy"
+            >
+
+            <div class="gallery-content">
+
+              <span>SPRING SEASON · 春</span>
+
+              <h3>Spring in Japan</h3>
+
+              <p>
+                Keindahan bunga sakura yang menjadi
+                salah satu kenangan berkesan selama
+                menjalani kehidupan di Jepang.
+              </p>
+
             </div>
 
-            <h3>Winter in Japan</h3>
+          </article>
 
-            <p>
-              Menikmati suasana musim dingin, hamparan
-              salju, dan pengalaman berbeda dari
-              pergantian musim di Jepang.
-            </p>
 
-          </div>
+          <article class="gallery-card">
 
-        </article>
+            <img
+              src="images/winter-japan.jpg"
+              alt="Pemandangan musim dingin di Jepang"
+              loading="lazy"
+            >
+
+            <div class="gallery-content">
+
+              <span>WINTER SEASON · 冬</span>
+
+              <h3>Winter in Japan</h3>
+
+              <p>
+                Menikmati suasana musim dingin,
+                hamparan salju, dan keindahan alam
+                negeri matahari terbit.
+              </p>
+
+            </div>
+
+          </article>
+
+        </div>
 
       </div>
 
     </section>
 
 
-    <!-- PENUTUP -->
+    <!-- QUOTE -->
+
     <section class="quote-section">
 
-      <h2>
-        「学び続けることは、未来への一歩。」
-      </h2>
+      <div class="container">
 
-      <p>
-        Terus belajar adalah satu langkah menuju masa depan.
-      </p>
+        <h2 lang="ja">
+          「学び続けることは、未来への一歩。」
+        </h2>
+
+        <p>
+          Terus belajar adalah satu langkah menuju masa depan.
+        </p>
+
+      </div>
 
     </section>
 
@@ -895,41 +903,70 @@
 
 
   <!-- FOOTER -->
-  <footer>
 
-    <p>
-      <strong>ANGGIT SETIA AJI PRATAMA</strong>
-    </p>
+  <footer class="footer">
 
-    <p>
-      Personal Website · Learning, Work & Life in Japan
-    </p>
+    <div class="container">
 
-    <p>
-      <a href="mailto:anggitsetiaajipratama@gmail.com">
-        Email
-      </a>
-      &nbsp; | &nbsp;
-      <a
-        href="https://www.instagram.com/gito_anggito?evlk=NHFqdWV0Zmpna3Jl&utm_source=qr"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Instagram
-      </a>
-      &nbsp; | &nbsp;
-      <a
-        href="https://www.facebook.com/share/1EKgepfPrW/?mibextid=wwXIfr"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Facebook
-      </a>
-    </p>
+      <div class="footer-grid">
 
-    <p>
-      © 2026 Anggit Setia Aji Pratama. All Rights Reserved.
-    </p>
+        <div>
+
+          <h3>Anggit Setia Aji Pratama</h3>
+
+          <p>
+            Personal Website<br>
+            Indonesia · Japan
+          </p>
+
+        </div>
+
+        <div>
+
+          <h3>Navigasi</h3>
+
+          <a href="index.html">Beranda</a>
+          <a href="profil.html">Profil</a>
+          <a href="portofolio.html">Portofolio</a>
+          <a href="blog.html">Blog</a>
+          <a href="kontak.html">Kontak</a>
+
+        </div>
+
+        <div>
+
+          <h3>Hubungi Saya</h3>
+
+          <a href="mailto:anggitsetiaajipratama@gmail.com">
+            anggitsetiaajipratama@gmail.com
+          </a>
+
+          <a
+            href="https://www.instagram.com/gito_anggito/"
+            target="_blank"
+            rel="noopener noreferrer">
+            Instagram
+          </a>
+
+          <a
+            href="https://www.facebook.com/share/1EKgepfPrW/?mibextid=wwXIfr"
+            target="_blank"
+            rel="noopener noreferrer">
+            Facebook
+          </a>
+
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+
+        &copy; 2026 Anggit Setia Aji Pratama.
+        All Rights Reserved.
+
+      </div>
+
+    </div>
 
   </footer>
 
