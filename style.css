@@ -1593,3 +1593,41 @@ body:has(.portfolio-page) .navbar .nav-links a.active {
     font-size: 48px;
   }
 }
+/* =====================================
+   FINAL FIX PORTFOLIO
+===================================== */
+
+/* NAVBAR */
+body:has(.portfolio-page) .navbar {
+    background: rgba(255,255,255,.97);
+    border-bottom: 1px solid var(--pf-border);
+    box-shadow: 0 3px 15px rgba(0,0,0,.035);
+}
+
+body:has(.portfolio-page) .navbar .brand {
+    color: var(--pf-navy);
+}
+
+body:has(.portfolio-page) .navbar .brand span {
+    color: var(--pf-orange);
+}
+
+body:has(.portfolio-page) .navbar .nav-links a {
+    color: #596579;
+}
+
+body:has(.portfolio-page) .navbar .nav-links a:hover {
+    color: var(--pf-orange);
+    background: #fff7ef;
+}
+
+body:has(.portfolio-page) .navbar .nav-links a.active {
+    color: #b96f32;
+    background: #fff1e3;
+    font-weight: 700;
+}
+
+/* INTRODUCTION SPACING */
+.portfolio-page .portfolio-intro {
+    padding: 65px 0 48px;
+}
