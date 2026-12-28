@@ -1,144 +1,1510 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Blog | ANGGIT. — Anggit Setia Aji Pratama</title>
-  <meta name="description" content="Blog pribadi Anggit Setia Aji Pratama: catatan, opini, dan cerita seputar bahasa dan kuliah." />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Pilihan artikel edukasi tentang bahasa Jepang, pendidikan, teknologi, dan pengembangan diri.">
+
+  <title>Blog | Anggit Setia Aji Pratama</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    :root {
+      --navy: #24344b;
+      --orange: #df9451;
+      --cream: #faf7f2;
+      --white: #ffffff;
+      --text: #526071;
+      --border: #e9edf1;
+      --background: #f8f9fb;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 120px;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.8;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .container {
+      width: min(1120px, 90%);
+      margin: auto;
+    }
+
+    /* NAVBAR */
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255,255,255,.97);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(12px);
+    }
+
+    .nav-inner {
+      min-height: 74px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .brand {
+      color: var(--navy);
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .brand span {
+      color: var(--orange);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .nav-links a {
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 13px;
+      border-radius: 8px;
+      transition: .25s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      background: #fff1e3;
+      color: #ad652d;
+    }
+
+    /* BANNER BLOG */
+
+    .blog-hero {
+      background-image:
+        linear-gradient(
+          90deg,
+          rgba(20,34,55,.95),
+          rgba(20,34,55,.78),
+          rgba(20,34,55,.35)
+        ),
+        url("images/portfolio-hero.webp");
+
+      background-size: cover;
+      background-position: center;
+      padding: 65px 0;
+      color: white;
+    }
+
+    .hero-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      color: #ffd0a4;
+      margin-bottom: 12px;
+    }
+
+    .blog-hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(36px, 5vw, 52px);
+      line-height: 1.2;
+      margin-bottom: 18px;
+    }
+
+    .blog-hero p {
+      color: #e5eaf0;
+      font-size: 14px;
+      max-width: 600px;
+    }
+
+    /* DAFTAR ARTIKEL */
+
+    .blog-section {
+      padding: 55px 0 70px;
+    }
+
+    .section-label {
+      font-size: 11px;
+      color: #b8753b;
+      letter-spacing: 2px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .section-heading {
+      margin-bottom: 28px;
+    }
+
+    .section-heading h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 32px;
+      color: var(--navy);
+    }
+
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .blog-card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 5px 20px rgba(36,52,75,.035);
+      transition: .25s ease;
+    }
+
+    .blog-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 24px rgba(36,52,75,.09);
+    }
+
+    .blog-image {
+      display: block;
+      overflow: hidden;
+    }
+
+    .blog-card img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      transition: .4s;
+    }
+
+    .blog-card:hover img {
+      transform: scale(1.04);
+    }
+
+    .blog-body {
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .category {
+      color: #b8753b;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1.4px;
+      margin-bottom: 10px;
+    }
+
+    .blog-body h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 21px;
+      line-height: 1.4;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+
+    .blog-body p {
+      font-size: 13px;
+      margin-bottom: 20px;
+    }
+
+    .read-more {
+      font-size: 13px;
+      font-weight: 700;
+      color: #ad652d;
+      margin-top: auto;
+    }
+
+    .read-more:hover {
+      text-decoration: underline;
+    }
+
+    /* TAMPILAN ARTIKEL LENGKAP */
+
+    .article-reader {
+      display: none;
+      padding: 35px 0 65px;
+    }
+
+    .article-reader:target {
+      display: block;
+    }
+
+    .article-reader:target ~ .blog-index {
+      display: none;
+    }
+
+    .article-container {
+      width: min(820px, 90%);
+      margin: auto;
+    }
+
+    .back-link {
+      color: #ad652d;
+      display: inline-block;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .article-paper {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 38px;
+    }
+
+    .article-paper h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(27px, 4vw, 40px);
+      color: var(--navy);
+      line-height: 1.25;
+      margin-bottom: 15px;
+    }
+
+    .article-meta {
+      font-size: 12px;
+      color: #788391;
+      margin-bottom: 25px;
+    }
+
+    .article-cover {
+      width: 100%;
+      max-height: 300px;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 25px;
+    }
+
+    .article-paper p {
+      font-size: 15px;
+      line-height: 1.9;
+      margin-bottom: 17px;
+    }
+
+    .article-paper h2 {
+      color: var(--navy);
+      font-size: 20px;
+      line-height: 1.5;
+      margin-top: 28px;
+      margin-bottom: 12px;
+    }
+
+    .article-paper ul,
+    .article-paper ol {
+      padding-left: 22px;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    .article-paper li {
+      margin-bottom: 7px;
+    }
+
+    .article-note {
+      background: var(--cream);
+      border-left: 3px solid var(--orange);
+      padding: 18px;
+      border-radius: 8px;
+      margin: 22px 0;
+      font-size: 14px;
+    }
+
+    .article-note p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* SUMBER ARTIKEL */
+
+    .article-sources {
+      margin-top: 30px;
+      padding: 22px;
+      background: #f5f7fa;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+
+    .article-sources h2 {
+      font-size: 18px;
+      margin-top: 0;
+    }
+
+    .article-sources a {
+      color: #946029;
+      text-decoration: underline;
+      overflow-wrap: anywhere;
+    }
+
+    .article-sources p {
+      font-size: 12px;
+      margin-bottom: 10px;
+    }
+
+    .article-sources ol {
+      margin-bottom: 0;
+    }
+
+    .article-bottom {
+      border-top: 1px solid var(--border);
+      margin-top: 25px;
+      padding-top: 20px;
+    }
+
+    /* FOOTER */
+
+    .footer {
+      background: #1d2a3d;
+      color: #c6cfda;
+      padding: 40px 0 20px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr;
+      gap: 30px;
+    }
+
+    .footer h3 {
+      color: white;
+      font-size: 15px;
+      margin-bottom: 12px;
+    }
+
+    .footer p,
+    .footer a {
+      font-size: 13px;
+    }
+
+    .footer a {
+      display: block;
+      margin-bottom: 5px;
+      overflow-wrap: anywhere;
+    }
+
+    .footer a:hover {
+      color: #efb27d;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,.12);
+      text-align: center;
+      margin-top: 30px;
+      padding-top: 18px;
+      font-size: 12px;
+    }
+
+    /* RESPONSIVE TABLET */
+
+    @media (max-width: 900px) {
+
+      .nav-inner {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 16px 0;
+        gap: 12px;
+      }
+
+      .blog-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+    }
+
+    /* RESPONSIVE HP */
+
+    @media (max-width: 600px) {
+
+      .brand {
+        font-size: 13px;
+      }
+
+      .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 4px;
+      }
+
+      .nav-links a {
+        padding: 6px 9px;
+        font-size: 11px;
+      }
+
+      .blog-hero {
+        padding: 40px 0;
+      }
+
+      .blog-section {
+        padding: 35px 0 45px;
+      }
+
+      .blog-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+
+      .blog-card img {
+        max-height: 220px;
+      }
+
+      .article-paper {
+        padding: 22px;
+      }
+
+      .article-paper p {
+        font-size: 14px;
+      }
+
+      .article-paper h2 {
+        font-size: 18px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .footer {
+        text-align: center;
+      }
+
+    }
+
+  </style>
+
 </head>
+
 <body>
 
-  <!-- ========== NAVBAR ========== -->
+
+  <!-- NAVBAR -->
+
   <header class="navbar">
-    <nav class="container nav-inner">
-      <a href="index.html" class="brand">ANGGIT<span>.</span></a>
 
-      <button class="nav-toggle" aria-label="Buka menu navigasi" aria-expanded="false" onclick="this.setAttribute('aria-expanded', document.getElementById('navMenu').classList.toggle('open') ? 'true' : 'false')">
-        <span></span><span></span><span></span>
-      </button>
+    <div class="container nav-inner">
 
-      <ul class="nav-links" id="navMenu">
-        <li><a href="index.html">Beranda</a></li>
-        <li><a href="profil.html">Profil</a></li>
-        <li><a href="portofolio.html">Portofolio</a></li>
-        <li><a href="blog.html" class="active">Blog</a></li>
-        <li><a href="kontak.html">Kontak</a></li>
-      </ul>
-    </nav>
+      <a href="index.html" class="brand">
+        ANGGIT SETIA AJI PRATAMA<span>.</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi utama">
+
+        <a href="index.html">Beranda</a>
+        <a href="profil.html">Profil</a>
+        <a href="portofolio.html">Portofolio</a>
+        <a href="blog.html" class="active" aria-current="page">Blog</a>
+        <a href="kontak.html">Kontak</a>
+
+      </nav>
+
+    </div>
+
   </header>
 
-  <!-- ========== HEADER HALAMAN ========== -->
-  <section class="page-hero">
-    <div class="container">
-      <h1>Blog &amp; Catatan</h1>
-      <p>
-        Kumpulan artikel dan catatan pribadi seputar bahasa, kuliah,
-        dan pengalaman belajar saya di STBA-JIA.
-      </p>
-    </div>
-  </section>
 
-  <!-- ========== DAFTAR ARTIKEL ========== -->
-  <section>
-    <div class="container">
-      <div class="blog-grid">
+  <main>
 
-        <!-- Artikel 1 -->
-        <article class="card blog-card">
-          <img src="https://images.pexels.com/photos/32662455/pexels-photo-32662455.jpeg?auto=compress&cs=tinysrgb&w=940"
-               alt="Mahasiswa belajar di perpustakaan" loading="lazy" />
-          <div class="blog-body">
-            <span class="blog-date"><i class="fa-regular fa-calendar"></i> 12 Desember 2026</span>
-            <h3>5 Kebiasaan Sederhana untuk Lancar Berbahasa Inggris</h3>
-            <p>
-              Tidak perlu kursus mahal untuk lancar berbahasa Inggris. Di artikel ini
-              saya membagikan lima kebiasaan kecil yang saya lakukan setiap hari:
-              dari menonton film tanpa subtitle, ganti bahasa ponsel, sampai
-              berbicara sendiri di depan cermin.
-            </p>
-            <a href="#artikel-1" class="read-more">Baca Selengkapnya <i class="fa-solid fa-arrow-right"></i></a>
+
+    <!-- ARTIKEL 1 -->
+
+    <article class="article-reader" id="belajar-bahasa-jepang">
+
+      <div class="article-container">
+
+        <a href="#daftar-artikel" class="back-link">
+          ← Kembali ke Daftar Artikel
+        </a>
+
+        <div class="article-paper">
+
+          <div class="category">
+            JAPANESE LANGUAGE
           </div>
-        </article>
 
-        <!-- Artikel 2 -->
-        <article class="card blog-card">
-          <img src="https://images.pexels.com/photos/6549849/pexels-photo-6549849.jpeg?auto=compress&cs=tinysrgb&w=940"
-               alt="Seseorang menulis dan belajar dengan buku" loading="lazy" />
-          <div class="blog-body">
-            <span class="blog-date"><i class="fa-regular fa-calendar"></i> 28 November 2026</span>
-            <h3>Pengalaman Kuliah di STBA-JIA: Semester Pertama hingga Sekarang</h3>
-            <p>
-              Cerita jujur tentang kuliah di Sekolah Tinggi Bahasa Asing: dosen
-              yang inspiratif, tugas terjemahan yang menantang, hingga keseruan
-              conversation class. Bagaimana kampus kecil bisa memberi pengalaman besar.
-            </p>
-            <a href="#artikel-2" class="read-more">Baca Selengkapnya <i class="fa-solid fa-arrow-right"></i></a>
+          <h1>
+            Cara Menguasai Bahasa Jepang dengan Lebih Cepat
+            dan Efektif
+          </h1>
+
+          <div class="article-meta">
+            Artikel edukasi · Rangkuman referensi pembelajaran
           </div>
-        </article>
 
-        <!-- Artikel 3 -->
-        <article class="card blog-card">
-          <img src="https://images.pexels.com/photos/8199557/pexels-photo-8199557.jpeg?auto=compress&cs=tinysrgb&w=940"
-               alt="Mahasiswi belajar dengan laptop dan buku" loading="lazy" />
-          <div class="blog-body">
-            <span class="blog-date"><i class="fa-regular fa-calendar"></i> 10 November 2026</span>
-            <h3>Kenapa Mahasiswa Bahasa Juga Perlu Belajar Komputer</h3>
-            <p>
-              MK Komputer mengajarkan saya bahwa kemampuan bahasa saja belum cukup.
-              Dari membuat website sederhana ini pun saya belajar bahwa literasi
-              digital adalah keterampilan wajib mahasiswa era sekarang.
-            </p>
-            <a href="#artikel-3" class="read-more">Baca Selengkapnya <i class="fa-solid fa-arrow-right"></i></a>
-          </div>
-        </article>
+          <img
+            src="images/project-japan.webp"
+            class="article-cover"
+            alt="Ilustrasi kehidupan sehari-hari di Jepang"
+            loading="lazy"
+          >
 
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== FOOTER ========== -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <a href="index.html" class="brand">ANGGIT<span>.</span></a>
           <p>
-            Website pribadi Anggit Setia Aji Pratama &mdash; mahasiswa STBA-JIA.
-            Dibuat untuk tugas mata kuliah MK Komputer STBA-JIA.
+            Bahasa Jepang memiliki sistem tulisan, tata bahasa,
+            dan pola komunikasi yang berbeda dengan bahasa
+            Indonesia. Perbedaan tersebut sering menjadi
+            tantangan bagi pemula. Namun, pendekatan belajar
+            yang terarah dan konsisten dapat membantu seseorang
+            mengembangkan kemampuan bahasa Jepang secara
+            lebih efisien.
           </p>
+
+          <p>
+            Tidak ada metode yang menjamin seseorang menjadi
+            fasih dalam waktu singkat. Oleh karena itu, tujuan
+            pembelajaran sebaiknya disesuaikan dengan kebutuhan,
+            kemampuan awal, dan waktu yang tersedia.
+          </p>
+
+
+          <h2>1. Kuasai Dasar-Dasar Bahasa Jepang</h2>
+
+          <p>
+            Mulailah dengan mempelajari hiragana dan katakana,
+            kosakata sehari-hari, serta pola kalimat dasar.
+            Setelah memiliki fondasi tersebut, pembelajar dapat
+            mulai mengenal kanji dan struktur kalimat yang
+            lebih kompleks.
+          </p>
+
+          <p>
+            Daripada menghafalkan banyak kata tanpa konteks,
+            cobalah menggunakan kosakata baru untuk membuat
+            kalimat sederhana mengenai kegiatan sehari-hari.
+          </p>
+
+
+          <h2>2. Tentukan Target Komunikasi</h2>
+
+          <p>
+            Materi Irodori dari The Japan Foundation
+            menggunakan tujuan pembelajaran yang berkaitan
+            dengan kemampuan melakukan komunikasi dalam
+            situasi kehidupan nyata.
+          </p>
+
+          <p>
+            Sebagai contoh, pembelajar dapat membuat target
+            mingguan seperti:
+          </p>
+
+          <ul>
+            <li>Memperkenalkan diri dalam bahasa Jepang.</li>
+            <li>Memesan makanan di restoran.</li>
+            <li>Menanyakan arah dan lokasi.</li>
+            <li>Menjelaskan kegiatan sehari-hari.</li>
+            <li>Melakukan percakapan sederhana di tempat kerja.</li>
+          </ul>
+
+
+          <h2>3. Perbanyak Latihan Mendengarkan</h2>
+
+          <p>
+            Dengarkan percakapan bahasa Jepang yang sesuai
+            dengan tingkat kemampuan. Gunakan rekaman audio
+            dari教材 pembelajaran atau dialog pendek.
+            Dengarkan beberapa kali hingga memahami
+            isi percakapan.
+          </p>
+
+          <p>
+            Setelah itu, cobalah mengulangi kalimat yang
+            didengar. Latihan menirukan ucapan atau shadowing
+            dapat membantu membiasakan diri dengan ritme,
+            intonasi, dan struktur kalimat bahasa Jepang.
+          </p>
+
+
+          <h2>4. Berani Menggunakan Bahasa Jepang</h2>
+
+          <p>
+            Belajar bahasa tidak cukup hanya dengan membaca
+            buku. Latih kemampuan berbicara melalui percakapan
+            bersama teman, pengajar, atau rekan kerja.
+            Kesalahan merupakan bagian dari pembelajaran
+            yang dapat dijadikan bahan evaluasi.
+          </p>
+
+
+          <h2>5. Bangun Rutinitas Belajar</h2>
+
+          <div class="article-note">
+
+            <strong>Contoh rutinitas belajar 30 menit sehari:</strong>
+
+            <ul>
+              <li>5 menit mengulang kosakata.</li>
+              <li>10 menit mendengarkan dialog.</li>
+              <li>10 menit mempelajari pola kalimat.</li>
+              <li>5 menit membuat atau mengucapkan kalimat.</li>
+            </ul>
+
+          </div>
+
+          <p>
+            Jadwal tersebut dapat disesuaikan dengan kondisi
+            masing-masing. Hal yang penting adalah
+            mempertahankan konsistensi dan mengevaluasi
+            perkembangan secara rutin.
+          </p>
+
+
+          <h2>Kesimpulan</h2>
+
+          <p>
+            Pembelajaran bahasa Jepang akan lebih terarah
+            apabila kosakata, tata bahasa, kemampuan
+            mendengarkan, dan latihan komunikasi dikembangkan
+            secara seimbang. Fokuslah pada kemampuan yang
+            benar-benar dapat digunakan dalam kehidupan nyata,
+            bukan hanya pada banyaknya materi yang dihafalkan.
+          </p>
+
+
+          <div class="article-sources">
+
+            <h2>Sumber dan Referensi</h2>
+
+            <p>
+              Artikel edukasi ini merupakan rangkuman yang
+              dikembangkan berdasarkan referensi berikut.
+            </p>
+
+            <ol>
+
+              <li>
+                The Japan Foundation.
+                <a
+                  href="https://www.irodori.jpf.go.jp/en/about.html"
+                  target="_blank"
+                  rel="noopener noreferrer">
+                  Irodori: Japanese for Life in Japan.
+                </a>
+              </li>
+
+              <li>
+                The Japan Foundation.
+                <a
+                  href="https://www.irodori.jpf.go.jp/en/faq.html"
+                  target="_blank"
+                  rel="noopener noreferrer">
+                  Irodori – Frequently Asked Questions.
+                </a>
+              </li>
+
+              <li>
+                The Japan Foundation.
+                <a
+                  href="https://www.irodori.jpf.go.jp/en/starter/pdf.html"
+                  target="_blank"
+                  rel="noopener noreferrer">
+                  Irodori Starter – Learning Materials.
+                </a>
+              </li>
+
+            </ol>
+
+          </div>
+
+          <div class="article-bottom">
+
+            <a href="#daftar-artikel" class="back-link">
+              ← Lihat Artikel Lainnya
+            </a>
+
+          </div>
+
         </div>
 
-        <div>
-          <h4>Menu</h4>
-          <ul class="footer-links">
-            <li><a href="index.html">Beranda</a></li>
-            <li><a href="profil.html">Profil</a></li>
-            <li><a href="portofolio.html">Portofolio</a></li>
-            <li><a href="blog.html">Blog</a></li>
-            <li><a href="kontak.html">Kontak</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <h4>Hubungi Saya</h4>
-          <ul class="footer-links">
-            <li><a href="mailto:anggit.pratama@student.stbajia.ac.id">anggit.pratama@student.stbajia.ac.id</a></li>
-            <li><a href="https://wa.me/6281234567890" target="_blank" rel="noopener">WhatsApp: +62 812-3456-7890</a></li>
-            <li><a href="https://www.instagram.com/anggit.sap" target="_blank" rel="noopener">Instagram</a></li>
-          </ul>
-        </div>
       </div>
+
+    </article>
+
+
+
+    <!-- ARTIKEL 2 -->
+
+    <article class="article-reader" id="belajar-kanji">
+
+      <div class="article-container">
+
+        <a href="#daftar-artikel" class="back-link">
+          ← Kembali ke Daftar Artikel
+        </a>
+
+        <div class="article-paper">
+
+          <div class="category">
+            KANJI & LEARNING STRATEGIES
+          </div>
+
+          <h1>
+            Cara Belajar Kanji yang Efisien dan Tidak Mudah Lupa
+          </h1>
+
+          <div class="article-meta">
+            Artikel edukasi · Strategi pembelajaran
+          </div>
+
+          <img
+            src="images/project-minna.webp"
+            class="article-cover"
+            alt="Ilustrasi materi pembelajaran bahasa Jepang"
+            loading="lazy"
+          >
+
+
+          <p>
+            Kanji merupakan salah satu bagian yang sering
+            dianggap sulit dalam pembelajaran bahasa Jepang.
+            Selain memiliki bentuk yang beragam, sebuah kanji
+            dapat mempunyai beberapa cara baca tergantung
+            pada kata yang menggunakannya.
+          </p>
+
+          <p>
+            Untuk mengurangi kesulitan tersebut, pembelajar
+            dapat menggunakan strategi yang menekankan
+            pemahaman, asosiasi visual, penggunaan kosakata,
+            dan latihan mengingat secara berkala.
+          </p>
+
+
+          <h2>1. Pelajari Kanji Melalui Kosakata</h2>
+
+          <p>
+            Menghafalkan seluruh cara baca sebuah kanji
+            sekaligus dapat terasa membingungkan. Sebagai
+            alternatif, pelajari kanji bersama kata yang
+            sering digunakan.
+          </p>
+
+          <div class="article-note">
+
+            <strong>Contoh kosakata:</strong>
+
+            <ul>
+              <li>日本（にほん）— Jepang</li>
+              <li>日本語（にほんご）— Bahasa Jepang</li>
+              <li>学生（がくせい）— Pelajar atau mahasiswa</li>
+              <li>学校（がっこう）— Sekolah</li>
+              <li>仕事（しごと）— Pekerjaan</li>
+            </ul>
+
+          </div>
+
+          <p>
+            Pendekatan tersebut membantu pembelajar
+            menghubungkan bentuk kanji, cara baca,
+            dan maknanya dalam penggunaan yang nyata.
+          </p>
+
+
+          <h2>2. Kenali Komponen Pembentuk Kanji</h2>
+
+          <p>
+            Banyak kanji mempunyai komponen yang juga
+            muncul pada karakter lainnya. Mengenali
+            komponen dapat mempermudah proses membedakan
+            karakter yang terlihat serupa.
+          </p>
+
+          <p>
+            Contohnya, karakter 木 berkaitan dengan
+            pohon atau kayu. Bentuk 林 dan 森 dapat
+            dipelajari melalui asosiasi visual dengan
+            beberapa pohon.
+          </p>
+
+          <p>
+            Asosiasi visual digunakan sebagai bantuan
+            mengingat, bukan selalu sebagai penjelasan
+            sejarah pembentukan setiap kanji.
+          </p>
+
+
+          <h2>3. Gunakan Spaced Repetition</h2>
+
+          <p>
+            Spaced repetition merupakan strategi mengulang
+            materi dengan memberikan jeda antarsesi belajar.
+            Pengulangan dapat dilakukan lebih sering untuk
+            karakter yang masih sulit diingat.
+          </p>
+
+          <div class="article-note">
+
+            <strong>Contoh jadwal pengulangan:</strong>
+
+            <ul>
+              <li>Hari pertama: mempelajari kanji baru.</li>
+              <li>Hari kedua: menguji ingatan.</li>
+              <li>Hari keempat: mengulang kembali.</li>
+              <li>Hari ketujuh: melakukan latihan.</li>
+              <li>Hari keempat belas: evaluasi penguasaan.</li>
+            </ul>
+
+            Jadwal ini hanyalah contoh dan dapat diubah
+            sesuai kebutuhan pembelajar.
+
+          </div>
+
+
+          <h2>4. Terapkan Active Recall</h2>
+
+          <p>
+            Daripada hanya membaca daftar kanji berulang
+            kali, tutup bagian jawabannya dan cobalah
+            mengingat makna serta cara baca kata tersebut.
+          </p>
+
+          <p>
+            Gunakan kartu belajar atau flashcard yang
+            menampilkan kanji pada bagian depan, kemudian
+            memberikan cara baca dan arti pada bagian
+            belakang. Periksa jawaban setelah mencoba
+            mengingatnya sendiri.
+          </p>
+
+
+          <h2>5. Gunakan Kanji dalam Kalimat</h2>
+
+          <p>
+            Setelah mempelajari sebuah kosakata, gunakan
+            kata tersebut dalam kalimat sederhana.
+          </p>
+
+          <div class="article-note">
+
+            <p lang="ja">
+              毎日、日本語を勉強します。
+            </p>
+
+            <p>
+              Setiap hari saya belajar bahasa Jepang.
+            </p>
+
+          </div>
+
+          <p>
+            Latihan membaca kalimat dan mengetik menggunakan
+            keyboard bahasa Jepang juga dapat menjadi
+            pelengkap pembelajaran kanji.
+          </p>
+
+
+          <h2>Kesimpulan</h2>
+
+          <p>
+            Belajar kanji tidak harus dilakukan dengan
+            menghafalkan karakter secara terpisah.
+            Pemahaman kosakata, asosiasi visual, latihan
+            mengingat, dan pengulangan berkala dapat
+            dikombinasikan untuk membantu pembelajaran
+            yang lebih terarah dan berkelanjutan.
+          </p>
+
+
+          <div class="article-sources">
+
+            <h2>Sumber dan Referensi</h2>
+
+            <p>
+              Artikel edukasi ini merupakan rangkuman
+              berdasarkan materi dan referensi berikut.
+            </p>
+
+            <ol>
+
+              <li>
+                The Japan Foundation.
+                <a
+                  href="https://www.jpf.go.jp/j/kansai/clip/kanjimemoryhint/"
+                  target="_blank"
+                  rel="noopener noreferrer">
+                  KANJI Memory Hint.
+                </a>
+              </li>
+
+              <li>
+                The Japan Foundation.
+                <a
+                  href="https://www.irodori.jpf.go.jp/assets/data/elementary02/pdf/Z_howto_en.pdf#page=12"
+                  target="_blank"
+                  rel="noopener noreferrer">
+                  Irodori – Kanji Words Learning Guide.
+                </a>
+              </li>
+
+              <li>
+                Retrieval Practice.
+                <a
+                  href="https://www.retrievalpractice.org/faq"
+                  target="_blank"
+                  rel="noopener noreferrer">
+                  Frequently Asked Questions about Retrieval Practice.
+                </a>
+              </li>
+
+              <li>
+                Retrieval Practice.
+                <a
+                  href="https://pdf.retrievalpractice.org/SpacingGuide.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer">
+                  How to Use Spaced Retrieval Practice to Boost Learning.
+                </a>
+              </li>
+
+            </ol>
+
+          </div>
+
+          <div class="article-bottom">
+
+            <a href="#daftar-artikel" class="back-link">
+              ← Lihat Artikel Lainnya
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </article>
+
+
+
+    <!-- ARTIKEL 3 -->
+
+    <article class="article-reader" id="pentingnya-belajar-komputer">
+
+      <div class="article-container">
+
+        <a href="#daftar-artikel" class="back-link">
+          ← Kembali ke Daftar Artikel
+        </a>
+
+        <div class="article-paper">
+
+          <div class="category">
+            TECHNOLOGY & EDUCATION
+          </div>
+
+          <h1>
+            Mengapa Mahasiswa Perlu Menguasai Komputer
+            di Era Digital?
+          </h1>
+
+          <div class="article-meta">
+            Artikel edukasi · Literasi digital
+          </div>
+
+          <img
+            src="images/project-website.webp"
+            class="article-cover"
+            alt="Ilustrasi penggunaan komputer dan pengembangan website"
+            loading="lazy"
+          >
+
+
+          <p>
+            Perkembangan teknologi digital telah mengubah
+            cara manusia belajar, bekerja, dan berkomunikasi.
+            Kemampuan mengoperasikan komputer tidak lagi
+            hanya dibutuhkan oleh mahasiswa jurusan teknologi,
+            tetapi relevan bagi mahasiswa dari berbagai
+            bidang pendidikan.
+          </p>
+
+          <p>
+            UNESCO menempatkan literasi digital sebagai
+            bagian dari keterampilan yang membantu seseorang
+            mengakses, memahami, mengevaluasi, dan
+            menghasilkan informasi melalui teknologi secara
+            tepat dan bertanggung jawab.
+          </p>
+
+
+          <h2>1. Mendukung Kegiatan Akademik</h2>
+
+          <p>
+            Komputer membantu mahasiswa menyelesaikan
+            berbagai kegiatan perkuliahan, seperti membuat
+            makalah, menyusun laporan, mengolah data,
+            membuat presentasi, dan mencari referensi.
+          </p>
+
+          <p>
+            Penguasaan aplikasi pengolah kata, spreadsheet,
+            dan presentasi merupakan keterampilan dasar
+            yang dapat mendukung efektivitas kegiatan
+            akademik.
+          </p>
+
+
+          <h2>2. Meningkatkan Kemampuan Mencari Informasi</h2>
+
+          <p>
+            Internet menyediakan akses terhadap jurnal,
+            buku elektronik, materi pendidikan, dan
+            berbagai sumber pengetahuan.
+          </p>
+
+          <p>
+            Namun, kemampuan menemukan informasi perlu
+            disertai kemampuan memeriksa kredibilitas sumber,
+            membandingkan informasi, dan mencantumkan
+            referensi secara tepat. Tidak semua informasi
+            yang ditemukan di internet dapat dipercaya.
+          </p>
+
+
+          <h2>3. Mempersiapkan Diri Menghadapi Dunia Kerja</h2>
+
+          <p>
+            Berbagai aktivitas profesional menggunakan
+            sistem digital untuk administrasi, komunikasi,
+            pengolahan data, dokumentasi, dan kolaborasi.
+            Mahasiswa yang terbiasa menggunakan perangkat
+            digital memiliki bekal untuk menyesuaikan diri
+            dengan kebutuhan pekerjaan.
+          </p>
+
+          <p>
+            Bagi mahasiswa bahasa, keterampilan tersebut
+            juga dapat diterapkan dalam penggunaan kamus
+            digital, perangkat penerjemahan, penyuntingan
+            dokumen, serta pembuatan materi pembelajaran.
+          </p>
+
+
+          <h2>4. Mendorong Kreativitas dan Pengembangan Diri</h2>
+
+          <p>
+            Komputer bukan hanya sarana untuk menyelesaikan
+            tugas. Mahasiswa dapat menggunakannya untuk
+            menciptakan karya, membangun website pribadi,
+            mengembangkan portofolio, membuat video,
+            dan memahami dasar-dasar pemrograman.
+          </p>
+
+          <p>
+            Kegiatan tersebut dapat menjadi sarana
+            mengembangkan kreativitas dan mendokumentasikan
+            kemampuan yang dimiliki.
+          </p>
+
+
+          <h2>5. Memahami Etika dan Keamanan Digital</h2>
+
+          <p>
+            Kerangka DigComp dari European Commission
+            menempatkan keamanan, pengelolaan informasi,
+            komunikasi, penciptaan konten, dan pemecahan
+            masalah sebagai bagian penting dari kompetensi
+            digital.
+          </p>
+
+          <p>
+            Mahasiswa sebaiknya memahami perlindungan
+            data pribadi, penggunaan kata sandi yang aman,
+            penghormatan terhadap hak cipta, serta
+            tanggung jawab ketika berkomunikasi di internet.
+          </p>
+
+
+          <div class="article-note">
+
+            <strong>
+              Keterampilan komputer yang dapat dipelajari:
+            </strong>
+
+            <ul>
+              <li>Pengelolaan dokumen dan file.</li>
+              <li>Pengolah kata, spreadsheet, dan presentasi.</li>
+              <li>Pencarian serta evaluasi sumber informasi.</li>
+              <li>Komunikasi dan kolaborasi digital.</li>
+              <li>Dasar pembuatan konten dan website.</li>
+              <li>Penggunaan AI secara kritis dan bertanggung jawab.</li>
+              <li>Privasi dan keamanan akun.</li>
+            </ul>
+
+          </div>
+
+
+          <h2>Kesimpulan</h2>
+
+          <p>
+            Kemampuan komputer merupakan keterampilan
+            pendukung yang relevan bagi mahasiswa dari
+            berbagai disiplin ilmu. Penguasaan teknologi
+            perlu berjalan seimbang dengan kemampuan
+            berpikir kritis, kreativitas, etika, serta
+            kesiapan untuk terus belajar menghadapi
+            perkembangan zaman.
+          </p>
+
+
+          <div class="article-sources">
+
+            <h2>Sumber dan Referensi</h2>
+
+            <p>
+              Artikel edukasi ini dikembangkan berdasarkan
+              referensi literasi dan kompetensi digital berikut.
+            </p>
+
+            <ol>
+
+              <li>
+                UNESCO.
+                <a
+                  href="https://www.unesco.org/en/literacy/need-know"
+                  target="_blank"
+                  rel="noopener noreferrer">
+                  Literacy: What You Need to Know.
+                </a>
+              </li>
+
+              <li>
+                European Commission — Joint Research Centre.
+                <a
+                  href="https://joint-research-centre.ec.europa.eu/scientific-activities/key-competences-lifelong-learning/digital-competence-framework-digcomp/digcomp-30_en"
+                  target="_blank"
+                  rel="noopener noreferrer">
+                  DigComp 3.0 — Digital Competence Framework.
+                </a>
+              </li>
+
+            </ol>
+
+          </div>
+
+          <div class="article-bottom">
+
+            <a href="#daftar-artikel" class="back-link">
+              ← Lihat Artikel Lainnya
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </article>
+
+
+
+    <!-- HALAMAN UTAMA BLOG -->
+
+    <div class="blog-index">
+
+
+      <!-- BANNER -->
+
+      <section class="blog-hero">
+
+        <div class="container">
+
+          <div class="hero-label">
+            LANGUAGE · EDUCATION · TECHNOLOGY
+          </div>
+
+          <h1>Blog.</h1>
+
+          <p>
+            Pilihan artikel dan referensi seputar bahasa
+            Jepang, pendidikan, teknologi, serta
+            pengembangan diri.
+          </p>
+
+        </div>
+
+      </section>
+
+
+
+      <!-- DAFTAR ARTIKEL -->
+
+      <section class="blog-section" id="daftar-artikel">
+
+        <div class="container">
+
+          <div class="section-heading">
+
+            <div class="section-label">
+              EDUCATIONAL ARTICLES
+            </div>
+
+            <h2>Pilihan Artikel</h2>
+
+          </div>
+
+
+          <div class="blog-grid">
+
+
+            <!-- KARTU ARTIKEL 1 -->
+
+            <article class="blog-card">
+
+              <a
+                href="#belajar-bahasa-jepang"
+                class="blog-image"
+              >
+
+                <img
+                  src="images/project-japan.webp"
+                  alt="Ilustrasi kehidupan di Jepang"
+                  loading="lazy"
+                >
+
+              </a>
+
+              <div class="blog-body">
+
+                <div class="category">
+                  BAHASA JEPANG
+                </div>
+
+                <h3>
+
+                  <a href="#belajar-bahasa-jepang">
+                    Cara Menguasai Bahasa Jepang dengan
+                    Lebih Cepat dan Efektif
+                  </a>
+
+                </h3>
+
+                <p>
+                  Mengenal strategi belajar bahasa Jepang
+                  melalui latihan mendengarkan, komunikasi,
+                  dan kebiasaan belajar yang konsisten.
+                </p>
+
+                <a
+                  href="#belajar-bahasa-jepang"
+                  class="read-more"
+                >
+                  Baca Artikel →
+                </a>
+
+              </div>
+
+            </article>
+
+
+
+            <!-- KARTU ARTIKEL 2 -->
+
+            <article class="blog-card">
+
+              <a href="#belajar-kanji" class="blog-image">
+
+                <img
+                  src="images/project-minna.webp"
+                  alt="Ilustrasi pembelajaran bahasa Jepang"
+                  loading="lazy"
+                >
+
+              </a>
+
+              <div class="blog-body">
+
+                <div class="category">
+                  PEMBELAJARAN KANJI
+                </div>
+
+                <h3>
+
+                  <a href="#belajar-kanji">
+                    Cara Belajar Kanji yang Efisien
+                    dan Tidak Mudah Lupa
+                  </a>
+
+                </h3>
+
+                <p>
+                  Mempelajari kanji melalui kosakata,
+                  asosiasi visual, active recall, dan
+                  pengulangan berkala.
+                </p>
+
+                <a
+                  href="#belajar-kanji"
+                  class="read-more"
+                >
+                  Baca Artikel →
+                </a>
+
+              </div>
+
+            </article>
+
+
+
+            <!-- KARTU ARTIKEL 3 -->
+
+            <article class="blog-card">
+
+              <a
+                href="#pentingnya-belajar-komputer"
+                class="blog-image"
+              >
+
+                <img
+                  src="images/project-website.webp"
+                  alt="Ilustrasi komputer dan teknologi digital"
+                  loading="lazy"
+                >
+
+              </a>
+
+              <div class="blog-body">
+
+                <div class="category">
+                  TEKNOLOGI & PENDIDIKAN
+                </div>
+
+                <h3>
+
+                  <a href="#pentingnya-belajar-komputer">
+                    Mengapa Mahasiswa Perlu Menguasai
+                    Komputer di Era Digital?
+                  </a>
+
+                </h3>
+
+                <p>
+                  Memahami pentingnya literasi digital
+                  dalam pendidikan, pengembangan diri,
+                  dan persiapan menghadapi dunia kerja.
+                </p>
+
+                <a
+                  href="#pentingnya-belajar-komputer"
+                  class="read-more"
+                >
+                  Baca Artikel →
+                </a>
+
+              </div>
+
+            </article>
+
+
+          </div>
+
+        </div>
+
+      </section>
+
+    </div>
+
+  </main>
+
+
+
+  <!-- FOOTER -->
+
+  <footer class="footer">
+
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <div>
+
+          <h3>Anggit Setia Aji Pratama</h3>
+
+          <p>
+            Personal Website<br>
+            Indonesia · Japan
+          </p>
+
+        </div>
+
+
+        <div>
+
+          <h3>Navigasi</h3>
+
+          <a href="index.html">Beranda</a>
+          <a href="profil.html">Profil</a>
+          <a href="portofolio.html">Portofolio</a>
+          <a href="blog.html">Blog</a>
+          <a href="kontak.html">Kontak</a>
+
+        </div>
+
+
+        <div>
+
+          <h3>Hubungi Saya</h3>
+
+          <a href="mailto:anggitsetiaajipratama@gmail.com">
+            anggitsetiaajipratama@gmail.com
+          </a>
+
+          <a
+            href="https://www.instagram.com/gito_anggito/"
+            target="_blank"
+            rel="noopener noreferrer">
+            Instagram
+          </a>
+
+          <a
+            href="https://www.facebook.com/share/1EKgepfPrW/?mibextid=wwXIfr"
+            target="_blank"
+            rel="noopener noreferrer">
+            Facebook
+          </a>
+
+        </div>
+
+      </div>
+
 
       <div class="footer-bottom">
-        &copy; 2026 Anggit Setia Aji Pratama. Seluruh hak cipta dilindungi.
+
+        &copy; 2026 Anggit Setia Aji Pratama.
+        All Rights Reserved.
+
       </div>
+
     </div>
+
   </footer>
 
 </body>
