@@ -1,284 +1,254 @@
+/* ANGGIT â€” portofolio.css
+   Muat setelah style.css. Semua aturan dibatasi pada halaman Portofolio. */
+body.portfolio-site {
+  --pf-navy: #142c51;
+  --pf-ink: #23344d;
+  --pf-orange: #f58418;
+  --pf-paper: #fffaf2;
+  color: var(--pf-ink);
+  background: var(--pf-paper);
+  line-height: 1.55;
+  font-family: "Poppins", Arial, sans-serif;
+}
+.portfolio-site .container { width: min(1180px, 92%); }
+body.portfolio-site .navbar {
+  background: #fff2dc;
+  border-bottom: 1px solid #f2dfc2;
+  box-shadow: 0 2px 12px rgba(45, 39, 31, .07);
+}
+.portfolio-site .nav-inner { min-height: 64px; }
+body.portfolio-site .navbar .brand { color: var(--pf-navy); font-size: 1.5rem; letter-spacing: -.045em; }
+body.portfolio-site .navbar .brand span { color: var(--pf-orange); }
+body.portfolio-site .navbar .nav-links a {
+  display: inline-flex; align-items: center; gap: 7px;
+  color: var(--pf-navy); padding: 8px 15px; font-size: .9rem; font-weight: 600;
+}
+.portfolio-site .nav-symbol { font-size: 1.12em; line-height: 1; }
+body.portfolio-site .navbar .nav-links a:hover,
+body.portfolio-site .navbar .nav-links a.active {
+  background: #e56d08; color: #fff;
+}
+.portfolio-site .nav-links a:focus-visible,
+.portfolio-site .portfolio-button:focus-visible,
+.portfolio-site .portfolio-link:focus-visible {
+  outline: 3px solid #176c9c; outline-offset: 4px;
+}
+.portfolio-site .portfolio-page {
+  background: radial-gradient(ellipse at 90% 40%, #fff0dc 0, transparent 28%), var(--pf-paper);
+  color: var(--pf-ink);
+}
+.portfolio-site .portfolio-hero {
+  min-height: 285px;
+  display: flex; align-items: center;
+  padding: 32px 0;
+  background:
+    linear-gradient(90deg, rgba(255,250,246,.9) 0%, rgba(255,250,246,.75) 32%, rgba(255,250,246,.14) 62%, transparent 84%),
+    url("images/portfolio-hero.webp") center 48% / cover no-repeat,
+    #d7eafa;
+  isolation: isolate;
+}
+.portfolio-site .portfolio-hero-inner { max-width: 1180px; }
+.portfolio-site .portfolio-label {
+  display: inline-block;
+  color: #9a3d00;
+  font-size: .72rem;
+  font-weight: 800;
+  letter-spacing: .035em;
+  line-height: 1.4;
+  border-radius: 20px;
+  background: #ffe2b2;
+  padding: 4px 10px;
+  margin: 0 0 10px;
+}
+.portfolio-site .portfolio-hero h1 {
+  font-size: clamp(2.7rem, 5.4vw, 4.4rem);
+  line-height: 1.04;
+  letter-spacing: -.045em;
+  margin: 4px 0 15px;
+  color: var(--pf-navy);
+}
+.portfolio-site .portfolio-hero h1 span { color: #d86708; }
+.portfolio-site .portfolio-hero p {
+  max-width: 485px; margin: 0 0 22px;
+  color: #172f52; font-size: 1rem; line-height: 1.6;
+}
+.portfolio-site .portfolio-button {
+  background: var(--pf-navy); color: #fff;
+  line-height: 1.4; font-size: .87rem; font-weight: 700;
+  padding: 11px 20px; border-radius: 30px;
+}
+.portfolio-site .portfolio-button:hover { background: #a84700; transform: translateY(-2px); }
+.portfolio-site .portfolio-intro {
+  grid-template-columns: 1fr 1.15fr; gap: 36px; padding: 30px 0 34px;
+  align-items: center;
+}
+.portfolio-site .portfolio-intro h2,
+.portfolio-site .portfolio-section-heading h2 {
+  color: var(--pf-navy);
+  font-size: clamp(1.75rem, 3vw, 2.3rem);
+  line-height: 1.15;
+  letter-spacing: -.025em;
+}
+.portfolio-site .portfolio-intro > p {
+  color: var(--pf-ink); border-left: 2px solid #efaa63;
+  padding-left: 28px; font-size: .95rem; line-height: 1.65;
+}
+.portfolio-site .portfolio-section { padding: 18px 0 35px; scroll-margin-top: 100px; }
+.portfolio-site .portfolio-section-heading { max-width: none; margin-bottom: 16px; }
+.portfolio-site .portfolio-section-heading .portfolio-label { background: #c95800; color: #fff; margin-bottom: 6px; }
+.portfolio-site .portfolio-section-heading h2 { margin-bottom: 5px; }
+.portfolio-site .portfolio-section-heading p { color: var(--pf-ink); font-size: .95rem; line-height: 1.5; }
+.portfolio-site .portfolio-grid {
+  grid-template-columns: repeat(3, minmax(0,1fr)); gap: 15px;
+}
+.portfolio-site .portfolio-card,
+.portfolio-site .certificate-card {
+  position: relative;
+  display: flex; flex-direction: column;
+  gap: 0; min-width: 0;
+  padding: 12px;
+  border-radius: 16px;
+  background: var(--card-bg, #f9ecdc);
+  border: 1px solid var(--card-line, #f5d5a2);
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(31, 44, 66, .035);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.portfolio-site .portfolio-card:hover,
+.portfolio-site .certificate-card:hover {
+  transform: translateY(-3px); box-shadow: 0 7px 20px rgba(31,44,66,.10);
+}
+.portfolio-site .project-cream,
+.portfolio-site .certificate-yellow {
+  --card-bg:#fff1d9; --card-line:#f3d398; --card-accent:#984000; --chip-bg:#ffe5ad; --number-bg:#c65a06;
+}
+.portfolio-site .project-mint,
+.portfolio-site .certificate-mint {
+  --card-bg:#e2f6ec; --card-line:#b5e9d1; --card-accent:#075a35; --chip-bg:#c1ead7; --number-bg:#087e46;
+}
+.portfolio-site .project-peach,
+.portfolio-site .certificate-peach {
+  --card-bg:#ffe6da; --card-line:#f4c5ad; --card-accent:#9f370b; --chip-bg:#f9cbb5; --number-bg:#c54f10;
+}
+.portfolio-site .project-lavender,
+.portfolio-site .certificate-lavender {
+  --card-bg:#eee7ff; --card-line:#dacdf4; --card-accent:#5530a0; --chip-bg:#e2d5fa; --number-bg:#6035b3;
+}
+.portfolio-site .project-yellow {
+  --card-bg:#fff2d5; --card-line:#f5d792; --card-accent:#895000; --chip-bg:#ffdc8d; --number-bg:#a96500;
+}
+.portfolio-site .project-blue {
+  --card-bg:#e7efff; --card-line:#c4d8fa; --card-accent:#0052a5; --chip-bg:#cee0ff; --number-bg:#135cc5;
+}
+.portfolio-site .project-photo {
+  display: block; width: 100%; height: 112px; object-fit: cover; object-position: center;
+  border-radius: 9px; margin: 0 0 10px;
+  background: rgba(255,255,255,.52);
+}
+.portfolio-site .portfolio-card-top {
+  position: absolute; top: 19px; right: 19px; margin: 0;
+}
+.portfolio-site .portfolio-number {
+  width: 32px; height: 32px; font-size: .8rem;
+  color: #fff; background: var(--number-bg);
+  border: 1px solid #fff; box-shadow: none;
+}
+.portfolio-site .portfolio-category,
+.portfolio-site .certificate-status {
+  align-self: flex-start; display: inline-block;
+  max-width: 100%; margin: 0 2px 6px;
+  font-weight: 800; font-size: .68rem; letter-spacing: .025em;
+  line-height: 1.45; color: var(--card-accent);
+}
+.portfolio-site .portfolio-card h3,
+.portfolio-site .certificate-card h3 {
+  color: var(--pf-navy); margin: 0 2px 7px;
+  font-size: 1.08rem; font-weight: 800; line-height: 1.28;
+  letter-spacing: -.01em; overflow-wrap: anywhere;
+}
+.portfolio-site .portfolio-card p,
+.portfolio-site .certificate-card p {
+  color: var(--pf-ink); margin: 0 2px 12px; font-size: .88rem; line-height: 1.6;
+}
+.portfolio-site .portfolio-tag,
+.portfolio-site .certificate-level {
+  align-self: flex-start; margin: auto 2px 0; color: var(--card-accent);
+  background: var(--chip-bg); border-radius: 20px; padding: 5px 10px;
+  font-size: .69rem; font-weight: 700; line-height: 1.35;
+}
+.portfolio-site .portfolio-link {
+  align-self: flex-start; font-size: .87rem; color: var(--card-accent);
+  margin: auto 2px 0;
+}
+.portfolio-site .portfolio-certificate-section {
+  padding: 15px 0 32px; background: transparent;
+}
+.portfolio-site .certificate-grid {
+  grid-template-columns: repeat(4, minmax(0,1fr)); gap: 12px;
+}
+.portfolio-site .certificate-photo,
+.portfolio-site .certificate-card .project-photo {
+  width: 100%; height: 94px;
+  background: rgba(255,255,255,.7);
+  margin-bottom: 11px;
+  border-radius: 10px;
+}
+.portfolio-site .certificate-photo { object-fit: contain; padding: 4px; }
+.portfolio-site .certificate-card .project-photo { object-fit: cover; height: 94px; }
+.portfolio-site .certificate-card h3 { font-size: 1rem; }
+.portfolio-site .certificate-card p { font-size: .81rem; }
+.portfolio-site .welding-tags { margin: 0 2px 10px; gap: 5px; }
+.portfolio-site .welding-tags span {
+  background: rgba(255,255,255,.7); color: var(--card-accent);
+  border: 0; font-size: .68rem; padding: 4px 7px;
+}
+.portfolio-site .certificate-note { margin-top: 14px; padding: 11px 14px; font-size: .78rem; color: #45566a; background: #fff8ee; }
+.portfolio-site .portfolio-closing {
+  padding: 25px 0 27px; position: relative; isolation: isolate;
+  background:
+    linear-gradient(90deg, rgba(255,250,245,.34), rgba(255,250,245,.96) 30%, rgba(255,250,245,.96) 70%, rgba(255,250,245,.38)),
+    url("images/portfolio-closing.webp") center / cover no-repeat, #f4e8ed;
+}
+.portfolio-site .portfolio-closing h2 {
+  color: var(--pf-navy); font-size: clamp(1.6rem, 3vw, 2.15rem);
+  line-height: 1.2; margin: 0 auto 12px; max-width: 850px; letter-spacing: -.025em;
+}
+.portfolio-site .portfolio-closing .portfolio-label { margin-bottom: 7px; }
+.portfolio-site .portfolio-closing p { max-width: 650px; color: var(--pf-ink); margin: 0 auto 18px; font-size: .93rem; line-height: 1.6; }
+.portfolio-site .footer { background: var(--pf-navy); padding: 16px 20px; }
+.portfolio-site .footer p { color: #fff; font-size: .8rem; }
 
-<!DOCTYPE html>
-<html lang="id">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portofolio | Anggit Setia Aji Pratama</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-
-<nav class="navbar">
-  <div class="container nav-inner">
-    <a class="brand" href="index.html">ANGGIT<span>.</span></a>
-    <div class="nav-links">
-      <a href="index.html">Beranda</a>
-      <a href="profil.html">Profil</a>
-      <a href="portofolio.html" class="active">Portofolio</a>
-      <a href="blog.html">Blog</a>
-      <a href="kontak.html">Kontak</a>
-    </div>
-  </div>
-</nav>
-
-<main class="portfolio-page">
-
-  <section class="portfolio-hero">
-    <div class="container portfolio-hero-inner">
-      <span class="portfolio-label">MY PORTFOLIO & LEARNING JOURNEY</span>
-      <h1>Karya, Ide, dan<br><span>Pengalaman</span></h1>
-      <p>
-        Kumpulan proyek, tugas perkuliahan, karya pembelajaran,
-        serta sertifikasi yang menjadi bagian dari perjalanan
-        saya dalam mengembangkan kemampuan akademik dan profesional.
-      </p>
-      <a href="#projects" class="portfolio-button">Jelajahi Karya Saya ↓</a>
-    </div>
-    <div class="portfolio-decoration decoration-one">✦</div>
-    <div class="portfolio-decoration decoration-two">✳</div>
-  </section>
-
-  <section class="portfolio-intro container">
-    <div>
-      <span class="portfolio-label">A LITTLE INTRODUCTION</span>
-      <h2>Belajar, Berkarya, dan Terus Berkembang.</h2>
-    </div>
-    <p>
-      Setiap proyek memiliki cerita dan proses pembelajarannya sendiri.
-      Melalui kegiatan perkuliahan, pengalaman kerja, dan kehidupan
-      di Jepang, saya terus berusaha mengembangkan keterampilan,
-      wawasan, serta kreativitas.
-    </p>
-  </section>
-
-  <!-- PROJECTS -->
-  <section class="portfolio-section container" id="projects">
-    <div class="portfolio-section-heading">
-      <span class="portfolio-label">01 — PROJECTS & CREATIVE WORKS</span>
-      <h2>Proyek dan Karya</h2>
-      <p>Beberapa proyek dan karya yang pernah saya kerjakan.</p>
-    </div>
-
-    <div class="portfolio-grid">
-
-      <article class="portfolio-card project-cream">
-        <div class="project-illustration illustration-web">
-          <span>💻</span><small>PERSONAL WEBSITE</small>
-        </div>
-        <div class="portfolio-card-top">
-          <span class="portfolio-number">01</span>
-        </div>
-        <span class="portfolio-category">PERSONAL PROJECT</span>
-        <h3>Website Pribadi</h3>
-        <p>
-          Membangun website pribadi sebagai media untuk memperkenalkan
-          identitas, latar belakang pendidikan, pengalaman, dan karya.
-          Proyek ini menjadi pengalaman dalam mempelajari pengembangan
-          website menggunakan HTML dan CSS serta mengelola publikasi
-          website melalui GitHub Pages.
-        </p>
-        <a href="https://anggitsetiaajipratama.my.id" target="_blank"
-           rel="noopener noreferrer" class="portfolio-link">
-          Kunjungi Website ↗
-        </a>
-      </article>
-
-      <article class="portfolio-card project-mint">
-        <div class="project-illustration illustration-research">
-          <span>📊</span><small>MARKET ANALYSIS</small>
-        </div>
-        <div class="portfolio-card-top"><span class="portfolio-number">02</span></div>
-        <span class="portfolio-category">MARKET RESEARCH</span>
-        <h3>Analisis dan Riset Pasar Jasa Titip</h3>
-        <p>
-          Menganalisis peluang usaha jasa titip barang Jepang–Indonesia
-          dengan mempelajari kebutuhan konsumen, target pasar, persaingan,
-          potensi produk, strategi harga, serta peluang pengembangan
-          layanan. Proyek ini melatih kemampuan analisis dan penyusunan
-          strategi bisnis berdasarkan kebutuhan pasar.
-        </p>
-        <span class="portfolio-tag">Business Research</span>
-      </article>
-
-      <article class="portfolio-card project-peach">
-        <div class="project-illustration illustration-business">
-          <span>🚀</span><small>BUSINESS IDEAS</small>
-        </div>
-        <div class="portfolio-card-top"><span class="portfolio-number">03</span></div>
-        <span class="portfolio-category">ENTREPRENEURSHIP</span>
-        <h3>Proyek Kewirausahaan</h3>
-        <p>
-          Mengembangkan konsep usaha melalui proses perencanaan bisnis,
-          pembagian tanggung jawab, pengelolaan operasional, pemasaran,
-          dan strategi pengembangan. Proyek ini memberikan pemahaman
-          mengenai bagaimana sebuah ide dapat dirancang menjadi
-          peluang usaha yang memiliki nilai ekonomi.
-        </p>
-        <span class="portfolio-tag">Business Planning</span>
-      </article>
-
-      <article class="portfolio-card project-lavender">
-        <div class="project-illustration illustration-japan">
-          <span>🏯</span><small>JAPAN DAILY LIFE</small>
-        </div>
-        <div class="portfolio-card-top"><span class="portfolio-number">04</span></div>
-        <span class="portfolio-category">EDUCATIONAL CONTENT</span>
-        <h3>Tempat Tinggal dan Lingkungan di Jepang</h3>
-        <p>
-          Membuat konten edukasi mengenai kehidupan dan lingkungan
-          tempat tinggal di Jepang. Pembahasan mencakup jenis hunian,
-          kebiasaan masyarakat, aturan lingkungan, pemilahan sampah,
-          kebersihan, serta tata cara hidup berdampingan di lingkungan
-          masyarakat Jepang.
-        </p>
-        <span class="portfolio-tag">Japan Daily Life</span>
-      </article>
-
-      <article class="portfolio-card project-yellow">
-        <div class="project-illustration illustration-video">
-          <span>🎥</span><small>JAPANESE LESSON</small>
-        </div>
-        <div class="portfolio-card-top"><span class="portfolio-number">05</span></div>
-        <span class="portfolio-category">LANGUAGE LEARNING VIDEO</span>
-        <h3>Video Pembelajaran Bahasa Jepang</h3>
-        <p>
-          Membuat video pendek berisi materi pembelajaran bahasa Jepang
-          untuk membantu pemula memahami kosakata, ungkapan sehari-hari,
-          tata bahasa, dan percakapan sederhana. Karya ini menjadi
-          sarana berbagi pengetahuan sekaligus mengembangkan kreativitas
-          dalam menyampaikan materi pembelajaran.
-        </p>
-        <span class="portfolio-tag">Japanese Learning</span>
-      </article>
-
-      <article class="portfolio-card project-blue">
-        <div class="project-illustration illustration-book">
-          <span>📚</span><small>MINNA NO NIHONGO</small>
-        </div>
-        <div class="portfolio-card-top"><span class="portfolio-number">06</span></div>
-        <span class="portfolio-category">MINNA NO NIHONGO</span>
-        <h3>Video Pembelajaran Minna no Nihongo</h3>
-        <p>
-          Menyusun video pembelajaran singkat dengan mengacu pada buku
-          Minna no Nihongo. Materi disampaikan melalui penjelasan
-          kosakata, pola kalimat, contoh percakapan, dan latihan
-          sederhana agar proses belajar bahasa Jepang menjadi
-          lebih mudah dipahami dan menarik.
-        </p>
-        <span class="portfolio-tag">Japanese Language Study</span>
-      </article>
-
-    </div>
-  </section>
-
-  <!-- CERTIFICATES -->
-  <section class="portfolio-certificate-section">
-    <div class="container">
-      <div class="portfolio-section-heading">
-        <span class="portfolio-label">02 — CERTIFICATION & TRAINING</span>
-        <h2>Sertifikasi dan Pelatihan</h2>
-        <p>
-          Kompetensi, kemampuan bahasa, dan pengalaman pelatihan
-          yang mendukung perjalanan profesional saya.
-        </p>
-      </div>
-
-      <div class="certificate-grid">
-
-        <article class="certificate-card certificate-yellow">
-          <img class="certificate-photo"
-               src="images/sertifikat-jlpt-n3.jpg"
-               alt="Sertifikat JLPT N3">
-          <span class="certificate-status">SERTIFIKASI</span>
-          <h3>Japanese-Language Proficiency Test (JLPT) N3</h3>
-          <p>
-            Sertifikasi kemampuan bahasa Jepang tingkat N3 yang
-            menunjukkan kemampuan memahami bahasa Jepang pada
-            tingkat menengah, termasuk percakapan dan bacaan
-            dalam situasi kehidupan sehari-hari.
-          </p>
-          <span class="certificate-level">Japanese Language — N3</span>
-        </article>
-
-        <article class="certificate-card certificate-mint">
-          <img class="certificate-photo"
-               src="images/sertifikat-pengelasan.jpg"
-               alt="Sertifikat kualifikasi pengelasan SA-2F dan SA-2V">
-          <span class="certificate-status">JIS WELDING QUALIFICATION</span>
-          <h3>Kualifikasi Pengelasan SA-2F dan SA-2V</h3>
-          <p>
-            Memiliki kualifikasi keterampilan pengelasan SA-2F
-            (posisi bawah) dan SA-2V (posisi vertikal). Kualifikasi
-            ini menjadi bagian dari kompetensi teknis dalam bidang
-            pengelasan profesional.
-          </p>
-          <div class="welding-tags">
-            <span>SA-2F · Flat Position</span>
-            <span>SA-2V · Vertical Position</span>
-          </div>
-          <span class="certificate-level">Welding Qualification</span>
-        </article>
-
-        <article class="certificate-card certificate-peach">
-          <img class="certificate-photo"
-               src="images/sertifikat-magang.jpg"
-               alt="Sertifikat penyelesaian program pemagangan">
-          <span class="certificate-status">SERTIFIKAT PEMAGANGAN</span>
-          <h3>Sertifikat Penyelesaian Program Pemagangan</h3>
-          <p>
-            Bukti keikutsertaan dan penyelesaian program pemagangan
-            yang memberikan pengalaman mengenai lingkungan kerja,
-            kedisiplinan, tanggung jawab, serta penerapan keterampilan
-            dalam dunia industri.
-          </p>
-          <span class="certificate-level">Internship Program</span>
-        </article>
-
-        <article class="certificate-card certificate-lavender">
-          <div class="project-illustration illustration-waste">
-            <span>♻️</span><small>WASTE MANAGEMENT</small>
-          </div>
-          <span class="certificate-status">PELATIHAN PERUSAHAAN</span>
-          <h3>Pelatihan Pengelolaan Limbah B3 dan Non-B3</h3>
-          <p>
-            Pelatihan mengenai pengenalan, pemilahan, penanganan,
-            penyimpanan, dan pengelolaan limbah Bahan Berbahaya
-            dan Beracun (B3) maupun limbah Non-B3 sesuai prosedur
-            keselamatan dan ketentuan lingkungan kerja.
-          </p>
-          <span class="certificate-level">Waste Management Training</span>
-        </article>
-
-      </div>
-
-      <div class="certificate-note">
-        <strong>Catatan:</strong>
-        Nama sertifikat dan kualifikasi ditampilkan secara deskriptif.
-        Detail kode, lembaga penerbit, tanggal, dan nomor sertifikat
-        dapat ditambahkan sesuai dokumen asli.
-      </div>
-    </div>
-  </section>
-
-  <section class="portfolio-closing container">
-    <span class="portfolio-label">KEEP LEARNING, KEEP GROWING</span>
-    <h2>Setiap Pengalaman Adalah Bagian dari Perjalanan.</h2>
-    <p>
-      Saya percaya bahwa proses belajar tidak berhenti di ruang kelas.
-      Setiap pengalaman, tantangan, dan kesempatan baru merupakan
-      langkah untuk terus berkembang.
-    </p>
-    <a href="kontak.html" class="portfolio-button">Hubungi Saya ↗</a>
-  </section>
-
-</main>
-
-<footer class="footer">
-  <div class="container">
-    <p>© 2026 Anggit Setia Aji Pratama. All Rights Reserved.</p>
-  </div>
-</footer>
-
-</body>
-</html>
+@media (max-width: 980px) {
+  .portfolio-site .certificate-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .portfolio-site .portfolio-hero { min-height: 275px; }
+}
+@media (max-width: 800px) {
+  .portfolio-site .portfolio-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .portfolio-site .portfolio-hero { background-position: 64% center; min-height: 265px; }
+  .portfolio-site .portfolio-intro { grid-template-columns: 1fr; gap: 15px; padding: 26px 0; }
+  .portfolio-site .portfolio-intro > p { padding-left: 15px; }
+}
+@media (max-width: 600px) {
+  .portfolio-site .nav-inner { min-height: 0; padding: 9px 0; gap: 7px; }
+  body.portfolio-site .navbar .nav-links a { padding: 7px 8px; font-size: .71rem; gap: 3px; }
+  .portfolio-site .portfolio-hero {
+    padding: 112px 0 23px; min-height: auto;
+    background:
+      linear-gradient(180deg, rgba(255,250,246,.05) 0%, rgba(255,250,246,.65) 33%, rgba(255,250,246,.98) 58%),
+      url("images/portfolio-hero.webp") 73% top / auto 52% no-repeat, #fff9f2;
+  }
+  .portfolio-site .portfolio-hero h1 { font-size: clamp(2.3rem, 8.5vw, 3rem); }
+  .portfolio-site .portfolio-hero p { font-size: .92rem; }
+  .portfolio-site .portfolio-grid,
+  .portfolio-site .certificate-grid { grid-template-columns: 1fr; gap: 13px; }
+  .portfolio-site .portfolio-card,
+  .portfolio-site .certificate-card { padding: 11px; }
+  .portfolio-site .project-photo { height: 118px; aspect-ratio: auto; object-fit: cover; }
+  .portfolio-site .certificate-photo, .portfolio-site .certificate-card .project-photo { height: 108px; }
+  .portfolio-site .portfolio-section { padding-top: 5px; padding-bottom: 24px; scroll-margin-top: 110px; }
+  .portfolio-site .portfolio-closing { padding: 22px 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html:has(body.portfolio-site) { scroll-behavior: auto; }
+  .portfolio-site .portfolio-card, .portfolio-site .certificate-card, .portfolio-site .portfolio-button { transition: none; }
+}
