@@ -950,67 +950,345 @@ section {
     border-radius: 10px;
   }
 }
-/* ===== FOTO HALAMAN PROFIL ===== */
 
+/* ==========================================
+   PROFIL - FRESH, COLORFUL & MODERN
+   ========================================== */
+
+/* Bagian perkenalan */
 .about-section {
-  display: grid;
-  grid-template-columns: 0.8fr 1.2fr;
-  align-items: center;
-  gap: 40px;
+  display: block;
+  background: linear-gradient(135deg, #ffffff, #effcf8);
+  padding: 42px;
+  border-radius: 24px;
+  box-shadow: 0 8px 25px rgba(22, 160, 133, 0.08);
+  margin-top: 55px;
 }
 
-.about-photo img {
-  width: 100%;
-  max-width: 360px;
-  height: 340px;
-  object-fit: contain;
+.about-text {
+  max-width: 850px;
   margin: auto;
-  border-radius: 20px;
-  background: #f5f2fa;
 }
 
+.about-text h2 {
+  color: #159b87;
+  font-size: clamp(1.6rem, 3vw, 2rem);
+  margin: 10px 0 18px;
+}
+
+.about-text p {
+  color: #526b67;
+  margin-bottom: 14px;
+}
+
+.about-text .eyebrow {
+  color: #e69a18;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Header Profil */
+.profile-hero {
+  background: linear-gradient(120deg, #12bfa5, #42c9bd, #91dfbd);
+  position: relative;
+  overflow: hidden;
+}
+
+.profile-hero h1,
+.profile-hero h1 span {
+  color: #ffffff;
+}
+
+.profile-hero p {
+  color: #ffffff;
+}
+
+.profile-hero .eyebrow {
+  color: #fff2ad;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.profile-hero .hero-decoration {
+  color: #fff2ad;
+  font-size: 5rem;
+}
+
+/* Judul setiap bagian */
+.section-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.section-heading .eyebrow {
+  color: #e69a18;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.section-heading h2 {
+  color: #159b87;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  margin: 8px 0;
+}
+
+.section-heading p {
+  color: #71827e;
+}
+
+/* Cerita masa kecil */
+.story-card {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  background: linear-gradient(135deg, #e4faf3, #fff9e9);
+  border: 1px solid #bdebdd;
+  border-radius: 22px;
+  padding: 30px;
+}
+
+.story-card h3 {
+  color: #159b87;
+  margin-bottom: 14px;
+  font-size: 1.35rem;
+}
+
+.story-card p {
+  color: #526b67;
+  margin-bottom: 12px;
+}
+
+.story-symbol {
+  font-size: 4rem;
+  flex-shrink: 0;
+}
+
+/* Galeri foto */
 .gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 28px;
+}
+
+.gallery-card {
+  background: #ffffff;
+  padding: 12px;
+  border-radius: 18px;
+  border: 1px solid #d7f0e7;
+  box-shadow: 0 5px 18px rgba(22, 160, 133, 0.08);
+  transition: 0.3s ease;
+}
+
+.gallery-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(22, 160, 133, 0.15);
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: contain;
+  border-radius: 12px;
+  background: #f2faf7;
+}
+
+.gallery-card figcaption {
+  text-align: center;
+  padding: 13px 5px 5px;
+  color: #159b87;
+  font-weight: 600;
+}
+
+/* Timeline pendidikan */
+.timeline {
+  max-width: 850px;
+  margin: auto;
+}
+
+.timeline::before {
+  background: linear-gradient(#16bfa5, #f5c45e);
+}
+
+.timeline-item::before {
+  background: #16bfa5;
+  box-shadow: 0 0 0 2px #16bfa5;
+}
+
+.timeline-item h3 {
+  color: #159b87;
+  margin-bottom: 5px;
+}
+
+.timeline-item p {
+  color: #71827e;
+}
+
+/* Kartu pengalaman */
+.experience-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 20px;
 }
 
-.gallery-card {
-  background: white;
-  padding: 12px;
+.experience-card {
+  background: #ffffff;
+  border: 1px solid #d7f0e7;
   border-radius: 18px;
-  box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+  padding: 24px;
+  box-shadow: 0 5px 18px rgba(22, 160, 133, 0.07);
+  transition: 0.3s ease;
 }
 
-.gallery-card img {
-  width: 100%;
-  height: 220px;
-  object-fit: contain;
-  border-radius: 12px;
-  background: #f5f2fa;
+.experience-card:hover {
+  transform: translateY(-5px);
+  border-color: #73d9be;
+  box-shadow: 0 12px 25px rgba(22, 160, 133, 0.13);
 }
 
-.gallery-card figcaption {
+.experience-card > span {
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.experience-card h3 {
+  color: #159b87;
+  font-size: 1.05rem;
+  margin-bottom: 8px;
+}
+
+.experience-card p {
+  color: #71827e;
+  font-size: 0.9rem;
+}
+
+/* Hobi dan minat */
+.hobby-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.hobby-card {
+  background: #ffffff;
+  border: 1px solid #d7f0e7;
+  border-radius: 20px;
+  overflow: hidden;
+  padding: 0;
+  box-shadow: 0 5px 18px rgba(22, 160, 133, 0.07);
+  transition: 0.3s ease;
+}
+
+.hobby-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(22, 160, 133, 0.13);
+}
+
+.hobby-visual {
+  padding: 30px;
+  font-size: 3rem;
   text-align: center;
-  padding: 12px 5px 5px;
-  font-weight: 600;
 }
 
-/* Tampilan HP */
-@media (max-width: 600px) {
-  .about-section {
-    grid-template-columns: 1fr;
-  }
+.hobby-visual.reading {
+  background: #fff2d8;
+}
 
-  .about-photo img {
-    height: 300px;
+.hobby-visual.photography {
+  background: #e1f4ff;
+}
+
+.hobby-visual.language {
+  background: #e5f8e9;
+}
+
+.hobby-visual.badminton {
+  background: #fce5ed;
+}
+
+.hobby-visual.jogging {
+  background: #eee8ff;
+}
+
+.hobby-info {
+  padding: 18px;
+  text-align: center;
+}
+
+.hobby-info h3 {
+  color: #159b87;
+  margin-bottom: 6px;
+}
+
+.hobby-info p {
+  color: #71827e;
+  font-size: 0.9rem;
+}
+
+/* Kutipan penutup */
+.quote-section {
+  background: linear-gradient(135deg, #16bfa5, #159b87);
+  color: #ffffff;
+  padding: 55px 30px;
+  border-radius: 24px;
+  text-align: center;
+  margin: 40px 0 70px;
+}
+
+.quote-section > span {
+  color: #ffe28a;
+  font-size: 4rem;
+  line-height: 1;
+}
+
+.quote-section h2,
+.quote-section p {
+  color: #ffffff;
+}
+
+.quote-section h2 {
+  max-width: 750px;
+  margin: 0 auto 15px;
+}
+
+.quote-section p {
+  opacity: 0.85;
+}
+
+/* Responsif */
+@media (max-width: 900px) {
+  .experience-grid {
+    grid-template-columns: repeat(2, 1fr);
   }
 
   .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .about-section {
+    padding: 24px;
+    margin-top: 35px;
+  }
+
+  .story-card {
+    flex-direction: column;
+    padding: 22px;
+  }
+
+  .gallery-grid,
+  .experience-grid,
+  .hobby-grid {
     grid-template-columns: 1fr;
   }
 
   .gallery-card img {
-    height: 230px;
+    height: 240px;
+  }
+
+  .quote-section {
+    padding: 35px 20px;
   }
 }
