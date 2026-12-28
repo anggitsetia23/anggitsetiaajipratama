@@ -509,14 +509,15 @@
   </style>
 </head>
 
+
 <body>
 
   <!-- NAVBAR -->
   <header>
-    <div class="logo">ANGGIT<span>.</span></div>
+    <div class="logo">ANGGIT SETIA AJI PRATAMA</div>
 
-    <nav>
-      <a href="index.html">Beranda</a>
+    <nav aria-label="Navigasi utama">
+      <a href="index.html" aria-current="page">Beranda</a>
       <a href="profil.html">Profil</a>
       <a href="portofolio.html">Portofolio</a>
       <a href="blog.html">Blog</a>
@@ -526,13 +527,13 @@
 
   <main>
 
-    <!-- HERO -->
-    <section class="hero">
+    <!-- HERO / BANNER UTAMA -->
+    <section class="hero" id="beranda">
 
       <div class="hero-text">
 
         <div class="hero-label">
-          PERSONAL WEBSITE · SASTRA JEPANG
+          PERSONAL WEBSITE · SASTRA JEPANG · JAPAN
         </div>
 
         <h1>
@@ -541,15 +542,19 @@
 
         <p>
           Selamat datang di website pribadi saya.
-          Saya adalah mahasiswa Sastra Jepang dan seorang
-          profesional di bidang welding yang saat ini
-          menjalani kehidupan dan bekerja di Jepang.
+
+          Saya merupakan mahasiswa Sastra Jepang yang juga
+          memiliki pengalaman profesional di bidang welding.
+          Saat ini saya menjalani kehidupan dan bekerja di Jepang.
 
           Saya memiliki ketertarikan pada bahasa, budaya,
-          fotografi, dan pengembangan diri.
+          teknologi, fotografi, dan pengembangan diri.
+          Melalui website ini, saya ingin memperkenalkan
+          perjalanan, pengalaman, serta karya yang telah saya bangun.
         </p>
 
         <div class="hero-buttons">
+
           <a class="btn btn-primary" href="profil.html">
             Kenali Saya →
           </a>
@@ -557,52 +562,72 @@
           <a class="btn btn-secondary" href="portofolio.html">
             Lihat Portofolio
           </a>
+
         </div>
 
       </div>
 
       <div class="hero-visual">
+
         <div class="hero-photo-bg"></div>
 
         <img
           class="hero-photo"
           src="images/profil-anggit.jpg"
-          alt="Foto profil Anggit"
+          alt="Anggit Setia Aji Pratama"
+          fetchpriority="high"
         >
 
         <div class="floating-note">
-          Hello from Japan! ✨
+          From Banyumas · Living in Japan
         </div>
+
       </div>
 
     </section>
 
 
-    <!-- ABOUT ME -->
+    <!-- TENTANG SAYA -->
     <section class="about">
 
       <div class="section-heading">
-        <div class="section-tag">A LITTLE ABOUT ME</div>
-        <h2>Belajar, Berkembang,<br>dan Berkarya.</h2>
+
+        <div class="section-tag">
+          A LITTLE ABOUT ME
+        </div>
+
+        <h2>
+          Belajar, Berkembang,<br>
+          dan Terus Berkarya.
+        </h2>
+
+        <p class="section-description">
+          Mengenal perjalanan dan hal-hal yang menjadi bagian
+          dari kehidupan saya.
+        </p>
+
       </div>
 
       <div class="about-card">
 
         <p>
-          Setiap perjalanan memiliki cerita dan pelajaran
-          tersendiri. Dari pengalaman pendidikan, pekerjaan,
-          hingga kesempatan menjalani kehidupan di Jepang,
-          semuanya menjadi bagian dari proses saya untuk
-          terus belajar, mengembangkan kemampuan, dan
-          menjadi pribadi yang lebih baik.
+          Berasal dari Banyumas, Jawa Tengah, saya memiliki
+          perjalanan yang mempertemukan dunia pendidikan,
+          pekerjaan, dan pengalaman lintas budaya.
 
-          Saya percaya bahwa setiap pengalaman memberikan
-          kesempatan untuk tumbuh dan membuka peluang baru
-          di masa depan.
+          Ketertarikan terhadap bahasa Jepang membawa saya
+          untuk terus mempelajari bahasa dan kebudayaan Jepang.
+          Sementara pengalaman bekerja di bidang welding
+          memberikan kesempatan untuk mengembangkan
+          keterampilan dan profesionalisme.
+
+          Bagi saya, belajar tidak berhenti di ruang kelas.
+          Setiap pekerjaan, lingkungan baru, dan pengalaman
+          merupakan kesempatan untuk berkembang.
         </p>
 
         <a class="btn btn-primary" href="profil.html">
-          Lihat Profil Lengkap →
+          Kenali Perjalanan Saya →
         </a>
 
       </div>
@@ -610,136 +635,250 @@
     </section>
 
 
-    <!-- MY WORK -->
+    <!-- HIGHLIGHT / FOKUS -->
     <section class="work-section">
 
       <div class="section-heading">
-        <div class="section-tag">PROFESSIONAL JOURNEY</div>
 
-        <h2>My Work</h2>
+        <div class="section-tag">
+          MY INTEREST & JOURNEY
+        </div>
+
+        <h2>
+          Hal yang Menjadi Bagian dari Saya
+        </h2>
 
         <p class="section-description">
-          Beberapa dokumentasi aktivitas dan pengalaman
-          saya dalam dunia pekerjaan.
+          Beberapa bidang yang membentuk perjalanan
+          pendidikan, pekerjaan, dan pengembangan diri saya.
         </p>
+
       </div>
 
       <div class="work-grid">
 
-        <div class="work-card">
+        <article class="work-card">
+          <div class="work-info">
+            <div class="work-number">01 · EDUCATION</div>
+            <h3>Sastra Jepang</h3>
+            <p>
+              Mempelajari bahasa, budaya, dan kehidupan
+              masyarakat Jepang sebagai bagian dari
+              perjalanan akademik.
+            </p>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <div class="work-info">
+            <div class="work-number">02 · PROFESSIONAL</div>
+            <h3>Welding</h3>
+            <p>
+              Mengembangkan keterampilan pengelasan,
+              ketelitian, kedisiplinan, dan pengalaman
+              dalam lingkungan kerja.
+            </p>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <div class="work-info">
+            <div class="work-number">03 · LANGUAGE & CULTURE</div>
+            <h3>Bahasa dan Budaya</h3>
+            <p>
+              Memperluas wawasan melalui pembelajaran
+              bahasa dan pemahaman budaya dari berbagai
+              lingkungan.
+            </p>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <div class="work-info">
+            <div class="work-number">04 · PERSONAL GROWTH</div>
+            <h3>Kreativitas dan Teknologi</h3>
+            <p>
+              Mengeksplorasi fotografi, teknologi,
+              keterampilan digital, serta berbagai
+              hal baru untuk pengembangan diri.
+            </p>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="hero-buttons">
+        <a class="btn btn-primary" href="profil.html">
+          Lihat Profil Lengkap →
+        </a>
+      </div>
+
+    </section>
+
+
+    <!-- PERJALANAN PROFESIONAL -->
+    <section class="japan-section">
+
+      <div class="section-heading">
+
+        <div class="section-tag">
+          PROFESSIONAL JOURNEY
+        </div>
+
+        <h2>Pengalaman dan Aktivitas Kerja</h2>
+
+        <p class="section-description">
+          Dokumentasi sebagian perjalanan dan pengalaman
+          profesional saya.
+        </p>
+
+      </div>
+
+      <div class="japan-grid">
+
+        <article class="japan-card">
 
           <img
             src="images/my-work-1.jpg"
-            alt="Dokumentasi pekerjaan pertama"
+            alt="Dokumentasi pengalaman pekerjaan"
+            loading="lazy"
           >
 
-          <div class="work-info">
-            <div class="work-number">WORK EXPERIENCE · 01</div>
+          <div class="japan-info">
+
+            <div class="season">
+              WORK EXPERIENCE · 01
+            </div>
 
             <h3>Work Experience</h3>
 
             <p>
               Bagian dari perjalanan dan pengalaman
-              profesional saya di dunia kerja.
+              profesional yang memberikan banyak
+              pembelajaran.
             </p>
+
           </div>
 
-        </div>
+        </article>
 
 
-        <div class="work-card">
+        <article class="japan-card">
 
           <img
             src="images/my-work-2.jpg"
-            alt="Dokumentasi pekerjaan kedua"
+            alt="Dokumentasi aktivitas pekerjaan di Jepang"
+            loading="lazy"
           >
 
-          <div class="work-info">
-            <div class="work-number">WORK EXPERIENCE · 02</div>
+          <div class="japan-info">
+
+            <div class="season">
+              WORK EXPERIENCE · 02
+            </div>
 
             <h3>Working in Japan</h3>
 
             <p>
-              Pengalaman bekerja di Jepang dan
-              mengembangkan keterampilan di bidang welding.
+              Pengalaman bekerja di Jepang sekaligus
+              mengembangkan keterampilan di bidang
+              welding.
             </p>
+
           </div>
 
-        </div>
+        </article>
 
+      </div>
+
+      <div class="hero-buttons">
+        <a class="btn btn-primary" href="portofolio.html">
+          Jelajahi Portofolio →
+        </a>
       </div>
 
     </section>
 
 
-    <!-- JAPAN MOMENTS -->
-    <section class="japan-section">
+    <!-- KEHIDUPAN DI JEPANG -->
+    <section class="work-section">
 
       <div class="section-heading">
-        <div class="section-tag">LIFE IN JAPAN</div>
 
-        <h2>Japan Moments 🌸</h2>
+        <div class="section-tag">
+          LIFE IN JAPAN
+        </div>
+
+        <h2>Japan Moments</h2>
 
         <p class="section-description">
-          Dua suasana berbeda dari keindahan alam Jepang
-          yang menjadi bagian dari pengalaman hidup saya.
+          Beberapa suasana dan pengalaman yang menjadi
+          bagian dari kehidupan saya selama berada di Jepang.
         </p>
+
       </div>
 
       <div class="japan-grid">
 
-        <!-- SAKURA -->
-        <div class="japan-card">
+        <article class="japan-card">
 
           <img
             src="images/sakura-japan.jpg"
-            alt="Pemandangan bunga Sakura di Jepang"
+            alt="Keindahan bunga sakura di Jepang"
+            loading="lazy"
           >
 
           <div class="japan-info">
-            <div class="season">SPRING SEASON · 春</div>
 
-            <h3>Spring in Japan 🌸</h3>
+            <div class="season">
+              SPRING SEASON · 春
+            </div>
+
+            <h3>Spring in Japan</h3>
 
             <p>
-              Menikmati keindahan bunga Sakura saat musim semi.
-              Suasana yang indah dan menjadi salah satu
-              momen berkesan selama berada di Jepang.
+              Menikmati keindahan bunga Sakura saat musim
+              semi, dengan suasana yang menjadi salah satu
+              daya tarik kehidupan di Jepang.
             </p>
+
           </div>
 
-        </div>
+        </article>
 
 
-        <!-- WINTER -->
-        <div class="japan-card">
+        <article class="japan-card">
 
           <img
             src="images/winter-japan.jpg"
-            alt="Pemandangan musim dingin di Jepang"
+            alt="Suasana musim dingin di Jepang"
+            loading="lazy"
           >
 
           <div class="japan-info">
-            <div class="season">WINTER SEASON · 冬</div>
 
-            <h3>Winter in Japan ❄️</h3>
+            <div class="season">
+              WINTER SEASON · 冬
+            </div>
+
+            <h3>Winter in Japan</h3>
 
             <p>
-              Menikmati suasana musim dingin di Jepang.
-              Hamparan salju dan udara dingin menjadi
-              pengalaman menarik selama menjalani
-              kehidupan di negeri matahari terbit.
+              Menikmati suasana musim dingin, hamparan
+              salju, dan pengalaman berbeda dari
+              pergantian musim di Jepang.
             </p>
+
           </div>
 
-        </div>
+        </article>
 
       </div>
 
     </section>
 
 
-    <!-- CLOSING QUOTE -->
+    <!-- PENUTUP -->
     <section class="quote-section">
 
       <h2>
@@ -757,8 +896,41 @@
 
   <!-- FOOTER -->
   <footer>
-    © 2026 Anggit Setia Aji Pratama.
-    Made with <span>♥</span> in Japan.
+
+    <p>
+      <strong>ANGGIT SETIA AJI PRATAMA</strong>
+    </p>
+
+    <p>
+      Personal Website · Learning, Work & Life in Japan
+    </p>
+
+    <p>
+      <a href="mailto:anggitsetiaajipratama@gmail.com">
+        Email
+      </a>
+      &nbsp; | &nbsp;
+      <a
+        href="https://www.instagram.com/gito_anggito?evlk=NHFqdWV0Zmpna3Jl&utm_source=qr"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Instagram
+      </a>
+      &nbsp; | &nbsp;
+      <a
+        href="https://www.facebook.com/share/1EKgepfPrW/?mibextid=wwXIfr"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Facebook
+      </a>
+    </p>
+
+    <p>
+      © 2026 Anggit Setia Aji Pratama. All Rights Reserved.
+    </p>
+
   </footer>
 
 </body>
