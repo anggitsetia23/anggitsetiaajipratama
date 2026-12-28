@@ -1,240 +1,283 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Portofolio | ANGGIT. — Anggit Setia Aji Pratama</title>
-  <meta name="description" content="Portofolio project dan penghargaan Anggit Setia Aji Pratama, mahasiswa STBA-JIA." />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio | Anggit Setia Aji Pratama</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- ========== NAVBAR ========== -->
-  <header class="navbar">
-    <nav class="container nav-inner">
-      <a href="index.html" class="brand">ANGGIT<span>.</span></a>
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html">ANGGIT<span>.</span></a>
 
-      <button class="nav-toggle" aria-label="Buka menu navigasi" aria-expanded="false" onclick="this.setAttribute('aria-expanded', document.getElementById('navMenu').classList.toggle('open') ? 'true' : 'false')">
-        <span></span><span></span><span></span>
-      </button>
+    <div class="nav-links">
+      <a href="index.html">Beranda</a>
+      <a href="profil.html">Profil</a>
+      <a href="portofolio.html" class="active">Portofolio</a>
+      <a href="blog.html">Blog</a>
+      <a href="kontak.html">Kontak</a>
+    </div>
+  </div>
+</nav>
 
-      <ul class="nav-links" id="navMenu">
-        <li><a href="index.html">Beranda</a></li>
-        <li><a href="profil.html">Profil</a></li>
-        <li><a href="portofolio.html" class="active">Portofolio</a></li>
-        <li><a href="blog.html">Blog</a></li>
-        <li><a href="kontak.html">Kontak</a></li>
-      </ul>
-    </nav>
-  </header>
+<main class="portfolio-page">
 
-  <!-- ========== HEADER HALAMAN ========== -->
-  <section class="page-hero">
-    <div class="container">
-      <h1>Portofolio Saya</h1>
+  <!-- HERO -->
+  <section class="portfolio-hero">
+    <div class="container portfolio-hero-inner">
+      <span class="portfolio-label">MY PORTFOLIO & LEARNING JOURNEY</span>
+
+      <h1>Karya, Ide, dan<br><span>Pengalaman</span></h1>
+
       <p>
-        Kumpulan project dan tugas kuliah yang pernah saya kerjakan,
-        serta penghargaan dan sertifikat yang berhasil saya raih.
+        Kumpulan proyek, tugas perkuliahan, karya pembelajaran,
+        serta sertifikasi yang menjadi bagian dari perjalanan
+        saya dalam mengembangkan kemampuan akademik dan profesional.
       </p>
+
+      <a href="#projects" class="portfolio-button">Jelajahi Karya Saya ↓</a>
+    </div>
+
+    <div class="portfolio-decoration decoration-one">✦</div>
+    <div class="portfolio-decoration decoration-two">✳</div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="portfolio-intro container">
+    <div>
+      <span class="portfolio-label">A LITTLE INTRODUCTION</span>
+      <h2>Belajar, Berkarya, dan Terus Berkembang.</h2>
+    </div>
+
+    <p>
+      Setiap proyek memiliki cerita dan proses pembelajarannya sendiri.
+      Melalui kegiatan perkuliahan, pengalaman kerja, dan kehidupan
+      di Jepang, saya terus berusaha mengembangkan keterampilan,
+      wawasan, serta kreativitas.
+    </p>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="portfolio-section container" id="projects">
+    <div class="portfolio-section-heading">
+      <span class="portfolio-label">01 — PROJECTS & CREATIVE WORKS</span>
+      <h2>Proyek dan Karya</h2>
+      <p>Beberapa proyek dan karya yang pernah saya kerjakan.</p>
+    </div>
+
+    <div class="portfolio-grid">
+
+      <article class="portfolio-card project-cream">
+        <div class="portfolio-card-top">
+          <span class="portfolio-icon">💻</span>
+          <span class="portfolio-number">01</span>
+        </div>
+        <span class="portfolio-category">PERSONAL PROJECT</span>
+        <h3>Website Pribadi</h3>
+        <p>
+          Membangun website pribadi sebagai media untuk memperkenalkan
+          identitas, latar belakang pendidikan, pengalaman, dan karya.
+          Proyek ini menjadi pengalaman dalam mempelajari pengembangan
+          website menggunakan HTML dan CSS serta mengelola publikasi
+          website melalui GitHub Pages.
+        </p>
+        <a href="https://anggitsetiaajipratama.my.id" target="_blank"
+           rel="noopener noreferrer" class="portfolio-link">
+          Kunjungi Website ↗
+        </a>
+      </article>
+
+      <article class="portfolio-card project-mint">
+        <div class="portfolio-card-top">
+          <span class="portfolio-icon">📊</span>
+          <span class="portfolio-number">02</span>
+        </div>
+        <span class="portfolio-category">MARKET RESEARCH</span>
+        <h3>Analisis dan Riset Pasar Jasa Titip</h3>
+        <p>
+          Menganalisis peluang usaha jasa titip barang Jepang–Indonesia
+          dengan mempelajari kebutuhan konsumen, target pasar, persaingan,
+          potensi produk, strategi harga, serta peluang pengembangan
+          layanan. Proyek ini melatih kemampuan analisis dan penyusunan
+          strategi bisnis berdasarkan kebutuhan pasar.
+        </p>
+        <span class="portfolio-tag">Business Research</span>
+      </article>
+
+      <article class="portfolio-card project-peach">
+        <div class="portfolio-card-top">
+          <span class="portfolio-icon">🚀</span>
+          <span class="portfolio-number">03</span>
+        </div>
+        <span class="portfolio-category">ENTREPRENEURSHIP</span>
+        <h3>Proyek Kewirausahaan</h3>
+        <p>
+          Mengembangkan konsep usaha melalui proses perencanaan bisnis,
+          pembagian tanggung jawab, pengelolaan operasional, pemasaran,
+          dan strategi pengembangan. Proyek ini memberikan pemahaman
+          mengenai bagaimana sebuah ide dapat dirancang menjadi
+          peluang usaha yang memiliki nilai ekonomi.
+        </p>
+        <span class="portfolio-tag">Business Planning</span>
+      </article>
+
+      <article class="portfolio-card project-lavender">
+        <div class="portfolio-card-top">
+          <span class="portfolio-icon">🏡</span>
+          <span class="portfolio-number">04</span>
+        </div>
+        <span class="portfolio-category">EDUCATIONAL CONTENT</span>
+        <h3>Tempat Tinggal dan Lingkungan di Jepang</h3>
+        <p>
+          Membuat konten edukasi mengenai kehidupan dan lingkungan
+          tempat tinggal di Jepang. Pembahasan mencakup jenis hunian,
+          kebiasaan masyarakat, aturan lingkungan, pemilahan sampah,
+          kebersihan, serta tata cara hidup berdampingan di lingkungan
+          masyarakat Jepang.
+        </p>
+        <span class="portfolio-tag">Japan Daily Life</span>
+      </article>
+
+      <article class="portfolio-card project-yellow">
+        <div class="portfolio-card-top">
+          <span class="portfolio-icon">🎌</span>
+          <span class="portfolio-number">05</span>
+        </div>
+        <span class="portfolio-category">LANGUAGE LEARNING VIDEO</span>
+        <h3>Video Pembelajaran Bahasa Jepang</h3>
+        <p>
+          Membuat video pendek berisi materi pembelajaran bahasa Jepang
+          untuk membantu pemula memahami kosakata, ungkapan sehari-hari,
+          tata bahasa, dan percakapan sederhana. Karya ini menjadi
+          sarana berbagi pengetahuan sekaligus mengembangkan kreativitas
+          dalam menyampaikan materi pembelajaran.
+        </p>
+        <span class="portfolio-tag">Japanese Learning</span>
+      </article>
+
+      <article class="portfolio-card project-blue">
+        <div class="portfolio-card-top">
+          <span class="portfolio-icon">📚</span>
+          <span class="portfolio-number">06</span>
+        </div>
+        <span class="portfolio-category">MINNA NO NIHONGO</span>
+        <h3>Video Pembelajaran Minna no Nihongo</h3>
+        <p>
+          Menyusun video pembelajaran singkat dengan mengacu pada buku
+          Minna no Nihongo. Materi disampaikan melalui penjelasan
+          kosakata, pola kalimat, contoh percakapan, dan latihan
+          sederhana agar proses belajar bahasa Jepang menjadi
+          lebih mudah dipahami dan menarik.
+        </p>
+        <span class="portfolio-tag">Japanese Language Study</span>
+      </article>
+
     </div>
   </section>
 
-  <!-- ========== 1. PROJECT ========== -->
-  <section>
+  <!-- CERTIFICATES -->
+  <section class="portfolio-certificate-section">
     <div class="container">
-      <h2 class="section-title">Project &amp; <span class="accent">Tugas Kuliah</span></h2>
-      <p class="section-subtitle">Beberapa hasil karya akademik dan project kreatif yang saya selesaikan.</p>
 
-      <div class="project-grid">
-        <article class="card project-card">
-          <img src="https://images.pexels.com/photos/574073/pexels-photo-574073.jpeg?auto=compress&cs=tinysrgb&w=940"
-               alt="Ilustrasi project website portofolio" loading="lazy" />
-          <div class="project-body">
-            <span class="project-tag">MK Komputer</span>
-            <h3>Website Pribadi (Portofolio Online)</h3>
-            <p>
-              Membangun website pribadi berbasis HTML5 &amp; CSS3 murni sebagai
-              tugas MK Komputer: berisi profil, portofolio, blog, dan kontak.
-            </p>
-          </div>
-        </article>
-
-        <article class="card project-card">
-          <img src="https://images.pexels.com/photos/34804001/pexels-photo-34804001.jpeg?auto=compress&cs=tinysrgb&w=940"
-               alt="Ilustrasi project terjemahan dokumen" loading="lazy" />
-          <div class="project-body">
-            <span class="project-tag">Terjemahan</span>
-            <h3>Terjemahan Artikel Populer</h3>
-            <p>
-              Menerjemahkan artikel bahasa Inggris sebanyak 10 halaman ke bahasa
-              Indonesia sebagai tugas mata kuliah Translation, dengan analisis
-              pilihan kata dan struktur kalimat.
-            </p>
-          </div>
-        </article>
-
-        <article class="card project-card">
-          <img src="https://images.pexels.com/photos/34803990/pexels-photo-34803990.jpeg?auto=compress&cs=tinysrgb&w=940"
-               alt="Ilustrasi project kajian sastra" loading="lazy" />
-          <div class="project-body">
-            <span class="project-tag">Kajian Sastra</span>
-            <h3>Makalah Analisis Puisi</h3>
-            <p>
-              Menganalisis unsur intrinsik dan tema puisi karya penyair Inggris
-              menggunakan pendekatan stylistics, dipresentasikan di depan kelas.
-            </p>
-          </div>
-        </article>
-
-        <article class="card project-card">
-          <img src="https://images.pexels.com/photos/574077/pexels-photo-574077.jpeg?auto=compress&cs=tinysrgb&w=940"
-               alt="Ilustrasi project konten media sosial" loading="lazy" />
-          <div class="project-body">
-            <span class="project-tag">Organisasi</span>
-            <h3>Konten Medsos Himpunan</h3>
-            <p>
-              Merancang konten Instagram dwibahasa (ID-EN) untuk himpunan mahasiswa:
-              poster acara, fun facts vocabulary, dan dokumentasi kegiatan.
-            </p>
-          </div>
-        </article>
-
-        <article class="card project-card">
-          <img src="https://images.pexels.com/photos/32662455/pexels-photo-32662455.jpeg?auto=compress&cs=tinysrgb&w=940"
-               alt="Ilustrasi project presentasi seminar" loading="lazy" />
-          <div class="project-body">
-            <span class="project-tag">Presentasi</span>
-            <h3>Presentasi Linguistik</h3>
-            <p>
-              Menyusun dan mempresentasikan makalah sociolinguistics tentang
-              code-switching pada percakapan mahasiswa Indonesia.
-            </p>
-          </div>
-        </article>
-
-        <article class="card project-card">
-          <img src="https://images.pexels.com/photos/6549598/pexels-photo-6549598.jpeg?auto=compress&cs=tinysrgb&w=940"
-               alt="Ilustrasi project video pembelajaran" loading="lazy" />
-          <div class="project-body">
-            <span class="project-tag">Multimedia</span>
-            <h3>Video Pembelajaran Bahasa</h3>
-            <p>
-              Membuat video pendek pembelajaran vocabulary melalui storytelling
-              untuk tugas mata kuliah penggunaan media dalam pengajaran bahasa.
-            </p>
-          </div>
-        </article>
+      <div class="portfolio-section-heading">
+        <span class="portfolio-label">02 — CERTIFICATION & TRAINING</span>
+        <h2>Sertifikasi dan Pelatihan</h2>
+        <p>
+          Kompetensi, kemampuan bahasa, dan pengalaman pelatihan
+          yang mendukung perjalanan profesional saya.
+        </p>
       </div>
-    </div>
-  </section>
 
-  <!-- ========== 2. PENGHARGAAN ========== -->
-  <section style="background-color: #fff; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
-    <div class="container">
-      <h2 class="section-title">Penghargaan &amp; <span class="accent">Sertifikat</span></h2>
-      <p class="section-subtitle">Pencapaian akademik dan non-akademik yang pernah saya raih.</p>
+      <div class="certificate-grid">
 
-      <div class="award-grid">
-        <article class="card award-card">
-          <div class="card-icon"><i class="fa-solid fa-trophy"></i></div>
-          <div>
-            <span class="year">2025</span>
-            <h3>Juara 2 English Speech Contest</h3>
-            <p>Lomba pidato bahasa Inggris tingkat antar-kampus wilayah Jakarta.</p>
-          </div>
-        </article>
-
-        <article class="card award-card">
-          <div class="card-icon"><i class="fa-solid fa-certificate"></i></div>
-          <div>
-            <span class="year">2025</span>
-            <h3>Sertifikat TOEFL ITP</h3>
-            <p>Skor TOEFL ITP dengan predikat baik sebagai syarat akademik kampus.</p>
-          </div>
-        </article>
-
-        <article class="card award-card">
-          <div class="card-icon"><i class="fa-solid fa-medal"></i></div>
-          <div>
-            <span class="year">2024</span>
-            <h3>Finalis Debate Competition</h3>
-            <p>Mewakili STBA-JIA dalam lomba debat bahasa Inggris antar-PT bahasa.</p>
-          </div>
-        </article>
-
-        <article class="card award-card">
-          <div class="card-icon"><i class="fa-solid fa-scroll"></i></div>
-          <div>
-            <span class="year">2024</span>
-            <h3>Sertifikat Panitia Seminar Nasional</h3>
-            <p>Keaktifan sebagai panitia penyelenggara seminar nasional bahasa kampus.</p>
-          </div>
-        </article>
-
-        <article class="card award-card">
-          <div class="card-icon"><i class="fa-solid fa-star"></i></div>
-          <div>
-            <span class="year">2023</span>
-            <h3>Mahasiswa Berprestasi Semester</h3>
-            <p>Masuk daftar mahasiswa dengan IPK tertinggi di angkatan pada semester awal.</p>
-          </div>
-        </article>
-
-        <article class="card award-card">
-          <div class="card-icon"><i class="fa-solid fa-award"></i></div>
-          <div>
-            <span class="year">2022</span>
-            <h3>Juara 3 Story Telling</h3>
-            <p>Lomba storytelling bahasa Inggris tingkat pelajar SMA se-kabupaten.</p>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== FOOTER ========== -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <a href="index.html" class="brand">ANGGIT<span>.</span></a>
+        <article class="certificate-card certificate-yellow">
+          <span class="certificate-icon">🇯🇵</span>
+          <span class="certificate-status">SERTIFIKASI</span>
+          <h3>Japanese-Language Proficiency Test (JLPT) N3</h3>
           <p>
-            Website pribadi Anggit Setia Aji Pratama &mdash; mahasiswa STBA-JIA.
-            Dibuat untuk tugas mata kuliah MK Komputer STBA-JIA.
+            Sertifikasi kemampuan bahasa Jepang tingkat N3 yang
+            menunjukkan kemampuan memahami bahasa Jepang pada
+            tingkat menengah, termasuk percakapan dan bacaan
+            dalam situasi kehidupan sehari-hari.
           </p>
-        </div>
+          <span class="certificate-level">Japanese Language — N3</span>
+        </article>
 
-        <div>
-          <h4>Menu</h4>
-          <ul class="footer-links">
-            <li><a href="index.html">Beranda</a></li>
-            <li><a href="profil.html">Profil</a></li>
-            <li><a href="portofolio.html">Portofolio</a></li>
-            <li><a href="blog.html">Blog</a></li>
-            <li><a href="kontak.html">Kontak</a></li>
-          </ul>
-        </div>
+        <article class="certificate-card certificate-mint">
+          <span class="certificate-icon">⚙️</span>
+          <span class="certificate-status">KUALIFIKASI PROFESIONAL</span>
+          <h3>Kualifikasi Pengelasan JIS Jepang</h3>
+          <p>
+            Kualifikasi di bidang pengelasan berdasarkan standar
+            Japanese Industrial Standards (JIS), sebagai bagian
+            dari kompetensi teknis dan penerapan keterampilan
+            pengelasan sesuai persyaratan pengujian yang berlaku.
+          </p>
+          <span class="certificate-level">Welding Qualification — Japan</span>
+        </article>
 
-        <div>
-          <h4>Hubungi Saya</h4>
-          <ul class="footer-links">
-            <li><a href="mailto:anggit.pratama@student.stbajia.ac.id">anggit.pratama@student.stbajia.ac.id</a></li>
-            <li><a href="https://wa.me/6281234567890" target="_blank" rel="noopener">WhatsApp: +62 812-3456-7890</a></li>
-            <li><a href="https://www.instagram.com/anggit.sap" target="_blank" rel="noopener">Instagram</a></li>
-          </ul>
-        </div>
+        <article class="certificate-card certificate-peach">
+          <span class="certificate-icon">🎓</span>
+          <span class="certificate-status">SERTIFIKAT PEMAGANGAN</span>
+          <h3>Sertifikat Penyelesaian Program Pemagangan</h3>
+          <p>
+            Bukti keikutsertaan dan penyelesaian program pemagangan
+            yang memberikan pengalaman mengenai lingkungan kerja,
+            kedisiplinan, tanggung jawab, serta penerapan keterampilan
+            dalam dunia industri.
+          </p>
+          <span class="certificate-level">Internship Program</span>
+        </article>
+
+        <article class="certificate-card certificate-lavender">
+          <span class="certificate-icon">♻️</span>
+          <span class="certificate-status">PELATIHAN PERUSAHAAN</span>
+          <h3>Pelatihan Pengelolaan Limbah B3 dan Non-B3</h3>
+          <p>
+            Pelatihan mengenai pengenalan, pemilahan, penanganan,
+            penyimpanan, dan pengelolaan limbah Bahan Berbahaya
+            dan Beracun (B3) maupun limbah Non-B3 sesuai prosedur
+            keselamatan dan ketentuan lingkungan kerja.
+          </p>
+          <span class="certificate-level">Waste Management Training</span>
+        </article>
+
       </div>
 
-      <div class="footer-bottom">
-        &copy; 2026 Anggit Setia Aji Pratama. Seluruh hak cipta dilindungi.
+      <div class="certificate-note">
+        <strong>Catatan:</strong>
+        Nama sertifikat dan kualifikasi ditampilkan secara deskriptif.
+        Detail kode, lembaga penerbit, tanggal, dan nomor sertifikat
+        dapat ditambahkan sesuai dokumen asli.
       </div>
+
     </div>
-  </footer>
+  </section>
+
+  <!-- CLOSING -->
+  <section class="portfolio-closing container">
+    <span class="portfolio-label">KEEP LEARNING, KEEP GROWING</span>
+    <h2>Setiap Pengalaman Adalah Bagian dari Perjalanan.</h2>
+    <p>
+      Saya percaya bahwa proses belajar tidak berhenti di ruang kelas.
+      Setiap pengalaman, tantangan, dan kesempatan baru merupakan
+      langkah untuk terus berkembang.
+    </p>
+    <a href="kontak.html" class="portfolio-button">Hubungi Saya ↗</a>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <p>© 2026 Anggit Setia Aji Pratama. All Rights Reserved.</p>
+  </div>
+</footer>
 
 </body>
 </html>
