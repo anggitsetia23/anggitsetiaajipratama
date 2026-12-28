@@ -1,236 +1,1329 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Mengenal Anggit Setia Aji Pratama, perjalanan hidup, pendidikan, pengalaman profesional, serta hobi dan minat.">
+
   <title>Profil | Anggit Setia Aji Pratama</title>
-  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    :root {
+      --navy: #24344b;
+      --orange: #df9451;
+      --cream: #faf7f2;
+      --white: #ffffff;
+      --text: #526071;
+      --border: #e9edf1;
+      --background: #f8f9fb;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.8;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .container {
+      width: min(1120px, 90%);
+      margin: auto;
+    }
+
+    /* NAVBAR */
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255,255,255,.97);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(12px);
+    }
+
+    .nav-inner {
+      min-height: 74px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .brand {
+      color: var(--navy);
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .brand span {
+      color: var(--orange);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .nav-links a {
+      padding: 8px 13px;
+      font-size: 13px;
+      font-weight: 600;
+      border-radius: 8px;
+      transition: .25s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      background: #fff1e3;
+      color: #ad652d;
+    }
+
+    /* BANNER PROFIL */
+
+    .profile-hero {
+      background-image:
+        linear-gradient(
+          90deg,
+          rgba(20,34,55,.95),
+          rgba(20,34,55,.78),
+          rgba(20,34,55,.45)
+        ),
+        url("images/portfolio-hero.webp");
+
+      background-size: cover;
+      background-position: center;
+      padding: 45px 0;
+      color: white;
+    }
+
+    .hero-inner {
+      display: grid;
+      grid-template-columns: 1fr 240px;
+      align-items: center;
+      gap: 50px;
+    }
+
+    .hero-label {
+      color: #ffd0a4;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+    }
+
+    .profile-hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(35px, 4vw, 48px);
+      line-height: 1.2;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    .profile-hero h1 span {
+      color: #efb27d;
+    }
+
+    .profile-hero p {
+      font-size: 14px;
+      max-width: 550px;
+      color: #e5eaf0;
+    }
+
+    /* FOTO PROFIL */
+
+    .profile-photo-wrap {
+      display: flex;
+      justify-content: center;
+    }
+
+    .profile-photo {
+      width: 180px;
+      max-width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: center 30%;
+      border-radius: 12px;
+      border: 4px solid rgba(255,255,255,.9);
+      box-shadow: 0 10px 30px rgba(0,0,0,.22);
+    }
+
+    /* GENERAL SECTION */
+
+    .section {
+      padding: 55px 0;
+    }
+
+    .section-heading {
+      margin-bottom: 28px;
+    }
+
+    .section-label {
+      color: #b8753b;
+      font-weight: 700;
+      letter-spacing: 2px;
+      font-size: 11px;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(26px, 3vw, 35px);
+      line-height: 1.3;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+
+    h3 {
+      color: var(--navy);
+      font-size: 17px;
+      margin-bottom: 8px;
+    }
+
+    .section-description {
+      font-size: 14px;
+      max-width: 700px;
+    }
+
+    /* TENTANG SAYA */
+
+    .about-section {
+      background: white;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.3fr;
+      gap: 45px;
+      align-items: start;
+    }
+
+    .about-text p {
+      font-size: 14px;
+      margin-bottom: 13px;
+    }
+
+    .personal-details {
+      margin-top: 20px;
+      display: grid;
+      gap: 10px;
+    }
+
+    .personal-details div {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 13px;
+    }
+
+    /* CERITA MASA KECIL */
+
+    .story-card {
+      background: white;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--orange);
+      border-radius: 12px;
+      padding: 28px;
+      margin-bottom: 26px;
+    }
+
+    .story-card p {
+      font-size: 14px;
+      margin-bottom: 14px;
+    }
+
+    .story-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* GALERI FOTO */
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      max-width: 900px;
+      gap: 20px;
+      margin: auto;
+    }
+
+    .gallery-card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .gallery-card img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      max-height: 210px;
+      object-fit: contain;
+      background: #f1f1f1;
+      padding: 6px;
+    }
+
+    .gallery-card figcaption {
+      font-size: 13px;
+      font-weight: 600;
+      text-align: center;
+      padding: 12px;
+    }
+
+    /* PENDIDIKAN */
+
+    .education-section {
+      background: white;
+    }
+
+    .timeline {
+      position: relative;
+      margin-left: 18px;
+      padding-left: 30px;
+      border-left: 2px solid #e4c4a5;
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 20px;
+    }
+
+    .timeline-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .timeline-icon {
+      position: absolute;
+      top: 16px;
+      left: -50px;
+      width: 37px;
+      height: 37px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: #fff1e3;
+      border: 2px solid white;
+      font-size: 17px;
+    }
+
+    .timeline-content {
+      background: var(--background);
+      border: 1px solid var(--border);
+      padding: 18px 22px;
+      border-radius: 12px;
+    }
+
+    .timeline-content span {
+      font-size: 11px;
+      color: #b8753b;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .timeline-content p {
+      font-size: 13px;
+    }
+
+    /* PENGALAMAN KERJA */
+
+    .experience-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .experience-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 17px;
+      padding: 21px;
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      transition: .25s ease;
+    }
+
+    .experience-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(36,52,75,.07);
+    }
+
+    .experience-icon {
+      display: grid;
+      place-items: center;
+      flex: 0 0 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: #fff1e3;
+      font-size: 21px;
+    }
+
+    .experience-card h3 {
+      font-size: 15px;
+      margin-bottom: 5px;
+    }
+
+    .experience-card p {
+      font-size: 13px;
+    }
+
+    /* HOBI DAN MINAT */
+
+    .hobby-section {
+      background: white;
+    }
+
+    .hobby-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 15px;
+    }
+
+    .hobby-card {
+      text-align: center;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--background);
+      padding: 23px 15px;
+      transition: .25s ease;
+    }
+
+    .hobby-card:hover {
+      transform: translateY(-4px);
+      border-color: #e4c4a5;
+    }
+
+    .hobby-icon {
+      font-size: 32px;
+      margin-bottom: 12px;
+    }
+
+    .hobby-card h3 {
+      font-size: 15px;
+    }
+
+    .hobby-card p {
+      font-size: 12px;
+    }
+
+    /* QUOTE */
+
+    .quote-section {
+      background: var(--cream);
+      text-align: center;
+      padding: 45px 0;
+    }
+
+    .quote-section h2 {
+      max-width: 760px;
+      margin: 0 auto 12px;
+      font-size: clamp(22px, 3vw, 29px);
+    }
+
+    .quote-section p {
+      font-size: 13px;
+    }
+
+    .quote-mark {
+      color: var(--orange);
+      font-family: 'Playfair Display', serif;
+      font-size: 55px;
+      line-height: 1;
+    }
+
+    /* FOOTER */
+
+    .footer {
+      background: #1d2a3d;
+      color: #c6cfda;
+      padding: 40px 0 20px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr;
+      gap: 30px;
+    }
+
+    .footer h3 {
+      font-size: 15px;
+      color: white;
+      margin-bottom: 12px;
+    }
+
+    .footer p,
+    .footer a {
+      font-size: 13px;
+    }
+
+    .footer a {
+      display: block;
+      margin-bottom: 5px;
+      overflow-wrap: anywhere;
+    }
+
+    .footer a:hover {
+      color: #efb27d;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,.12);
+      text-align: center;
+      margin-top: 30px;
+      padding-top: 18px;
+      font-size: 12px;
+    }
+
+    /* RESPONSIVE TABLET */
+
+    @media (max-width: 900px) {
+
+      .nav-inner {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 16px 0;
+        gap: 12px;
+      }
+
+      .hobby-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+    }
+
+    /* RESPONSIVE HP */
+
+    @media (max-width: 600px) {
+
+      .brand {
+        font-size: 13px;
+      }
+
+      .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 4px;
+      }
+
+      .nav-links a {
+        font-size: 11px;
+        padding: 6px 9px;
+      }
+
+      .hero-inner {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 20px;
+      }
+
+      .profile-photo-wrap {
+        grid-row: 1;
+      }
+
+      .profile-photo {
+        width: 135px;
+      }
+
+      .profile-hero {
+        padding: 32px 0;
+      }
+
+      .profile-hero h1 {
+        font-size: 34px;
+      }
+
+      .section {
+        padding: 40px 0;
+      }
+
+      .about-grid,
+      .experience-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+      }
+
+      .gallery-card img {
+        max-height: 170px;
+      }
+
+      .gallery-card figcaption {
+        font-size: 11px;
+      }
+
+      .hobby-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+      }
+
+      .story-card {
+        padding: 20px;
+      }
+
+      .footer {
+        text-align: center;
+      }
+
+    }
+
+  </style>
 </head>
+
 <body>
 
-<nav class="navbar">
-  <div class="container nav-inner">
-    <a class="brand" href="index.html">ANGGIT<span>.</span></a>
-    <div class="nav-links">
-      <a href="index.html">Beranda</a>
-      <a class="active" href="profil.html">Profil</a>
-      <a href="portofolio.html">Portofolio</a>
-      <a href="blog.html">Blog</a>
-      <a href="kontak.html">Kontak</a>
-    </div>
-  </div>
-</nav>
+  <!-- NAVBAR -->
 
-<header class="page-hero profile-hero">
-  <div class="hero-content">
-    <h1>Tentang <span>Saya</span></h1>
-    <p>Mengenal perjalanan hidup, pengalaman, pendidikan, dan hal-hal yang saya sukai.</p>
-  </div>
-  <div class="hero-decoration">✦</div>
-</header>
+  <header class="navbar">
 
-<main class="container">
+    <div class="container nav-inner">
 
+      <a href="index.html" class="brand">
+        ANGGIT SETIA AJI PRATAMA<span>.</span>
+      </a>
 
-<section class="about-section">
+      <nav class="nav-links" aria-label="Navigasi utama">
 
-  <div class="about-photo">
-    <img
-      src="images/profil-anggit.jpg"
-      alt="Anggit Setia Aji Pratama"
-      loading="lazy"
-    >
-  </div>
+        <a href="index.html">Beranda</a>
+        <a href="profil.html" class="active" aria-current="page">Profil</a>
+        <a href="portofolio.html">Portofolio</a>
+        <a href="blog.html">Blog</a>
+        <a href="kontak.html">Kontak</a>
 
-  <div class="about-text">
-    <span class="eyebrow">ABOUT ME</span>
+      </nav>
 
-    <h2>Anggit Setia Aji Pratama</h2>
-
-    <p>
-      Saya adalah seseorang yang berasal dari Banyumas,
-      Jawa Tengah, Indonesia. Saya memiliki ketertarikan
-      pada dunia teknologi, bahasa, budaya, dan pengalaman baru.
-    </p>
-
-    <p>
-      Saat ini saya tinggal dan bekerja di Jepang sebagai
-      seorang welder. Selain bekerja, saya juga terus
-      mengembangkan kemampuan diri dan mempelajari
-      bahasa serta budaya Jepang.
-    </p>
-
-    <p>
-      Bagi saya, setiap perjalanan memiliki cerita dan
-      pelajaran yang berharga. Saya percaya bahwa pengalaman,
-      kerja keras, dan kemauan untuk belajar merupakan
-      bagian penting dari proses menjadi pribadi yang lebih baik.
-    </p>
-  </div>
-
-</section>
-
-
-  <section class="profile-section">
-    <div class="section-heading">
-      <span class="eyebrow">EDUCATION</span>
-      <h2>Riwayat Pendidikan</h2>
-      <p>Perjalanan belajar dan menuntut ilmu.</p>
     </div>
 
-    <div class="timeline">
-      <div class="timeline-item">
-        <span class="timeline-icon">🏫</span>
-        <div>
-          <h3>SD Negeri 1 Randegan</h3>
-          <p>Sekolah dasar tempat saya memulai perjalanan pendidikan.</p>
+  </header>
+
+
+  <main>
+
+    <!-- BANNER PROFIL -->
+
+    <section class="profile-hero">
+
+      <div class="container hero-inner">
+
+        <div class="hero-text">
+
+          <div class="hero-label">
+            MY STORY · MY JOURNEY
+          </div>
+
+          <h1>
+            Tentang <span>Saya.</span>
+          </h1>
+
+          <p>
+            Mengenal lebih dekat perjalanan hidup,
+            pendidikan, pengalaman profesional, serta
+            berbagai hal yang menjadi bagian dari diri saya.
+          </p>
+
         </div>
+
+        <div class="profile-photo-wrap">
+
+          <img
+            class="profile-photo"
+            src="images/profil-anggit.jpg"
+            alt="Foto Anggit Setia Aji Pratama"
+          >
+
+        </div>
+
       </div>
-      <div class="timeline-item">
-        <span class="timeline-icon">📚</span>
+
+    </section>
+
+
+    <!-- TENTANG SAYA -->
+
+    <section class="section about-section">
+
+      <div class="container about-grid">
+
         <div>
-          <h3>MTs Ma’arif NU 1 Wangon</h3>
-          <p>Melanjutkan pendidikan pada jenjang menengah pertama.</p>
+
+          <div class="section-label">
+            ABOUT ME
+          </div>
+
+          <h2>Anggit Setia Aji Pratama</h2>
+
+          <div class="personal-details">
+
+            <div>
+              <span>📍</span>
+              Banyumas, Jawa Tengah, Indonesia
+            </div>
+
+            <div>
+              <span>🇯🇵</span>
+              Saat ini tinggal di Jepang
+            </div>
+
+            <div>
+              <span>🎓</span>
+              Mahasiswa Sastra Jepang
+            </div>
+
+            <div>
+              <span>⚙️</span>
+              Welder
+            </div>
+
+          </div>
+
         </div>
+
+        <div class="about-text">
+
+          <p>
+            Saya berasal dari Banyumas, Jawa Tengah,
+            Indonesia. Saya memiliki ketertarikan
+            terhadap dunia teknologi, bahasa, budaya,
+            serta berbagai pengalaman baru.
+          </p>
+
+          <p>
+            Saat ini saya tinggal dan bekerja di Jepang
+            sebagai seorang welder. Di tengah aktivitas
+            pekerjaan, saya juga menempuh pendidikan
+            Sastra Jepang di Sekolah Tinggi Bahasa
+            Asing JIA.
+          </p>
+
+          <p>
+            Bagi saya, setiap perjalanan memiliki cerita
+            dan pelajaran yang berharga. Saya percaya
+            bahwa pengalaman, kerja keras, dan kemauan
+            untuk terus belajar merupakan bagian penting
+            dari proses menjadi pribadi yang lebih baik.
+          </p>
+
+        </div>
+
       </div>
-      <div class="timeline-item">
-        <span class="timeline-icon">🔧</span>
+
+    </section>
+
+
+    <!-- CERITA MASA KECIL -->
+
+    <section class="section">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <div class="section-label">
+            MY CHILDHOOD
+          </div>
+
+          <h2>Cerita Masa Kecil</h2>
+
+          <p class="section-description">
+            Kenangan sederhana yang menjadi bagian
+            berharga dari perjalanan hidup saya.
+          </p>
+
+        </div>
+
+        <article class="story-card">
+
+          <h3>Petualangan di Banyumas</h3>
+
+          <p>
+            Saya lahir dan dibesarkan di Banyumas.
+            Masa kecil saya dipenuhi berbagai pengalaman
+            sederhana yang hingga sekarang masih menjadi
+            kenangan menyenangkan.
+          </p>
+
+          <p>
+            Dahulu, saya dan teman-teman sering menghabiskan
+            waktu dengan menjelajahi lingkungan sekitar,
+            mulai dari sungai, gunung, hingga hutan.
+            Kami juga sering memancing di sungai
+            maupun laut.
+          </p>
+
+          <p>
+            Saat musim membajak sawah tiba, kami terkadang
+            mencari belut bersama-sama di area persawahan.
+            Selain itu, kami juga senang mencari kepiting
+            dan ikan di sungai.
+          </p>
+
+          <p>
+            Meskipun terlihat sederhana, pengalaman
+            tersebut membuat masa kecil saya begitu
+            berkesan. Banyak pelajaran mengenai
+            persahabatan, keberanian, dan cara menikmati
+            alam yang saya dapatkan dari sana.
+          </p>
+
+        </article>
+
+
+        <!-- GALERI -->
+
+        <div class="gallery-grid">
+
+          <figure class="gallery-card">
+
+            <img
+              src="images/masa-kecil-1.jpg"
+              alt="Kenangan masa kecil Anggit"
+              loading="lazy"
+            >
+
+            <figcaption>
+              Kenangan Masa Kecil
+            </figcaption>
+
+          </figure>
+
+          <figure class="gallery-card">
+
+            <img
+              src="images/sekolah-1.jpg"
+              alt="Kenangan masa sekolah Anggit"
+              loading="lazy"
+            >
+
+            <figcaption>
+              Kenangan Masa Sekolah
+            </figcaption>
+
+          </figure>
+
+          <figure class="gallery-card">
+
+            <img
+              src="images/sekolah-2.jpg"
+              alt="Dokumentasi perjalanan pendidikan Anggit"
+              loading="lazy"
+            >
+
+            <figcaption>
+              Perjalanan Pendidikan
+            </figcaption>
+
+          </figure>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- PENDIDIKAN -->
+
+    <section class="section education-section">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <div class="section-label">
+            EDUCATIONAL BACKGROUND
+          </div>
+
+          <h2>Riwayat Pendidikan</h2>
+
+          <p class="section-description">
+            Perjalanan menuntut ilmu dan mengembangkan
+            pengetahuan dari waktu ke waktu.
+          </p>
+
+        </div>
+
+        <div class="timeline">
+
+          <article class="timeline-item">
+
+            <div class="timeline-icon">🏫</div>
+
+            <div class="timeline-content">
+
+              <span>SEKOLAH DASAR</span>
+
+              <h3>SD Negeri 1 Randegan</h3>
+
+              <p>
+                Tempat saya memulai perjalanan pendidikan.
+              </p>
+
+            </div>
+
+          </article>
+
+
+          <article class="timeline-item">
+
+            <div class="timeline-icon">📚</div>
+
+            <div class="timeline-content">
+
+              <span>MENENGAH PERTAMA</span>
+
+              <h3>MTs Ma’arif NU 1 Wangon</h3>
+
+              <p>
+                Melanjutkan pendidikan pada jenjang
+                menengah pertama.
+              </p>
+
+            </div>
+
+          </article>
+
+
+          <article class="timeline-item">
+
+            <div class="timeline-icon">🔧</div>
+
+            <div class="timeline-content">
+
+              <span>MENENGAH KEJURUAN</span>
+
+              <h3>SMK Bunda Satria Wangon</h3>
+
+              <p>
+                Jurusan Teknik Kendaraan Ringan.
+              </p>
+
+            </div>
+
+          </article>
+
+
+          <article class="timeline-item">
+
+            <div class="timeline-icon">🎓</div>
+
+            <div class="timeline-content">
+
+              <span>PERGURUAN TINGGI</span>
+
+              <h3>Sekolah Tinggi Bahasa Asing JIA</h3>
+
+              <p>
+                Program Studi Sastra Jepang.
+                Mengembangkan kemampuan berbahasa
+                serta pemahaman mengenai budaya Jepang.
+              </p>
+
+            </div>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- PENGALAMAN -->
+
+    <section class="section">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <div class="section-label">
+            PROFESSIONAL & PERSONAL EXPERIENCE
+          </div>
+
+          <h2>Pengalaman</h2>
+
+          <p class="section-description">
+            Berbagai pengalaman organisasi, pekerjaan,
+            dan pelatihan yang memberikan banyak pembelajaran.
+          </p>
+
+        </div>
+
+
+        <div class="experience-grid">
+
+          <article class="experience-card">
+
+            <div class="experience-icon">🤝</div>
+
+            <div>
+              <h3>Karang Taruna Desa Randegan</h3>
+              <p>
+                Berpartisipasi dalam kegiatan sosial
+                dan kemasyarakatan.
+              </p>
+            </div>
+
+          </article>
+
+
+          <article class="experience-card">
+
+            <div class="experience-icon">🚿</div>
+
+            <div>
+              <h3>Part Time Car Wash</h3>
+              <p>
+                Pengalaman bekerja di bidang jasa
+                pencucian kendaraan.
+              </p>
+            </div>
+
+          </article>
+
+
+          <article class="experience-card">
+
+            <div class="experience-icon">💻</div>
+
+            <div>
+              <h3>Operator Warnet</h3>
+              <p>
+                Pengalaman pelayanan pelanggan
+                dan operasional komputer.
+              </p>
+            </div>
+
+          </article>
+
+
+          <article class="experience-card">
+
+            <div class="experience-icon">🏭</div>
+
+            <div>
+              <h3>Pertamina Lubricants</h3>
+              <p>
+                Pengalaman magang dan mengenal
+                lingkungan industri.
+              </p>
+            </div>
+
+          </article>
+
+
+          <article class="experience-card">
+
+            <div class="experience-icon">⚙️</div>
+
+            <div>
+              <h3>Industri Manufaktur</h3>
+              <p>
+                Pengalaman bekerja di lingkungan
+                pabrik triplek.
+              </p>
+            </div>
+
+          </article>
+
+
+          <article class="experience-card">
+
+            <div class="experience-icon">🔍</div>
+
+            <div>
+              <h3>Quality Control</h3>
+              <p>
+                Pengalaman pemeriksaan kualitas
+                dalam industri manufaktur otomotif.
+              </p>
+            </div>
+
+          </article>
+
+
+          <article class="experience-card">
+
+            <div class="experience-icon">🎨</div>
+
+            <div>
+              <h3>Painting Spray</h3>
+              <p>
+                Pengalaman proses pengecatan dan
+                pengelolaan limbah B3 maupun non-B3.
+              </p>
+            </div>
+
+          </article>
+
+
+          <article class="experience-card">
+
+            <div class="experience-icon">🇯🇵</div>
+
+            <div>
+              <h3>Pelatihan Bahasa Jepang</h3>
+              <p>
+                Mempelajari bahasa sebagai bagian
+                dari persiapan bekerja di Jepang.
+              </p>
+            </div>
+
+          </article>
+
+
+          <article class="experience-card">
+
+            <div class="experience-icon">📦</div>
+
+            <div>
+              <h3>Administrasi dan Pengiriman</h3>
+              <p>
+                Pengalaman administrasi J&T serta
+                pekerjaan part time ShopeeFood.
+              </p>
+            </div>
+
+          </article>
+
+
+          <article class="experience-card">
+
+            <div class="experience-icon">🔥</div>
+
+            <div>
+              <h3>Welder di Jepang</h3>
+              <p>
+                Mengembangkan keterampilan pengelasan
+                dan profesionalisme di lingkungan
+                kerja Jepang.
+              </p>
+            </div>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- HOBI DAN MINAT -->
+
+    <section class="section hobby-section">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <div class="section-label">
+            MY INTERESTS
+          </div>
+
+          <h2>Hobi dan Minat</h2>
+
+        </div>
+
+
+        <div class="hobby-grid">
+
+          <article class="hobby-card">
+
+            <div class="hobby-icon">📖</div>
+
+            <h3>Membaca</h3>
+
+            <p>
+              Menambah wawasan dan pengetahuan baru.
+            </p>
+
+          </article>
+
+
+          <article class="hobby-card">
+
+            <div class="hobby-icon">📷</div>
+
+            <h3>Fotografi</h3>
+
+            <p>
+              Mengabadikan momen dan keindahan di sekitar.
+            </p>
+
+          </article>
+
+
+          <article class="hobby-card">
+
+            <div class="hobby-icon">🇯🇵</div>
+
+            <h3>Belajar Bahasa</h3>
+
+            <p>
+              Mempelajari bahasa dan budaya negara lain.
+            </p>
+
+          </article>
+
+
+          <article class="hobby-card">
+
+            <div class="hobby-icon">🏸</div>
+
+            <h3>Badminton</h3>
+
+            <p>
+              Menjaga kebugaran dan menikmati olahraga.
+            </p>
+
+          </article>
+
+
+          <article class="hobby-card">
+
+            <div class="hobby-icon">🏃</div>
+
+            <h3>Jogging</h3>
+
+            <p>
+              Menjaga kesehatan tubuh dan pikiran.
+            </p>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- QUOTE -->
+
+    <section class="quote-section">
+
+      <div class="container">
+
+        <div class="quote-mark">“</div>
+
+        <h2>
+          Setiap perjalanan memiliki cerita,
+          dan setiap pengalaman adalah pelajaran.
+        </h2>
+
+        <p>
+          Keep learning, keep growing, and keep moving forward.
+        </p>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+
+  <footer class="footer">
+
+    <div class="container">
+
+      <div class="footer-grid">
+
         <div>
-          <h3>SMK Bunda Satria Wangon</h3>
-          <p>Jurusan Teknik Kendaraan Ringan.</p>
+
+          <h3>Anggit Setia Aji Pratama</h3>
+
+          <p>
+            Personal Website<br>
+            Indonesia · Japan
+          </p>
+
         </div>
-      </div>
-      <div class="timeline-item">
-        <span class="timeline-icon">🎓</span>
+
+
         <div>
-          <h3>Sekolah Tinggi Bahasa Asing JIA</h3>
-          <p>Program Studi Sastra Jepang. Terus mengembangkan kemampuan bahasa dan pemahaman budaya Jepang.</p>
+
+          <h3>Navigasi</h3>
+
+          <a href="index.html">Beranda</a>
+          <a href="profil.html">Profil</a>
+          <a href="portofolio.html">Portofolio</a>
+          <a href="blog.html">Blog</a>
+          <a href="kontak.html">Kontak</a>
+
         </div>
+
+
+        <div>
+
+          <h3>Hubungi Saya</h3>
+
+          <a href="mailto:anggitsetiaajipratama@gmail.com">
+            anggitsetiaajipratama@gmail.com
+          </a>
+
+          <a
+            href="https://www.instagram.com/gito_anggito/"
+            target="_blank"
+            rel="noopener noreferrer">
+            Instagram
+          </a>
+
+          <a
+            href="https://www.facebook.com/share/1EKgepfPrW/?mibextid=wwXIfr"
+            target="_blank"
+            rel="noopener noreferrer">
+            Facebook
+          </a>
+
+        </div>
+
       </div>
-    </div>
-  </section>
 
-  <section class="profile-section">
-    <div class="section-heading">
-      <span class="eyebrow">EXPERIENCE</span>
-      <h2>Pengalaman</h2>
-      <p>Berbagai pengalaman yang memberikan banyak pembelajaran.</p>
-    </div>
+      <div class="footer-bottom">
 
-    <div class="experience-grid">
-      <article class="experience-card">
-        <span>🤝</span>
-        <h3>Karang Taruna Desa Randegan</h3>
-        <p>Berpartisipasi dalam kegiatan sosial dan kemasyarakatan.</p>
-      </article>
-      <article class="experience-card">
-        <span>🚿</span>
-        <h3>Part Time Car Wash</h3>
-        <p>Pengalaman bekerja di bidang jasa pencucian kendaraan.</p>
-      </article>
-      <article class="experience-card">
-        <span>💻</span>
-        <h3>Operator Warnet</h3>
-        <p>Pengalaman pelayanan pelanggan dan operasional komputer.</p>
-      </article>
-      <article class="experience-card">
-        <span>🏭</span>
-        <h3>Pertamina Lubricants</h3>
-        <p>Pengalaman magang dan mengenal lingkungan industri.</p>
-      </article>
-      <article class="experience-card">
-        <span>⚙️</span>
-        <h3>Industri Manufaktur</h3>
-        <p>Pengalaman di lingkungan pabrik triplek.</p>
-      </article>
-      <article class="experience-card">
-        <span>🔍</span>
-        <h3>Quality Control</h3>
-        <p>Pengalaman pemeriksaan kualitas di industri manufaktur otomotif.</p>
-      </article>
-      <article class="experience-card">
-        <span>🎨</span>
-        <h3>Painting Spray</h3>
-        <p>Pengalaman proses pengecatan dan pengelolaan limbah B3 maupun non-B3.</p>
-      </article>
-      <article class="experience-card">
-        <span>🇯🇵</span>
-        <h3>Pelatihan Bahasa Jepang</h3>
-        <p>Mempelajari bahasa dan persiapan untuk bekerja di Jepang.</p>
-      </article>
-      <article class="experience-card">
-        <span>📦</span>
-        <h3>Administrasi dan Pengiriman</h3>
-        <p>Pengalaman administrasi J&T serta pekerjaan part time ShopeeFood.</p>
-      </article>
-      <article class="experience-card">
-        <span>🔥</span>
-        <h3>Welder di Jepang</h3>
-        <p>Mengembangkan keterampilan pengelasan dan profesionalisme di lingkungan kerja Jepang.</p>
-      </article>
-    </div>
-  </section>
+        &copy; 2026 Anggit Setia Aji Pratama.
+        All Rights Reserved.
 
-  <section class="profile-section">
-    <div class="section-heading">
-      <span class="eyebrow">MY INTERESTS</span>
-      <h2>Hobi dan Minat</h2>
-      <p>Hal-hal yang saya sukai dan menjadi bagian dari kehidupan sehari-hari.</p>
+      </div>
+
     </div>
 
-    <div class="hobby-grid">
-      <article class="hobby-card">
-        <div class="hobby-visual reading">📖</div>
-        <div class="hobby-info">
-          <h3>Membaca</h3>
-          <p>Menambah wawasan dan mendapatkan pengetahuan baru.</p>
-        </div>
-      </article>
-      <article class="hobby-card">
-        <div class="hobby-visual photography">📷</div>
-        <div class="hobby-info">
-          <h3>Fotografi</h3>
-          <p>Mengabadikan momen dan keindahan di sekitar.</p>
-        </div>
-      </article>
-      <article class="hobby-card">
-        <div class="hobby-visual language">🇯🇵</div>
-        <div class="hobby-info">
-          <h3>Belajar Bahasa</h3>
-          <p>Mempelajari bahasa dan budaya dari negara lain.</p>
-        </div>
-      </article>
-      <article class="hobby-card">
-        <div class="hobby-visual badminton">🏸</div>
-        <div class="hobby-info">
-          <h3>Badminton</h3>
-          <p>Menjaga kebugaran sekaligus menikmati olahraga.</p>
-        </div>
-      </article>
-      <article class="hobby-card">
-        <div class="hobby-visual jogging">🏃</div>
-        <div class="hobby-info">
-          <h3>Jogging</h3>
-          <p>Menjaga kesehatan tubuh dan pikiran.</p>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section class="quote-section">
-    <span>“</span>
-    <h2>Setiap perjalanan memiliki cerita, dan setiap pengalaman adalah pelajaran.</h2>
-    <p>Keep learning, keep growing, and keep moving forward.</p>
-  </section>
-
-</main>
-
-<footer class="footer">
-  <h3>Anggit Setia Aji Pratama</h3>
-  <p>Personal Website · My Story, My Journey</p>
-  <p>© 2026 Anggit. All Rights Reserved.</p>
-</footer>
+  </footer>
 
 </body>
 </html>
