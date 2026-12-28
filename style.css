@@ -1014,24 +1014,3 @@ section {
     height: 230px;
   }
 }
-/* PERBAIKAN POSISI MENU NAVIGASI */
-.navbar {
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  align-items: center;
-  width: 100%;
-  text-align: left;
-}
-
-.navbar .brand {
-  margin-right: auto;
-}
-
-.navbar .nav-links {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: flex-end;
-  gap: 25px;
-}
