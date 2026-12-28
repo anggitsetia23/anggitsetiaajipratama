@@ -984,3 +984,27 @@ section {
     padding: 55px 18px;
   }
 }
+
+/* NAVBAR WARNA CREAM */
+.navbar {
+  background: #fff4df;
+  border-bottom: 1px solid #f0dfc3;
+  box-shadow: 0 3px 12px rgba(80, 60, 30, 0.06);
+}
+
+.navbar .brand {
+  color: #26364a;
+}
+
+.navbar .brand span {
+  color: #e89b45;
+}
+
+.navbar .nav-links a {
+  color: #39465a;
+}
+
+.navbar .nav-links a:hover,
+.navbar .nav-links a.active {
+  color: #d98735;
+}
