@@ -1,46 +1,46 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
-
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <meta name="description" content="Pilihan artikel edukasi tentang bahasa Jepang, pendidikan, teknologi, dan pengembangan diri.">
+  <meta name="description" content="Artikel edukasi dan referensi mengenai bahasa Jepang, pembelajaran Kanji, pendidikan, dan teknologi digital.">
 
-  <title>Blog | Anggit Setia Aji Pratama</title>
+  <title>Wawasan & Pembelajaran | Anggit Setia Aji Pratama</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
-  <style>
+  <link rel="stylesheet" href="style.css">
 
+  <style>
     :root {
-      --navy: #24344b;
-      --orange: #df9451;
-      --cream: #faf7f2;
-      --white: #ffffff;
-      --text: #526071;
-      --border: #e9edf1;
-      --background: #f8f9fb;
+      --blog-navy: #24344b;
+      --blog-orange: #df9451;
+      --blog-cream: #faf7f2;
+      --blog-white: #ffffff;
+      --blog-text: #526071;
+      --blog-border: #e9edf1;
+      --blog-bg: #f8f9fb;
     }
 
     * {
-      margin: 0;
-      padding: 0;
       box-sizing: border-box;
     }
 
     html {
       scroll-behavior: smooth;
-      scroll-padding-top: 120px;
+      scroll-padding-top: 100px;
     }
 
     body {
+      margin: 0;
       font-family: 'DM Sans', sans-serif;
-      background: var(--background);
-      color: var(--text);
+      background: var(--blog-bg);
+      color: var(--blog-text);
       line-height: 1.8;
     }
 
@@ -59,19 +59,21 @@
       margin: auto;
     }
 
-    /* NAVBAR */
+    /* =========================
+       NAVBAR
+    ========================= */
 
     .navbar {
       position: sticky;
       top: 0;
       z-index: 100;
       background: rgba(255,255,255,.97);
-      border-bottom: 1px solid var(--border);
+      border-bottom: 1px solid var(--blog-border);
       backdrop-filter: blur(12px);
     }
 
     .nav-inner {
-      min-height: 74px;
+      min-height: 72px;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -79,26 +81,31 @@
     }
 
     .brand {
-      color: var(--navy);
-      font-size: 15px;
-      font-weight: 700;
-      letter-spacing: 1px;
+      color: var(--blog-navy);
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: .5px;
+      white-space: nowrap;
     }
 
     .brand span {
-      color: var(--orange);
+      color: var(--blog-orange);
     }
 
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
+      list-style: none;
+      padding: 0;
+      margin: 0;
     }
 
     .nav-links a {
-      font-size: 13px;
+      display: block;
+      font-size: 12px;
       font-weight: 600;
-      padding: 8px 13px;
+      padding: 8px 12px;
       border-radius: 8px;
       transition: .25s;
     }
@@ -109,15 +116,17 @@
       color: #ad652d;
     }
 
-    /* BANNER BLOG */
+    /* =========================
+       HERO BANNER
+    ========================= */
 
     .blog-hero {
-      background-image:
+      background:
         linear-gradient(
           90deg,
-          rgba(20,34,55,.95),
-          rgba(20,34,55,.78),
-          rgba(20,34,55,.35)
+          rgba(20,34,55,.94),
+          rgba(20,34,55,.76),
+          rgba(20,34,55,.40)
         ),
         url("images/portfolio-hero.webp");
 
@@ -128,7 +137,7 @@
     }
 
     .hero-label {
-      font-size: 11px;
+      font-size: 10px;
       font-weight: 700;
       letter-spacing: 2px;
       color: #ffd0a4;
@@ -137,51 +146,65 @@
 
     .blog-hero h1 {
       font-family: 'Playfair Display', serif;
-      font-size: clamp(36px, 5vw, 52px);
-      line-height: 1.2;
-      margin-bottom: 18px;
+      font-size: clamp(30px, 4vw, 43px);
+      line-height: 1.3;
+      margin: 0 0 14px;
+    }
+
+    .blog-hero h1 span {
+      color: #ffc18b;
     }
 
     .blog-hero p {
       color: #e5eaf0;
-      font-size: 14px;
-      max-width: 600px;
+      font-size: 13px;
+      max-width: 620px;
+      margin: 0;
     }
 
-    /* DAFTAR ARTIKEL */
+    /* =========================
+       ARTICLE INDEX
+    ========================= */
 
     .blog-section {
       padding: 55px 0 70px;
     }
 
     .section-label {
-      font-size: 11px;
+      font-size: 10px;
       color: #b8753b;
-      letter-spacing: 2px;
+      letter-spacing: 1.8px;
       font-weight: 700;
-      margin-bottom: 10px;
+      margin-bottom: 9px;
     }
 
     .section-heading {
-      margin-bottom: 28px;
+      margin-bottom: 27px;
     }
 
     .section-heading h2 {
       font-family: 'Playfair Display', serif;
-      font-size: 32px;
-      color: var(--navy);
+      font-size: 29px;
+      color: var(--blog-navy);
+      margin: 0 0 8px;
+    }
+
+    .section-heading p {
+      font-size: 12px;
+      color: #788391;
+      margin: 0;
     }
 
     .blog-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(3, minmax(0,1fr));
       gap: 22px;
     }
 
     .blog-card {
       background: white;
-      border: 1px solid var(--border);
-      border-radius: 14px;
+      border: 1px solid var(--blog-border);
+      border-radius: 13px;
       overflow: hidden;
       display: flex;
       flex-direction: column;
@@ -211,7 +234,7 @@
     }
 
     .blog-body {
-      padding: 22px;
+      padding: 21px;
       display: flex;
       flex-direction: column;
       flex: 1;
@@ -219,27 +242,32 @@
 
     .category {
       color: #b8753b;
-      font-size: 10px;
+      font-size: 9px;
       font-weight: 700;
-      letter-spacing: 1.4px;
+      letter-spacing: 1.3px;
       margin-bottom: 10px;
     }
 
     .blog-body h3 {
       font-family: 'Playfair Display', serif;
-      font-size: 21px;
-      line-height: 1.4;
-      color: var(--navy);
-      margin-bottom: 12px;
+      font-size: 18px;
+      line-height: 1.45;
+      color: var(--blog-navy);
+      margin: 0 0 12px;
+    }
+
+    .blog-body h3 a:hover {
+      color: #b8753b;
     }
 
     .blog-body p {
-      font-size: 13px;
-      margin-bottom: 20px;
+      font-size: 12px;
+      line-height: 1.8;
+      margin: 0 0 18px;
     }
 
     .read-more {
-      font-size: 13px;
+      font-size: 12px;
       font-weight: 700;
       color: #ad652d;
       margin-top: auto;
@@ -249,7 +277,9 @@
       text-decoration: underline;
     }
 
-    /* TAMPILAN ARTIKEL LENGKAP */
+    /* =========================
+       FULL ARTICLE READER
+    ========================= */
 
     .article-reader {
       display: none;
@@ -272,35 +302,39 @@
     .back-link {
       color: #ad652d;
       display: inline-block;
-      font-size: 13px;
+      font-size: 12px;
       font-weight: 700;
       margin-bottom: 20px;
     }
 
+    .back-link:hover {
+      text-decoration: underline;
+    }
+
     .article-paper {
       background: white;
-      border: 1px solid var(--border);
-      border-radius: 15px;
+      border: 1px solid var(--blog-border);
+      border-radius: 14px;
       padding: 38px;
     }
 
     .article-paper h1 {
       font-family: 'Playfair Display', serif;
-      font-size: clamp(27px, 4vw, 40px);
-      color: var(--navy);
-      line-height: 1.25;
-      margin-bottom: 15px;
+      font-size: clamp(25px, 4vw, 36px);
+      color: var(--blog-navy);
+      line-height: 1.3;
+      margin: 0 0 14px;
     }
 
     .article-meta {
-      font-size: 12px;
+      font-size: 11px;
       color: #788391;
-      margin-bottom: 25px;
+      margin-bottom: 24px;
     }
 
     .article-cover {
       width: 100%;
-      max-height: 300px;
+      max-height: 310px;
       aspect-ratio: 16 / 9;
       object-fit: cover;
       border-radius: 10px;
@@ -308,24 +342,24 @@
     }
 
     .article-paper p {
-      font-size: 15px;
-      line-height: 1.9;
-      margin-bottom: 17px;
+      font-size: 14px;
+      line-height: 1.95;
+      margin: 0 0 16px;
     }
 
     .article-paper h2 {
-      color: var(--navy);
-      font-size: 20px;
+      color: var(--blog-navy);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 19px;
       line-height: 1.5;
-      margin-top: 28px;
-      margin-bottom: 12px;
+      margin: 27px 0 11px;
     }
 
     .article-paper ul,
     .article-paper ol {
-      padding-left: 22px;
-      font-size: 14px;
-      margin-bottom: 20px;
+      padding-left: 23px;
+      font-size: 13px;
+      margin: 0 0 19px;
     }
 
     .article-paper li {
@@ -333,37 +367,43 @@
     }
 
     .article-note {
-      background: var(--cream);
-      border-left: 3px solid var(--orange);
+      background: var(--blog-cream);
+      border-left: 3px solid var(--blog-orange);
       padding: 18px;
       border-radius: 8px;
       margin: 22px 0;
-      font-size: 14px;
+      font-size: 13px;
     }
 
     .article-note p:last-child {
       margin-bottom: 0;
     }
 
-    /* SUMBER ARTIKEL */
+    /* =========================
+       SOURCES
+    ========================= */
 
     .article-sources {
       margin-top: 30px;
       padding: 22px;
       background: #f5f7fa;
-      border: 1px solid var(--border);
+      border: 1px solid var(--blog-border);
       border-radius: 10px;
     }
 
     .article-sources h2 {
-      font-size: 18px;
-      margin-top: 0;
+      font-size: 17px;
+      margin: 0 0 12px;
     }
 
     .article-sources a {
       color: #946029;
       text-decoration: underline;
       overflow-wrap: anywhere;
+    }
+
+    .article-sources a:hover {
+      color: var(--blog-navy);
     }
 
     .article-sources p {
@@ -376,39 +416,41 @@
     }
 
     .article-bottom {
-      border-top: 1px solid var(--border);
+      border-top: 1px solid var(--blog-border);
       margin-top: 25px;
       padding-top: 20px;
     }
 
-    /* FOOTER */
+    /* =========================
+       FOOTER
+    ========================= */
 
     .footer {
       background: #1d2a3d;
       color: #c6cfda;
-      padding: 40px 0 20px;
+      padding: 38px 0 18px;
     }
 
     .footer-grid {
       display: grid;
-      grid-template-columns: 1.3fr 1fr 1fr;
+      grid-template-columns: 1.3fr 1fr 1.2fr;
       gap: 30px;
     }
 
     .footer h3 {
       color: white;
-      font-size: 15px;
-      margin-bottom: 12px;
+      font-size: 14px;
+      margin: 0 0 12px;
     }
 
     .footer p,
     .footer a {
-      font-size: 13px;
+      font-size: 12px;
     }
 
     .footer a {
       display: block;
-      margin-bottom: 5px;
+      margin-bottom: 7px;
       overflow-wrap: anywhere;
     }
 
@@ -419,62 +461,63 @@
     .footer-bottom {
       border-top: 1px solid rgba(255,255,255,.12);
       text-align: center;
-      margin-top: 30px;
-      padding-top: 18px;
-      font-size: 12px;
+      margin-top: 28px;
+      padding-top: 17px;
+      font-size: 11px;
     }
 
-    /* RESPONSIVE TABLET */
+    /* =========================
+       RESPONSIVE
+    ========================= */
 
-    @media (max-width: 900px) {
-
+    @media(max-width: 900px) {
       .nav-inner {
         flex-wrap: wrap;
         justify-content: center;
-        padding: 16px 0;
-        gap: 12px;
+        padding: 12px 0;
+        gap: 8px;
       }
 
       .blog-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0,1fr));
       }
-
     }
 
-    /* RESPONSIVE HP */
-
-    @media (max-width: 600px) {
-
+    @media(max-width: 600px) {
       .brand {
-        font-size: 13px;
+        font-size: 12px;
       }
 
       .nav-links {
         justify-content: center;
         flex-wrap: wrap;
-        gap: 4px;
+        gap: 2px;
       }
 
       .nav-links a {
-        padding: 6px 9px;
-        font-size: 11px;
+        padding: 6px 8px;
+        font-size: 10px;
       }
 
       .blog-hero {
-        padding: 40px 0;
+        padding: 43px 0;
+      }
+
+      .blog-hero h1 {
+        font-size: 30px;
       }
 
       .blog-section {
-        padding: 35px 0 45px;
+        padding: 38px 0 48px;
       }
 
       .blog-grid {
         grid-template-columns: 1fr;
-        gap: 18px;
+        gap: 17px;
       }
 
       .blog-card img {
-        max-height: 220px;
+        max-height: 230px;
       }
 
       .article-paper {
@@ -482,35 +525,31 @@
       }
 
       .article-paper p {
-        font-size: 14px;
+        font-size: 13px;
       }
 
       .article-paper h2 {
-        font-size: 18px;
+        font-size: 17px;
       }
 
       .footer-grid {
         grid-template-columns: 1fr;
         gap: 20px;
+        text-align: center;
       }
 
       .footer {
         text-align: center;
       }
-
     }
-
   </style>
-
 </head>
 
 <body>
 
-
   <!-- NAVBAR -->
 
   <header class="navbar">
-
     <div class="container nav-inner">
 
       <a href="index.html" class="brand">
@@ -518,24 +557,21 @@
       </a>
 
       <nav class="nav-links" aria-label="Navigasi utama">
-
         <a href="index.html">Beranda</a>
         <a href="profil.html">Profil</a>
         <a href="portofolio.html">Portofolio</a>
         <a href="blog.html" class="active" aria-current="page">Blog</a>
         <a href="kontak.html">Kontak</a>
-
       </nav>
 
     </div>
-
   </header>
-
 
   <main>
 
-
-    <!-- ARTIKEL 1 -->
+    <!-- =========================
+         ARTIKEL 1
+    ========================= -->
 
     <article class="article-reader" id="belajar-bahasa-jepang">
 
@@ -547,14 +583,9 @@
 
         <div class="article-paper">
 
-          <div class="category">
-            JAPANESE LANGUAGE
-          </div>
+          <div class="category">JAPANESE LANGUAGE</div>
 
-          <h1>
-            Cara Menguasai Bahasa Jepang dengan Lebih Cepat
-            dan Efektif
-          </h1>
+          <h1>Cara Menguasai Bahasa Jepang dengan Lebih Cepat dan Efektif</h1>
 
           <div class="article-meta">
             Artikel edukasi · Rangkuman referensi pembelajaran
@@ -564,8 +595,7 @@
             src="images/project-japan.webp"
             class="article-cover"
             alt="Ilustrasi kehidupan sehari-hari di Jepang"
-            loading="lazy"
-          >
+            loading="lazy">
 
           <p>
             Bahasa Jepang memiliki sistem tulisan, tata bahasa,
@@ -584,7 +614,6 @@
             kemampuan awal, dan waktu yang tersedia.
           </p>
 
-
           <h2>1. Kuasai Dasar-Dasar Bahasa Jepang</h2>
 
           <p>
@@ -601,20 +630,15 @@
             kalimat sederhana mengenai kegiatan sehari-hari.
           </p>
 
-
           <h2>2. Tentukan Target Komunikasi</h2>
 
           <p>
-            Materi Irodori dari The Japan Foundation
-            menggunakan tujuan pembelajaran yang berkaitan
-            dengan kemampuan melakukan komunikasi dalam
-            situasi kehidupan nyata.
+            Materi Irodori dari The Japan Foundation menggunakan
+            tujuan pembelajaran yang berkaitan dengan kemampuan
+            melakukan komunikasi dalam situasi kehidupan nyata.
           </p>
 
-          <p>
-            Sebagai contoh, pembelajar dapat membuat target
-            mingguan seperti:
-          </p>
+          <p>Contoh target mingguan:</p>
 
           <ul>
             <li>Memperkenalkan diri dalam bahasa Jepang.</li>
@@ -624,13 +648,12 @@
             <li>Melakukan percakapan sederhana di tempat kerja.</li>
           </ul>
 
-
           <h2>3. Perbanyak Latihan Mendengarkan</h2>
 
           <p>
             Dengarkan percakapan bahasa Jepang yang sesuai
             dengan tingkat kemampuan. Gunakan rekaman audio
-            dari教材 pembelajaran atau dialog pendek.
+            dari materi pembelajaran atau dialog pendek.
             Dengarkan beberapa kali hingga memahami
             isi percakapan.
           </p>
@@ -642,7 +665,6 @@
             intonasi, dan struktur kalimat bahasa Jepang.
           </p>
 
-
           <h2>4. Berani Menggunakan Bahasa Jepang</h2>
 
           <p>
@@ -653,20 +675,16 @@
             yang dapat dijadikan bahan evaluasi.
           </p>
 
-
           <h2>5. Bangun Rutinitas Belajar</h2>
 
           <div class="article-note">
-
             <strong>Contoh rutinitas belajar 30 menit sehari:</strong>
-
             <ul>
               <li>5 menit mengulang kosakata.</li>
               <li>10 menit mendengarkan dialog.</li>
               <li>10 menit mempelajari pola kalimat.</li>
               <li>5 menit membuat atau mengucapkan kalimat.</li>
             </ul>
-
           </div>
 
           <p>
@@ -675,7 +693,6 @@
             mempertahankan konsistensi dan mengevaluasi
             perkembangan secara rutin.
           </p>
-
 
           <h2>Kesimpulan</h2>
 
@@ -688,69 +705,52 @@
             bukan hanya pada banyaknya materi yang dihafalkan.
           </p>
 
-
           <div class="article-sources">
-
             <h2>Sumber dan Referensi</h2>
 
-            <p>
-              Artikel edukasi ini merupakan rangkuman yang
-              dikembangkan berdasarkan referensi berikut.
-            </p>
+            <p>Artikel edukasi ini dikembangkan berdasarkan referensi berikut:</p>
 
             <ol>
-
               <li>
                 The Japan Foundation.
-                <a
-                  href="https://www.irodori.jpf.go.jp/en/about.html"
-                  target="_blank"
-                  rel="noopener noreferrer">
+                <a href="https://www.irodori.jpf.go.jp/en/about.html"
+                   target="_blank" rel="noopener noreferrer">
                   Irodori: Japanese for Life in Japan.
                 </a>
               </li>
 
               <li>
                 The Japan Foundation.
-                <a
-                  href="https://www.irodori.jpf.go.jp/en/faq.html"
-                  target="_blank"
-                  rel="noopener noreferrer">
+                <a href="https://www.irodori.jpf.go.jp/en/faq.html"
+                   target="_blank" rel="noopener noreferrer">
                   Irodori – Frequently Asked Questions.
                 </a>
               </li>
 
               <li>
                 The Japan Foundation.
-                <a
-                  href="https://www.irodori.jpf.go.jp/en/starter/pdf.html"
-                  target="_blank"
-                  rel="noopener noreferrer">
+                <a href="https://www.irodori.jpf.go.jp/en/starter/pdf.html"
+                   target="_blank" rel="noopener noreferrer">
                   Irodori Starter – Learning Materials.
                 </a>
               </li>
-
             </ol>
-
           </div>
 
           <div class="article-bottom">
-
             <a href="#daftar-artikel" class="back-link">
               ← Lihat Artikel Lainnya
             </a>
-
           </div>
 
         </div>
-
       </div>
-
     </article>
 
 
-
-    <!-- ARTIKEL 2 -->
+    <!-- =========================
+         ARTIKEL 2
+    ========================= -->
 
     <article class="article-reader" id="belajar-kanji">
 
@@ -762,13 +762,9 @@
 
         <div class="article-paper">
 
-          <div class="category">
-            KANJI & LEARNING STRATEGIES
-          </div>
+          <div class="category">KANJI & LEARNING STRATEGIES</div>
 
-          <h1>
-            Cara Belajar Kanji yang Efisien dan Tidak Mudah Lupa
-          </h1>
+          <h1>Cara Belajar Kanji yang Efisien dan Tidak Mudah Lupa</h1>
 
           <div class="article-meta">
             Artikel edukasi · Strategi pembelajaran
@@ -778,9 +774,7 @@
             src="images/project-minna.webp"
             class="article-cover"
             alt="Ilustrasi materi pembelajaran bahasa Jepang"
-            loading="lazy"
-          >
-
+            loading="lazy">
 
           <p>
             Kanji merupakan salah satu bagian yang sering
@@ -797,7 +791,6 @@
             dan latihan mengingat secara berkala.
           </p>
 
-
           <h2>1. Pelajari Kanji Melalui Kosakata</h2>
 
           <p>
@@ -808,9 +801,7 @@
           </p>
 
           <div class="article-note">
-
             <strong>Contoh kosakata:</strong>
-
             <ul>
               <li>日本（にほん）— Jepang</li>
               <li>日本語（にほんご）— Bahasa Jepang</li>
@@ -818,7 +809,6 @@
               <li>学校（がっこう）— Sekolah</li>
               <li>仕事（しごと）— Pekerjaan</li>
             </ul>
-
           </div>
 
           <p>
@@ -826,7 +816,6 @@
             menghubungkan bentuk kanji, cara baca,
             dan maknanya dalam penggunaan yang nyata.
           </p>
-
 
           <h2>2. Kenali Komponen Pembentuk Kanji</h2>
 
@@ -850,7 +839,6 @@
             sejarah pembentukan setiap kanji.
           </p>
 
-
           <h2>3. Gunakan Spaced Repetition</h2>
 
           <p>
@@ -861,9 +849,7 @@
           </p>
 
           <div class="article-note">
-
             <strong>Contoh jadwal pengulangan:</strong>
-
             <ul>
               <li>Hari pertama: mempelajari kanji baru.</li>
               <li>Hari kedua: menguji ingatan.</li>
@@ -871,12 +857,9 @@
               <li>Hari ketujuh: melakukan latihan.</li>
               <li>Hari keempat belas: evaluasi penguasaan.</li>
             </ul>
-
             Jadwal ini hanyalah contoh dan dapat diubah
             sesuai kebutuhan pembelajar.
-
           </div>
-
 
           <h2>4. Terapkan Active Recall</h2>
 
@@ -894,7 +877,6 @@
             mengingatnya sendiri.
           </p>
 
-
           <h2>5. Gunakan Kanji dalam Kalimat</h2>
 
           <p>
@@ -903,15 +885,8 @@
           </p>
 
           <div class="article-note">
-
-            <p lang="ja">
-              毎日、日本語を勉強します。
-            </p>
-
-            <p>
-              Setiap hari saya belajar bahasa Jepang.
-            </p>
-
+            <p lang="ja">毎日、日本語を勉強します。</p>
+            <p>Setiap hari saya belajar bahasa Jepang.</p>
           </div>
 
           <p>
@@ -919,7 +894,6 @@
             keyboard bahasa Jepang juga dapat menjadi
             pelengkap pembelajaran kanji.
           </p>
-
 
           <h2>Kesimpulan</h2>
 
@@ -932,79 +906,60 @@
             yang lebih terarah dan berkelanjutan.
           </p>
 
-
           <div class="article-sources">
-
             <h2>Sumber dan Referensi</h2>
 
-            <p>
-              Artikel edukasi ini merupakan rangkuman
-              berdasarkan materi dan referensi berikut.
-            </p>
+            <p>Artikel edukasi ini dikembangkan berdasarkan referensi berikut:</p>
 
             <ol>
-
               <li>
                 The Japan Foundation.
-                <a
-                  href="https://www.jpf.go.jp/j/kansai/clip/kanjimemoryhint/"
-                  target="_blank"
-                  rel="noopener noreferrer">
+                <a href="https://www.jpf.go.jp/j/kansai/clip/kanjimemoryhint/"
+                   target="_blank" rel="noopener noreferrer">
                   KANJI Memory Hint.
                 </a>
               </li>
 
               <li>
                 The Japan Foundation.
-                <a
-                  href="https://www.irodori.jpf.go.jp/assets/data/elementary02/pdf/Z_howto_en.pdf#page=12"
-                  target="_blank"
-                  rel="noopener noreferrer">
+                <a href="https://www.irodori.jpf.go.jp/assets/data/elementary02/pdf/Z_howto_en.pdf#page=12"
+                   target="_blank" rel="noopener noreferrer">
                   Irodori – Kanji Words Learning Guide.
                 </a>
               </li>
 
               <li>
                 Retrieval Practice.
-                <a
-                  href="https://www.retrievalpractice.org/faq"
-                  target="_blank"
-                  rel="noopener noreferrer">
+                <a href="https://www.retrievalpractice.org/faq"
+                   target="_blank" rel="noopener noreferrer">
                   Frequently Asked Questions about Retrieval Practice.
                 </a>
               </li>
 
               <li>
                 Retrieval Practice.
-                <a
-                  href="https://pdf.retrievalpractice.org/SpacingGuide.pdf"
-                  target="_blank"
-                  rel="noopener noreferrer">
+                <a href="https://pdf.retrievalpractice.org/SpacingGuide.pdf"
+                   target="_blank" rel="noopener noreferrer">
                   How to Use Spaced Retrieval Practice to Boost Learning.
                 </a>
               </li>
-
             </ol>
-
           </div>
 
           <div class="article-bottom">
-
             <a href="#daftar-artikel" class="back-link">
               ← Lihat Artikel Lainnya
             </a>
-
           </div>
 
         </div>
-
       </div>
-
     </article>
 
 
-
-    <!-- ARTIKEL 3 -->
+    <!-- =========================
+         ARTIKEL 3
+    ========================= -->
 
     <article class="article-reader" id="pentingnya-belajar-komputer">
 
@@ -1016,14 +971,9 @@
 
         <div class="article-paper">
 
-          <div class="category">
-            TECHNOLOGY & EDUCATION
-          </div>
+          <div class="category">TECHNOLOGY & EDUCATION</div>
 
-          <h1>
-            Mengapa Mahasiswa Perlu Menguasai Komputer
-            di Era Digital?
-          </h1>
+          <h1>Mengapa Mahasiswa Perlu Menguasai Komputer di Era Digital?</h1>
 
           <div class="article-meta">
             Artikel edukasi · Literasi digital
@@ -1033,9 +983,7 @@
             src="images/project-website.webp"
             class="article-cover"
             alt="Ilustrasi penggunaan komputer dan pengembangan website"
-            loading="lazy"
-          >
-
+            loading="lazy">
 
           <p>
             Perkembangan teknologi digital telah mengubah
@@ -1054,7 +1002,6 @@
             tepat dan bertanggung jawab.
           </p>
 
-
           <h2>1. Mendukung Kegiatan Akademik</h2>
 
           <p>
@@ -1071,7 +1018,6 @@
             akademik.
           </p>
 
-
           <h2>2. Meningkatkan Kemampuan Mencari Informasi</h2>
 
           <p>
@@ -1087,7 +1033,6 @@
             referensi secara tepat. Tidak semua informasi
             yang ditemukan di internet dapat dipercaya.
           </p>
-
 
           <h2>3. Mempersiapkan Diri Menghadapi Dunia Kerja</h2>
 
@@ -1107,7 +1052,6 @@
             dokumen, serta pembuatan materi pembelajaran.
           </p>
 
-
           <h2>4. Mendorong Kreativitas dan Pengembangan Diri</h2>
 
           <p>
@@ -1123,7 +1067,6 @@
             mengembangkan kreativitas dan mendokumentasikan
             kemampuan yang dimiliki.
           </p>
-
 
           <h2>5. Memahami Etika dan Keamanan Digital</h2>
 
@@ -1142,13 +1085,8 @@
             tanggung jawab ketika berkomunikasi di internet.
           </p>
 
-
           <div class="article-note">
-
-            <strong>
-              Keterampilan komputer yang dapat dipelajari:
-            </strong>
-
+            <strong>Keterampilan komputer yang dapat dipelajari:</strong>
             <ul>
               <li>Pengelolaan dokumen dan file.</li>
               <li>Pengolah kata, spreadsheet, dan presentasi.</li>
@@ -1158,9 +1096,7 @@
               <li>Penggunaan AI secara kritis dan bertanggung jawab.</li>
               <li>Privasi dan keamanan akun.</li>
             </ul>
-
           </div>
-
 
           <h2>Kesimpulan</h2>
 
@@ -1174,85 +1110,70 @@
             perkembangan zaman.
           </p>
 
-
           <div class="article-sources">
-
             <h2>Sumber dan Referensi</h2>
 
-            <p>
-              Artikel edukasi ini dikembangkan berdasarkan
-              referensi literasi dan kompetensi digital berikut.
-            </p>
+            <p>Artikel edukasi ini dikembangkan berdasarkan referensi berikut:</p>
 
             <ol>
-
               <li>
                 UNESCO.
-                <a
-                  href="https://www.unesco.org/en/literacy/need-know"
-                  target="_blank"
-                  rel="noopener noreferrer">
+                <a href="https://www.unesco.org/en/literacy/need-know"
+                   target="_blank" rel="noopener noreferrer">
                   Literacy: What You Need to Know.
                 </a>
               </li>
 
               <li>
-                European Commission — Joint Research Centre.
-                <a
-                  href="https://joint-research-centre.ec.europa.eu/scientific-activities/key-competences-lifelong-learning/digital-competence-framework-digcomp/digcomp-30_en"
-                  target="_blank"
-                  rel="noopener noreferrer">
-                  DigComp 3.0 — Digital Competence Framework.
+                European Commission – Joint Research Centre.
+                <a href="https://joint-research-centre.ec.europa.eu/scientific-activities/key-competences-lifelong-learning/digital-competence-framework-digcomp/digcomp-30_en"
+                   target="_blank" rel="noopener noreferrer">
+                  DigComp 3.0 – Digital Competence Framework.
                 </a>
               </li>
-
             </ol>
-
           </div>
 
           <div class="article-bottom">
-
             <a href="#daftar-artikel" class="back-link">
               ← Lihat Artikel Lainnya
             </a>
-
           </div>
 
         </div>
-
       </div>
-
     </article>
 
 
-
-    <!-- HALAMAN UTAMA BLOG -->
+    <!-- =========================
+         HALAMAN UTAMA BLOG
+    ========================= -->
 
     <div class="blog-index">
-
 
       <!-- BANNER -->
 
       <section class="blog-hero">
-
         <div class="container">
 
           <div class="hero-label">
             LANGUAGE · EDUCATION · TECHNOLOGY
           </div>
 
-          <h1>Blog.</h1>
+          <h1>
+            Wawasan <span>&</span> Pembelajaran
+          </h1>
 
           <p>
-            Pilihan artikel dan referensi seputar bahasa
-            Jepang, pendidikan, teknologi, serta
-            pengembangan diri.
+            Kumpulan artikel edukatif dan referensi pilihan
+            mengenai bahasa Jepang, strategi pembelajaran Kanji,
+            pendidikan, serta perkembangan teknologi digital.
+            Diharapkan dapat menjadi sumber wawasan dan
+            inspirasi untuk terus belajar.
           </p>
 
         </div>
-
       </section>
-
 
 
       <!-- DAFTAR ARTIKEL -->
@@ -1264,47 +1185,40 @@
           <div class="section-heading">
 
             <div class="section-label">
-              EDUCATIONAL ARTICLES
+              KNOWLEDGE & INSPIRATION
             </div>
 
-            <h2>Pilihan Artikel</h2>
+            <h2>Artikel Pilihan</h2>
+
+            <p>
+              Pilih topik yang ingin kamu pelajari dan baca
+              pembahasan lengkap beserta sumber referensinya.
+            </p>
 
           </div>
 
 
           <div class="blog-grid">
 
-
-            <!-- KARTU ARTIKEL 1 -->
+            <!-- ARTIKEL 1 -->
 
             <article class="blog-card">
 
-              <a
-                href="#belajar-bahasa-jepang"
-                class="blog-image"
-              >
-
+              <a href="#belajar-bahasa-jepang" class="blog-image">
                 <img
                   src="images/project-japan.webp"
-                  alt="Ilustrasi kehidupan di Jepang"
-                  loading="lazy"
-                >
-
+                  alt="Ilustrasi kehidupan dan pembelajaran bahasa Jepang"
+                  loading="lazy">
               </a>
 
               <div class="blog-body">
 
-                <div class="category">
-                  BAHASA JEPANG
-                </div>
+                <div class="category">BAHASA JEPANG</div>
 
                 <h3>
-
                   <a href="#belajar-bahasa-jepang">
-                    Cara Menguasai Bahasa Jepang dengan
-                    Lebih Cepat dan Efektif
+                    Cara Menguasai Bahasa Jepang dengan Lebih Cepat dan Efektif
                   </a>
-
                 </h3>
 
                 <p>
@@ -1313,97 +1227,68 @@
                   dan kebiasaan belajar yang konsisten.
                 </p>
 
-                <a
-                  href="#belajar-bahasa-jepang"
-                  class="read-more"
-                >
+                <a href="#belajar-bahasa-jepang" class="read-more">
                   Baca Artikel →
                 </a>
 
               </div>
-
             </article>
 
 
-
-            <!-- KARTU ARTIKEL 2 -->
+            <!-- ARTIKEL 2 -->
 
             <article class="blog-card">
 
               <a href="#belajar-kanji" class="blog-image">
-
                 <img
                   src="images/project-minna.webp"
-                  alt="Ilustrasi pembelajaran bahasa Jepang"
-                  loading="lazy"
-                >
-
+                  alt="Ilustrasi pembelajaran Kanji"
+                  loading="lazy">
               </a>
 
               <div class="blog-body">
 
-                <div class="category">
-                  PEMBELAJARAN KANJI
-                </div>
+                <div class="category">PEMBELAJARAN KANJI</div>
 
                 <h3>
-
                   <a href="#belajar-kanji">
-                    Cara Belajar Kanji yang Efisien
-                    dan Tidak Mudah Lupa
+                    Cara Belajar Kanji yang Efisien dan Tidak Mudah Lupa
                   </a>
-
                 </h3>
 
                 <p>
-                  Mempelajari kanji melalui kosakata,
+                  Mempelajari Kanji melalui kosakata,
                   asosiasi visual, active recall, dan
                   pengulangan berkala.
                 </p>
 
-                <a
-                  href="#belajar-kanji"
-                  class="read-more"
-                >
+                <a href="#belajar-kanji" class="read-more">
                   Baca Artikel →
                 </a>
 
               </div>
-
             </article>
 
 
-
-            <!-- KARTU ARTIKEL 3 -->
+            <!-- ARTIKEL 3 -->
 
             <article class="blog-card">
 
-              <a
-                href="#pentingnya-belajar-komputer"
-                class="blog-image"
-              >
-
+              <a href="#pentingnya-belajar-komputer" class="blog-image">
                 <img
                   src="images/project-website.webp"
                   alt="Ilustrasi komputer dan teknologi digital"
-                  loading="lazy"
-                >
-
+                  loading="lazy">
               </a>
 
               <div class="blog-body">
 
-                <div class="category">
-                  TEKNOLOGI & PENDIDIKAN
-                </div>
+                <div class="category">TEKNOLOGI & PENDIDIKAN</div>
 
                 <h3>
-
                   <a href="#pentingnya-belajar-komputer">
-                    Mengapa Mahasiswa Perlu Menguasai
-                    Komputer di Era Digital?
+                    Mengapa Mahasiswa Perlu Menguasai Komputer di Era Digital?
                   </a>
-
                 </h3>
 
                 <p>
@@ -1412,28 +1297,20 @@
                   dan persiapan menghadapi dunia kerja.
                 </p>
 
-                <a
-                  href="#pentingnya-belajar-komputer"
-                  class="read-more"
-                >
+                <a href="#pentingnya-belajar-komputer" class="read-more">
                   Baca Artikel →
                 </a>
 
               </div>
-
             </article>
 
-
           </div>
-
         </div>
-
       </section>
 
     </div>
 
   </main>
-
 
 
   <!-- FOOTER -->
@@ -1445,42 +1322,35 @@
       <div class="footer-grid">
 
         <div>
-
           <h3>Anggit Setia Aji Pratama</h3>
-
           <p>
             Personal Website<br>
             Indonesia · Japan
           </p>
-
         </div>
 
-
         <div>
-
           <h3>Navigasi</h3>
-
           <a href="index.html">Beranda</a>
           <a href="profil.html">Profil</a>
           <a href="portofolio.html">Portofolio</a>
           <a href="blog.html">Blog</a>
           <a href="kontak.html">Kontak</a>
-
         </div>
 
-
         <div>
-
           <h3>Hubungi Saya</h3>
 
           <a href="mailto:anggitsetiaajipratama@gmail.com">
+            <i class="fa-regular fa-envelope"></i>
             anggitsetiaajipratama@gmail.com
           </a>
 
           <a
-            href="https://www.instagram.com/gito_anggito/"
+            href="https://www.instagram.com/gito_anggito?evlk=NHFqdWV0Zmpna3Jl&utm_source=qr"
             target="_blank"
             rel="noopener noreferrer">
+            <i class="fa-brands fa-instagram"></i>
             Instagram
           </a>
 
@@ -1488,19 +1358,15 @@
             href="https://www.facebook.com/share/1EKgepfPrW/?mibextid=wwXIfr"
             target="_blank"
             rel="noopener noreferrer">
+            <i class="fa-brands fa-facebook"></i>
             Facebook
           </a>
-
         </div>
 
       </div>
 
-
       <div class="footer-bottom">
-
-        &copy; 2026 Anggit Setia Aji Pratama.
-        All Rights Reserved.
-
+        &copy; 2026 Anggit Setia Aji Pratama. All Rights Reserved.
       </div>
 
     </div>
