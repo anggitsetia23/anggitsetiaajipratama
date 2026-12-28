@@ -1439,3 +1439,157 @@ body:has(.portfolio-page) .navbar .nav-links a.active {
   font-size: 12px;
   font-weight: 800;
 }
+
+/* =====================================
+   PORTFOLIO IMAGE ENHANCEMENTS
+===================================== */
+
+.portfolio-card {
+  overflow: hidden;
+}
+
+.project-illustration {
+  height: 175px;
+  width: 100%;
+  border-radius: 16px;
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  position: relative;
+  overflow: hidden;
+}
+
+.project-illustration::before,
+.project-illustration::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.35);
+}
+
+.project-illustration::before {
+  width: 125px;
+  height: 125px;
+  top: -45px;
+  right: -20px;
+}
+
+.project-illustration::after {
+  width: 85px;
+  height: 85px;
+  bottom: -35px;
+  left: -15px;
+}
+
+.project-illustration span {
+  font-size: 58px;
+  z-index: 1;
+  filter: drop-shadow(0 5px 5px rgba(0,0,0,0.10));
+}
+
+.project-illustration small {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  z-index: 1;
+  color: #243b53;
+}
+
+.illustration-web {
+  background: linear-gradient(135deg, #d9edff, #b7d8ff);
+}
+
+.illustration-research {
+  background: linear-gradient(135deg, #d5f5e8, #a7e5d0);
+}
+
+.illustration-business {
+  background: linear-gradient(135deg, #ffe5d4, #ffc6a7);
+}
+
+.illustration-japan {
+  background: linear-gradient(135deg, #f0ddff, #d9c4ff);
+}
+
+.illustration-video {
+  background: linear-gradient(135deg, #fff0bd, #ffda7a);
+}
+
+.illustration-book {
+  background: linear-gradient(135deg, #d8eaff, #a9cfff);
+}
+
+.illustration-waste {
+  background: linear-gradient(135deg, #e2dcff, #c7baff);
+}
+
+.portfolio-card-top {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.portfolio-number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #fff;
+  color: #263b59;
+  font-weight: 800;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.certificate-card {
+  overflow: hidden;
+}
+
+.certificate-photo {
+  display: block;
+  width: 100%;
+  height: 190px;
+  object-fit: contain;
+  background: rgba(255,255,255,0.85);
+  border-radius: 14px;
+  padding: 8px;
+  margin-bottom: 16px;
+}
+
+.certificate-card .project-illustration {
+  margin-bottom: 16px;
+}
+
+.welding-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0;
+}
+
+.welding-tags span {
+  background: rgba(255,255,255,0.75);
+  border-radius: 30px;
+  padding: 7px 12px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  .project-illustration {
+    height: 145px;
+  }
+
+  .certificate-photo {
+    height: 170px;
+  }
+
+  .project-illustration span {
+    font-size: 48px;
+  }
+}
