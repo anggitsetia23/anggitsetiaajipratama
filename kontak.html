@@ -1,23 +1,25 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
-
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <meta name="description" content="Hubungi Anggit Setia Aji Pratama melalui email, Instagram, dan Facebook.">
-
   <title>Kontak | Anggit Setia Aji Pratama</title>
 
-  <link rel="preconnect" href="https://googleapis.com">
-  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <meta name="description" content="Hubungi Anggit Setia Aji Pratama melalui email, Instagram, dan Facebook.">
 
-  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-  <link rel="stylesheet" href="https://cloudflare.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
   <style>
+
+    /* =========================
+       WARNA DAN PENGATURAN DASAR
+    ========================= */
 
     :root {
       --navy: #24344b;
@@ -37,7 +39,7 @@
 
     html {
       scroll-behavior: smooth;
-      scroll-padding-top: 120px;
+      scroll-padding-top: 150px;
     }
 
     body {
@@ -52,12 +54,20 @@
       text-decoration: none;
     }
 
+    a:focus-visible {
+      outline: 2px solid var(--orange);
+      outline-offset: 4px;
+      border-radius: 4px;
+    }
+
     .container {
       width: min(1120px, 90%);
       margin: auto;
     }
 
-    /* NAVBAR */
+    /* =========================
+       NAVBAR
+    ========================= */
 
     .navbar {
       position: sticky;
@@ -107,9 +117,13 @@
       color: #ad652d;
     }
 
-    /* CONTACT BANNER */
+    /* =========================
+       BANNER KONTAK
+    ========================= */
 
     .contact-hero {
+      background-color: var(--navy);
+
       background-image:
         linear-gradient(
           90deg,
@@ -168,7 +182,9 @@
       background: #ffd2aa;
     }
 
-    /* GENERAL SECTION */
+    /* =========================
+       PENGATURAN SECTION
+    ========================= */
 
     .section {
       padding: 55px 0;
@@ -179,7 +195,7 @@
     }
 
     .section-label {
-      color: #b8753b;
+      color: #ad652d;
       font-size: 11px;
       letter-spacing: 2px;
       font-weight: 700;
@@ -199,7 +215,9 @@
       font-size: 14px;
     }
 
-    /* CONTACT CARDS */
+    /* =========================
+       KARTU KONTAK
+    ========================= */
 
     .contact-grid {
       display: grid;
@@ -212,9 +230,12 @@
       border: 1px solid var(--border);
       border-radius: 15px;
       padding: 26px;
+      min-width: 0;
+
       display: flex;
       flex-direction: column;
       align-items: flex-start;
+
       transition: .25s ease;
     }
 
@@ -227,8 +248,10 @@
     .contact-icon {
       width: 50px;
       height: 50px;
+
       display: grid;
       place-items: center;
+
       font-size: 23px;
       border-radius: 12px;
       background: #fff1e3;
@@ -248,6 +271,7 @@
       font-weight: 600;
       margin-bottom: 10px;
       overflow-wrap: anywhere;
+      max-width: 100%;
     }
 
     .contact-card p {
@@ -271,7 +295,9 @@
       margin-left: 5px;
     }
 
-    /* INFORMASI TAMBAHAN */
+    /* =========================
+       INFORMASI TAMBAHAN
+    ========================= */
 
     .information-section {
       background: white;
@@ -289,6 +315,7 @@
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 22px;
+
       display: flex;
       align-items: flex-start;
       gap: 15px;
@@ -312,7 +339,9 @@
       font-size: 13px;
     }
 
-    /* FOOTER */
+    /* =========================
+       FOOTER
+    ========================= */
 
     .footer {
       background: #1d2a3d;
@@ -355,7 +384,9 @@
       font-size: 12px;
     }
 
-    /* RESPONSIVE TABLET */
+    /* =========================
+       TAMPILAN TABLET
+    ========================= */
 
     @media (max-width: 900px) {
 
@@ -373,7 +404,9 @@
 
     }
 
-    /* RESPONSIVE HP */
+    /* =========================
+       TAMPILAN HANDPHONE
+    ========================= */
 
     @media (max-width: 600px) {
 
@@ -421,107 +454,368 @@
 
     }
 
-    /* BUKU TAMU */
-    .guestbook-section {
-      background: var(--background);
-      border-top: 1px solid var(--border);
+    @media (prefers-reduced-motion: reduce) {
+
+      html {
+        scroll-behavior: auto;
+      }
+
+      .contact-card,
+      .hero-button,
+      .nav-links a {
+        transition: none;
+      }
+
+      .contact-card:hover {
+        transform: none;
+      }
+
     }
 
-    .guestbook-layout {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 24px;
-      align-items: start;
-    }
+  </style>
 
-    .guestbook-form,
-    .guestbook-preview {
-      background: var(--white);
-      border: 1px solid var(--border);
-      border-radius: 15px;
-      padding: 28px;
-      box-shadow: 0 8px 24px rgba(36,52,75,.04);
-    }
+</head>
 
-    .guestbook-form h3,
-    .guestbook-preview h3 {
-      color: var(--navy);
-      font-size: 18px;
-      margin-bottom: 8px;
-    }
+<body>
 
-    .guestbook-note {
-      font-size: 13px;
-      margin-bottom: 22px;
-    }
+  <!-- =========================
+       NAVBAR
+  ========================== -->
 
-    .form-group {
-      margin-bottom: 17px;
-    }
+  <header class="navbar">
 
-    .form-group label {
-      display: block;
-      color: var(--navy);
-      font-size: 13px;
-      font-weight: 700;
-      margin-bottom: 7px;
-    }
+    <div class="container nav-inner">
 
-    .form-group input,
-    .form-group textarea {
-      width: 100%;
-      border: 1px solid var(--border);
-      border-radius: 9px;
-      padding: 12px 14px;
-      font: inherit;
-      font-size: 13px;
-      color: var(--navy);
-      background: #fff;
-      outline: none;
-      transition: .2s ease;
-    }
+      <a href="index.html" class="brand">
+        ANGGIT SETIA AJI PRATAMA<span>.</span>
+      </a>
 
-    .form-group input:focus,
-    .form-group textarea:focus {
-      border-color: var(--orange);
-      box-shadow: 0 0 0 3px rgba(223,148,81,.12);
-    }
+      <nav class="nav-links" aria-label="Navigasi utama">
 
-    .form-group textarea {
-      min-height: 125px;
-      resize: vertical;
-    }
+        <a href="index.html">Beranda</a>
+        <a href="profil.html">Profil</a>
+        <a href="portofolio.html">Portofolio</a>
+        <a href="blog.html">Blog</a>
+        <a href="kontak.html" class="active" aria-current="page">
+          Kontak
+        </a>
 
-    .rating-input {
-      display: flex;
-      flex-direction: row-reverse;
-      justify-content: flex-end;
-      gap: 7px;
-    }
+      </nav>
 
-    .rating-input input {
-      position: absolute;
-      opacity: 0;
-      pointer-events: none;
-    }
+    </div>
 
-    .rating-input label {
-      color: #d7dce2;
-      font-size: 27px;
-      cursor: pointer;
-      transition: color .15s ease;
-      margin: 0;
-    }
+  </header>
 
-    .rating-input label:hover,
-    .rating-input label:hover ~ label,
-    .rating-input input:checked ~ label {
-      color: #e9a23b;
-    }
+  <main>
 
-    .guestbook-submit {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 9px;
-      border: 0;
+    <!-- =========================
+         BANNER
+    ========================== -->
+
+    <section class="contact-hero">
+
+      <div class="container">
+
+        <div class="hero-label">
+          LET'S CONNECT
+        </div>
+
+        <h1>
+          Mari Terhubung,<br>
+          <span>Berbagi dan Berkolaborasi.</span>
+        </h1>
+
+        <p>
+          Punya pertanyaan, ide, atau peluang kerja sama?
+          Saya terbuka untuk bertukar pikiran, berbagi
+          pengalaman, serta menjalin hubungan baru.
+        </p>
+
+        <a href="#kontak" class="hero-button">
+          Hubungi Saya
+          <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
+        </a>
+
+      </div>
+
+    </section>
+
+    <!-- =========================
+         INFORMASI KONTAK
+    ========================== -->
+
+    <section class="section" id="kontak">
+
+      <div class="container">
+
+        <div class="section-heading">
+
+          <div class="section-label">
+            GET IN TOUCH
+          </div>
+
+          <h2>Hubungi Saya</h2>
+
+          <p class="section-description">
+            Silakan menghubungi saya melalui email atau
+            media sosial berikut untuk berdiskusi,
+            bertukar informasi, maupun menjalin kerja sama.
+          </p>
+
+        </div>
+
+        <div class="contact-grid">
+
+          <!-- EMAIL -->
+
+          <article class="contact-card">
+
+            <div class="contact-icon">
+              <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+            </div>
+
+            <h3>Email</h3>
+
+            <div class="contact-detail">
+              anggitsetiaajipratama@gmail.com
+            </div>
+
+            <p>
+              Untuk pertanyaan, komunikasi pribadi,
+              diskusi, dan peluang kerja sama.
+            </p>
+
+            <a
+              href="mailto:anggitsetiaajipratama@gmail.com"
+              class="contact-link">
+
+              Kirim Email
+
+              <i class="fa-solid fa-arrow-up-right-from-square"
+                 aria-hidden="true"></i>
+
+            </a>
+
+          </article>
+
+          <!-- INSTAGRAM -->
+
+          <article class="contact-card">
+
+            <div class="contact-icon">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            </div>
+
+            <h3>Instagram</h3>
+
+            <div class="contact-detail">
+              @gito_anggito
+            </div>
+
+            <p>
+              Terhubung melalui berbagai dokumentasi,
+              aktivitas, dan momen kehidupan sehari-hari.
+            </p>
+
+            <a
+              href="https://www.instagram.com/gito_anggito/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-link">
+
+              Buka Instagram
+
+              <i class="fa-solid fa-arrow-up-right-from-square"
+                 aria-hidden="true"></i>
+
+            </a>
+
+          </article>
+
+          <!-- FACEBOOK -->
+
+          <article class="contact-card">
+
+            <div class="contact-icon">
+              <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+            </div>
+
+            <h3>Facebook</h3>
+
+            <div class="contact-detail">
+              Profil Facebook
+            </div>
+
+            <p>
+              Menjalin pertemanan dan tetap terhubung
+              melalui media sosial.
+            </p>
+
+            <a
+              href="https://www.facebook.com/share/1EKgepfPrW/?mibextid=wwXIfr"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="contact-link">
+
+              Buka Facebook
+
+              <i class="fa-solid fa-arrow-up-right-from-square"
+                 aria-hidden="true"></i>
+
+            </a>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- =========================
+         INFORMASI TAMBAHAN
+    ========================== -->
+
+    <section class="section information-section">
+
+      <div class="container">
+
+        <div class="information-grid">
+
+          <!-- DOMISILI -->
+
+          <article class="information-card">
+
+            <div class="information-icon">
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+            </div>
+
+            <div>
+              <h3>Domisili</h3>
+              <p>Hiroshima, Jepang</p>
+            </div>
+
+          </article>
+
+          <!-- PENDIDIKAN -->
+
+          <article class="information-card">
+
+            <div class="information-icon">
+              <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+            </div>
+
+            <div>
+
+              <h3>Pendidikan</h3>
+
+              <p>
+                STBA-JIA, Bekasi, Jawa Barat<br>
+                Program Studi Sastra Jepang
+              </p>
+
+            </div>
+
+          </article>
+
+          <!-- ASAL DAERAH -->
+
+          <article class="information-card">
+
+            <div class="information-icon">
+              <i class="fa-solid fa-earth-asia" aria-hidden="true"></i>
+            </div>
+
+            <div>
+
+              <h3>Asal Daerah</h3>
+
+              <p>
+                Banyumas, Jawa Tengah,<br>
+                Indonesia
+              </p>
+
+            </div>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- =========================
+       FOOTER
+  ========================== -->
+
+  <footer class="footer">
+
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <div>
+
+          <h3>Anggit Setia Aji Pratama</h3>
+
+          <p>
+            Personal Website<br>
+            Indonesia · Japan
+          </p>
+
+        </div>
+
+        <div>
+
+          <h3>Navigasi</h3>
+
+          <a href="index.html">Beranda</a>
+          <a href="profil.html">Profil</a>
+          <a href="portofolio.html">Portofolio</a>
+          <a href="blog.html">Blog</a>
+          <a href="kontak.html">Kontak</a>
+
+        </div>
+
+        <div>
+
+          <h3>Hubungi Saya</h3>
+
+          <a href="mailto:anggitsetiaajipratama@gmail.com">
+            anggitsetiaajipratama@gmail.com
+          </a>
+
+          <a
+            href="https://www.instagram.com/gito_anggito/"
+            target="_blank"
+            rel="noopener noreferrer">
+            Instagram
+          </a>
+
+          <a
+            href="https://www.facebook.com/share/1EKgepfPrW/?mibextid=wwXIfr"
+            target="_blank"
+            rel="noopener noreferrer">
+            Facebook
+          </a>
+
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+
+        &copy; 2026 Anggit Setia Aji Pratama.
+        All Rights Reserved.
+
+      </div>
+
+    </div>
+
+  </footer>
+
+</body>
+</html>
